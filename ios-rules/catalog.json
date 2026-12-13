@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 9,
+  "revision": 10,
   "minimumEngineVersion": 2,
   "requiredCapabilities": [
     "catalog.inventory.v1",
@@ -1596,15 +1596,16 @@
       "bookSourceLang": "zh",
       "bookSourceType": 1,
       "enable": true,
-      "searchUrl": "http://www.rumanhua2.com/s",
+      "searchUrl": "https://www.rumanhua2.com/s",
       "searchForm": {
         "field": "k",
         "profile": "rumanhua-search-v1"
       },
-      "popularUrl": "http://www.rumanhua2.com/rank/1",
-      "latestUrl": "http://www.rumanhua2.com/rank/5",
+      "exploreUrl": "https://www.rumanhua2.com/rank/1",
+      "popularUrl": "https://www.rumanhua2.com/rank/1",
+      "latestUrl": "https://www.rumanhua2.com/rank/5",
       "chapterProfile": "rumanhua-more-v1",
-      "contentUrl": "http://m.rumanhua2.com/{{pathAfter:/}}",
+      "contentUrl": "https://m.rumanhua2.com/{{pathAfter:/}}",
       "allowedImageHosts": [
         "www.rumanhua2.com",
         "m.rumanhua2.com",
@@ -1629,7 +1630,8 @@
       "ruleChapter": {
         "chapterList": ".chapterlistload ul a[href]",
         "chapterName": "@text",
-        "chapterUrl": "@href"
+        "chapterUrl": "@href",
+        "reverse": true
       },
       "ruleContent": {
         "encryptedImages": "rumanhua-mmlook-v1"
