@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 8,
+  "revision": 9,
   "minimumEngineVersion": 2,
   "requiredCapabilities": [
     "catalog.inventory.v1",
@@ -859,10 +859,13 @@
       "bookSourceLang": "zh-Hans",
       "enable": true,
       "catalogProfile": "manwa-catalog-v1",
-      "searchUrl": "https://manwads.cc/api/search?type=mh&page={{page}}&pageSize=20&keyword={{key}}",
-      "detailsUrl": "https://manwads.cc/comic/{{lastPathSegment}}",
-      "chaptersUrl": "https://manwads.cc/comic/{{lastPathSegment}}",
-      "contentUrl": "https://manwads.cc/api/comic/image/{{lastPathSegment}}?page=1&page_size=100",
+      "searchUrl": "https://www.manwacs.cc/api/search?type=mh&page={{page}}&pageSize=20&keyword={{key}}",
+      "catalogSearchUrls": [
+        "https://www.manwacs.cc/api/search?type=mh&page={{page}}&pageSize=20&keyword={{key}}"
+      ],
+      "detailsUrl": "https://www.manwacs.cc/comic/{{lastPathSegment}}",
+      "chaptersUrl": "https://www.manwacs.cc/comic/{{lastPathSegment}}",
+      "contentUrl": "https://www.manwacs.cc/api/comic/image/{{lastPathSegment}}?page=1&page_size=100",
       "healthCheckQuery": "校园人鱼",
       "allowedImageHosts": [
         "tu.mwzu.cc",
@@ -890,7 +893,7 @@
         "chapterList": "#chapter-grid-container > a[data-locked=false][href]",
         "chapterName": "div.chapter-name",
         "chapterUrl": "@href",
-        "reverse": true
+        "reverse": false
       },
       "ruleContent": {
         "imageList": "$.data.images",
@@ -903,7 +906,7 @@
           "totalImages": "$.data.pagination.total"
         }
       },
-      "exploreUrl": "https://manwads.cc/",
+      "exploreUrl": "https://www.manwacs.cc/",
       "ruleExplore": {
         "itemList": ".bm-box .item",
         "itemName": ".title@text",
