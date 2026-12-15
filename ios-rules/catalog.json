@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 10,
+  "revision": 11,
   "minimumEngineVersion": 2,
   "requiredCapabilities": [
     "catalog.inventory.v1",
@@ -198,7 +198,8 @@
       "ruleContent": {
         "imageList": "#_imageList > img[data-url]@data-url"
       },
-      "healthCheckQuery": "閻羅降臨"
+      "healthCheckQuery": "閻羅降臨",
+      "exploreUrl": "https://www.webtoons.com/zh-hant/ranking/trending"
     },
     {
       "bookSourceName": "咚漫漫画（网页）",
@@ -241,7 +242,13 @@
       "ruleContent": {
         "imageList": "#_imageList img[data-url]@data-url"
       },
-      "healthCheckQuery": "非人哉"
+      "healthCheckQuery": "非人哉",
+      "ruleExplore": {
+        "itemList": "a.card_item[href*='/list?title_no=']",
+        "itemName": ".card_front .subj",
+        "itemUrl": "@href",
+        "itemCover": ".card_front img@src"
+      }
     },
     {
       "bookSourceName": "250漫画",
@@ -399,6 +406,12 @@
       },
       "ruleContent": {
         "imageList": "li.comic-page img[src^='http']@src"
+      },
+      "ruleExplore": {
+        "itemList": "a[href^='/index.php/comic/']:has(img[alt])",
+        "itemName": "img@alt",
+        "itemUrl": "@href",
+        "itemCover": "img@data-src"
       }
     },
     {
@@ -523,7 +536,7 @@
       "bookSourceLang": "zh-Hans",
       "httpUserAgent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 Chrome/139 Mobile Safari/537.36",
       "header": "Referer:https://www.dongman.la/",
-      "searchUrl": "https://www.dongman.la/manhua/search/?key={{key}}",
+      "searchUrl": "https://www.dongman.la/manhua/so/{{key}}/",
       "healthCheckQuery": "筋肉人二世究极双打篇",
       "popularUrl": "https://www.dongman.la/manhua/serial/{{page}}.html",
       "contentUrl": "https://www.dongman.la/manhua/chapter/{{pathAfter:/manhua/chapter/}}all.html",
@@ -550,6 +563,12 @@
       },
       "ruleContent": {
         "imageList": "img.lazy-image.reader-img[data-src]@data-src"
+      },
+      "ruleExplore": {
+        "itemList": "a.comic-card[href^='/manhua/detail/'][title]",
+        "itemName": "@title",
+        "itemUrl": "@href",
+        "itemCover": "img@src"
       }
     },
     {
@@ -598,7 +617,8 @@
       },
       "ruleContent": {
         "imageList": "$.data.current_chapter.chapter_img_list"
-      }
+      },
+      "exploreUrl": "https://comic.321mh.com/app_api/v5/getsortlist/?page={{page}}&size=30&orderby=click&search_type=&comic_sort=&search_key=&platformname=android&productname=kmh"
     },
     {
       "bookSourceName": "思思漫画",
@@ -619,7 +639,7 @@
       ],
       "upgradeMediaToHttps": true,
       "ruleSearch": {
-        "itemList": "li:has(a.ImgA[href^='/manhua/'])",
+        "itemList": "li:has(a.ImgA[href^='/mh/']), li:has(a.ImgA[href^='/manhua/'])",
         "itemName": "a.txtA",
         "itemUrl": "a.ImgA@href",
         "itemCover": "a.ImgA img@src"
@@ -634,14 +654,16 @@
       "ruleChapter": {
         "chapterList": "#mh-chapter-list-ol-0 a[href^='/manhua/']",
         "chapterName": "span",
-        "chapterUrl": "@href"
+        "chapterUrl": "@href",
+        "reverse": true
       },
       "ruleContent": {
         "base64ImageList": {
           "variable": "qTcms_S_m_murl_e",
           "separator": "$qingtiandy$"
         }
-      }
+      },
+      "detailsUrl": "https://m.sisimanhua.com/manhua/{{lastPathSegment}}/"
     },
     {
       "bookSourceName": "泰拉记事社",
@@ -733,6 +755,12 @@
       },
       "ruleContent": {
         "imageList": "img.chapter-img-new[data-original]@data-original"
+      },
+      "ruleExplore": {
+        "itemList": "a[href*='/detail/']:has(img.book-cover-new[alt])",
+        "itemName": "img@alt",
+        "itemUrl": "@href",
+        "itemCover": "img@src"
       }
     },
     {
@@ -909,7 +937,7 @@
       "exploreUrl": "https://www.manwacs.cc/",
       "ruleExplore": {
         "itemList": ".bm-box .item",
-        "itemName": ".title@text",
+        "itemName": ".title",
         "itemUrl": "a@href",
         "itemCover": ".thumb_img@data-src"
       }
@@ -1375,7 +1403,8 @@
       },
       "ruleContent": {
         "imageList": "$.images"
-      }
+      },
+      "exploreUrl": "https://api.mangadex.org/manga?limit=20&offset={{offset:20}}&includes[]=cover_art&availableTranslatedLanguage[]=zh&order[followedCount]=desc"
     },
     {
       "bookSourceName": "MangaDex",
@@ -1419,7 +1448,8 @@
       },
       "ruleContent": {
         "imageList": "$.images"
-      }
+      },
+      "exploreUrl": "https://api.mangadex.org/manga?limit=20&offset={{offset:20}}&includes[]=cover_art&availableTranslatedLanguage[]=zh-hk&order[followedCount]=desc"
     },
     {
       "bookSourceName": "MangaDex",
@@ -1463,7 +1493,8 @@
       },
       "ruleContent": {
         "imageList": "$.images"
-      }
+      },
+      "exploreUrl": "https://api.mangadex.org/manga?limit=20&offset={{offset:20}}&includes[]=cover_art&availableTranslatedLanguage[]=en&order[followedCount]=desc"
     },
     {
       "bookSourceName": "腾讯漫画（公开免费章节）",
@@ -1505,7 +1536,8 @@
       },
       "ruleContent": {
         "imageList": "$.images"
-      }
+      },
+      "exploreUrl": "https://ac.qq.com/Comic/all/search/hot/page/{{page}}"
     },
     {
       "bookSourceName": "嗶哩漫畫",
@@ -1715,7 +1747,8 @@
       },
       "ruleContent": {
         "imageList": "$.images"
-      }
+      },
+      "exploreUrl": "https://rawkuma.net/wp-json/wp/v2/manga?per_page=20&_embed&page=1"
     },
     {
       "bookSourceName": "CCC追漫台（公开免费章节）",
@@ -1795,7 +1828,8 @@
       },
       "ruleContent": {
         "imageList": "$.images"
-      }
+      },
+      "exploreUrl": "https://v4api.zaimanhua.com/app/v1/comic/rank/list?tag_id=0&page={{page}}"
     },
     {
       "bookSourceName": "LINE WEBTOON（英文）",
@@ -1832,7 +1866,8 @@
       },
       "ruleContent": {
         "imageList": "#_imageList > img[data-url]@data-url"
-      }
+      },
+      "exploreUrl": "https://www.webtoons.com/en/ranking/trending"
     },
     {
       "bookSourceName": "LINE WEBTOON（印尼文）",
@@ -1869,7 +1904,8 @@
       },
       "ruleContent": {
         "imageList": "#_imageList > img[data-url]@data-url"
-      }
+      },
+      "exploreUrl": "https://www.webtoons.com/id/ranking/trending"
     },
     {
       "bookSourceName": "LINE WEBTOON（泰文）",
@@ -1906,7 +1942,8 @@
       },
       "ruleContent": {
         "imageList": "#_imageList > img[data-url]@data-url"
-      }
+      },
+      "exploreUrl": "https://www.webtoons.com/th/ranking/trending"
     },
     {
       "bookSourceName": "LINE WEBTOON（西班牙文）",
@@ -1943,7 +1980,8 @@
       },
       "ruleContent": {
         "imageList": "#_imageList > img[data-url]@data-url"
-      }
+      },
+      "exploreUrl": "https://www.webtoons.com/es/ranking/trending"
     },
     {
       "bookSourceName": "LINE WEBTOON（法文）",
@@ -1980,7 +2018,8 @@
       },
       "ruleContent": {
         "imageList": "#_imageList > img[data-url]@data-url"
-      }
+      },
+      "exploreUrl": "https://www.webtoons.com/fr/ranking/trending"
     },
     {
       "bookSourceName": "LINE WEBTOON（德文）",
@@ -2017,7 +2056,8 @@
       },
       "ruleContent": {
         "imageList": "#_imageList > img[data-url]@data-url"
-      }
+      },
+      "exploreUrl": "https://www.webtoons.com/de/ranking/trending"
     },
     {
       "bookSourceName": "Sen Manga（仅热门目录检索）",
@@ -2258,7 +2298,13 @@
         "imageList": "#imgsec .reader-pic-slot",
         "htmlPageProfile": "yyds-batch-v1"
       },
-      "bookSourceKey": "c83a5def9152db9d4e003f79"
+      "bookSourceKey": "c83a5def9152db9d4e003f79",
+      "ruleExplore": {
+        "itemList": "li.card a[href^='/manga/']:has(.card-title)",
+        "itemName": ".card-title",
+        "itemUrl": "@href",
+        "itemCover": "img@data-src"
+      }
     },
     {
       "bookSourceName": "艾米免费漫画",
@@ -2301,7 +2347,13 @@
         "imageList": "#img-box img, .acgn-reader-chapter__item[chapter-pid] > img@src"
       },
       "healthCheckQuery": "重生指引",
-      "bookSourceKey": "485ad9a9d9e637e509f74929"
+      "bookSourceKey": "485ad9a9d9e637e509f74929",
+      "ruleExplore": {
+        "itemList": "li.card a[href^='/book/']:has(.card-title)",
+        "itemName": ".card-title",
+        "itemUrl": "@href",
+        "itemCover": "img@data-src"
+      }
     },
     {
       "bookSourceName": "搜漫·极速漫画（连载目录）",
@@ -2342,14 +2394,20 @@
       },
       "ruleChapter": {
         "chapterList": "#detail-list-select-1 a.chapteritem[href]",
-        "chapterName": ".detail-list-2-info-title",
+        "chapterName": "text()",
         "chapterUrl": "@href",
         "reverse": true
       },
       "ruleContent": {
         "encryptedImages": "jisu-packed-images-v1"
+      },
+      "ruleExplore": {
+        "itemList": "a[href^='/manhua'][title]:has(.rank-list-cover)",
+        "itemName": "@title",
+        "itemUrl": "@href",
+        "itemCover": "img@src"
       }
     }
   ],
-  "updatedAt": "2026-11-25"
+  "updatedAt": "2026-12-15"
 }
