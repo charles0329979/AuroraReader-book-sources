@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 11,
+  "revision": 14,
   "minimumEngineVersion": 2,
   "requiredCapabilities": [
     "catalog.inventory.v1",
@@ -62,7 +62,8 @@
         "imageList": ".comic-contain amp-img.comic-contain__item@data-src",
         "htmlPageProfile": "baozi-amp-v1"
       },
-      "bookSourceKey": "736f6ec664a5b3c95f78bb03"
+      "bookSourceKey": "736f6ec664a5b3c95f78bb03",
+      "exploreUrl": "https://cn.webmota.com/classify?page={{page}}"
     },
     {
       "bookSourceName": "可漫画",
@@ -105,10 +106,11 @@
           "extension": ".webp"
         }
       },
-      "bookSourceKey": "b855d78b0004039640b0b21c"
+      "bookSourceKey": "b855d78b0004039640b0b21c",
+      "healthCheckQuery": "斗罗大陆"
     },
     {
-      "bookSourceName": "漫画456（仅排行更新目录检索）",
+      "bookSourceName": "漫画456",
       "bookSourceUrl": "https://m.manhua456.com",
       "bookSourceType": 1,
       "enable": true,
@@ -163,7 +165,7 @@
       "bookSourceKey": "48fd547fffa7d12b84f9075e"
     },
     {
-      "bookSourceName": "LINE WEBTOON（繁體中文）",
+      "bookSourceName": "LINE WEBTOON · 繁體中文",
       "bookSourceKey": "aurora.zh.webtoons.zh-hant",
       "bookSourceUrl": "https://www.webtoons.com",
       "bookSourceType": 1,
@@ -202,7 +204,7 @@
       "exploreUrl": "https://www.webtoons.com/zh-hant/ranking/trending"
     },
     {
-      "bookSourceName": "咚漫漫画（网页）",
+      "bookSourceName": "咚漫漫画",
       "bookSourceKey": "aurora.zh.dongmanmanhua.web",
       "maxDocumentBytes": 8000000,
       "bookSourceUrl": "https://www.dongmanmanhua.cn",
@@ -290,7 +292,8 @@
       },
       "ruleContent": {
         "imageList": ".comicpage .imgpic img[data-original]@data-original"
-      }
+      },
+      "healthCheckQuery": "斗罗大陆"
     },
     {
       "bookSourceName": "图库漫画",
@@ -329,7 +332,8 @@
       },
       "ruleContent": {
         "imageList": "img.no-drag[data-original]@data-original"
-      }
+      },
+      "healthCheckQuery": "斗罗大陆"
     },
     {
       "bookSourceName": "BikaBika漫画",
@@ -412,7 +416,8 @@
         "itemName": "img@alt",
         "itemUrl": "@href",
         "itemCover": "img@data-src"
-      }
+      },
+      "healthCheckQuery": "斗罗大陆"
     },
     {
       "bookSourceName": "zero搬运网",
@@ -447,7 +452,8 @@
       },
       "ruleContent": {
         "imageList": "#image-container img.manga-image@src"
-      }
+      },
+      "healthCheckQuery": "公寓"
     },
     {
       "bookSourceName": "ant搬运网",
@@ -466,7 +472,7 @@
         "imgmhc.antbyw.com"
       ],
       "ruleSearch": {
-        "itemList": "div.uk-card:has(.uk-card-media-top a[href*='a=bofang'])",
+        "itemList": "div.uk-card:has(.uk-card-media-top):has(a[href*='a=bofang'])",
         "itemName": "p.mt5.mb5 a",
         "itemUrl": ".uk-card-media-top a@href",
         "itemCover": ".uk-card-media-top img@src"
@@ -572,7 +578,7 @@
       }
     },
     {
-      "bookSourceName": "看漫画（免费章节）",
+      "bookSourceName": "看漫画",
       "bookSourceKey": "aurora.zh.kanman.free",
       "bookSourceUrl": "https://m.kanman.com",
       "bookSourceType": 1,
@@ -618,7 +624,8 @@
       "ruleContent": {
         "imageList": "$.data.current_chapter.chapter_img_list"
       },
-      "exploreUrl": "https://comic.321mh.com/app_api/v5/getsortlist/?page={{page}}&size=30&orderby=click&search_type=&comic_sort=&search_key=&platformname=android&productname=kmh"
+      "exploreUrl": "https://comic.321mh.com/app_api/v5/getsortlist/?page={{page}}&size=30&orderby=click&search_type=&comic_sort=&search_key=&platformname=android&productname=kmh",
+      "healthCheckQuery": "陆少的甜心公主"
     },
     {
       "bookSourceName": "思思漫画",
@@ -663,7 +670,8 @@
           "separator": "$qingtiandy$"
         }
       },
-      "detailsUrl": "https://m.sisimanhua.com/manhua/{{lastPathSegment}}/"
+      "detailsUrl": "https://m.sisimanhua.com/manhua/{{lastPathSegment}}/",
+      "healthCheckQuery": "斗罗大陆"
     },
     {
       "bookSourceName": "泰拉记事社",
@@ -710,7 +718,8 @@
           "pageUrlTemplate": "https://comic.hypergryph.com/api/comic/{{pathAfter:/comic/}}/page?pageNum={{page}}",
           "imageUrl": "$.data.url"
         }
-      }
+      },
+      "healthCheckQuery": "序言组曲"
     },
     {
       "bookSourceName": "沐沐漫画",
@@ -836,7 +845,7 @@
       "searchIntervalMs": 5000
     },
     {
-      "bookSourceName": "36漫画（目录检索）",
+      "bookSourceName": "36漫画",
       "bookSourceKey": "aurora.zh.manhua36",
       "bookSourceUrl": "https://m.36mh.org",
       "bookSourceType": 1,
@@ -880,7 +889,7 @@
       "searchIntervalMs": 5000
     },
     {
-      "bookSourceName": "漫蛙（雫）",
+      "bookSourceName": "漫蛙",
       "bookSourceKey": "aurora.zh.manwashizuku",
       "bookSourceUrl": "https://manwaxu.cc",
       "bookSourceType": 1,
@@ -984,7 +993,7 @@
       "searchIntervalMs": 5000
     },
     {
-      "bookSourceName": "布卡漫画（仅首页目录检索）",
+      "bookSourceName": "布卡漫画",
       "bookSourceKey": "aurora.zh.bukamh",
       "bookSourceUrl": "https://www.bukamh.com",
       "bookSourceType": 1,
@@ -1065,7 +1074,7 @@
       }
     },
     {
-      "bookSourceName": "漫士多（仅首页目录检索）",
+      "bookSourceName": "漫士多",
       "bookSourceKey": "aurora.zh.manshiduo",
       "bookSourceUrl": "https://manshiduo.org",
       "bookSourceType": 1,
@@ -1107,7 +1116,7 @@
       "searchIntervalMs": 5000
     },
     {
-      "bookSourceName": "喵趣漫画（仅首页目录检索）",
+      "bookSourceName": "喵趣漫画",
       "bookSourceKey": "aurora.zh.miaoqu",
       "bookSourceUrl": "https://www.miaoqumh.org",
       "bookSourceType": 1,
@@ -1147,7 +1156,7 @@
       }
     },
     {
-      "bookSourceName": "滴答漫画（仅首页目录检索）",
+      "bookSourceName": "滴答漫画",
       "bookSourceKey": "aurora.zh.didamanhua",
       "bookSourceUrl": "http://ddmanhua.com",
       "bookSourceType": 1,
@@ -1314,7 +1323,7 @@
       }
     },
     {
-      "bookSourceName": "快看漫画（免费章节）",
+      "bookSourceName": "快看漫画",
       "bookSourceKey": "aurora.zh.kuaikan.free",
       "bookSourceUrl": "https://www.kuaikanmanhua.com",
       "bookSourceType": 1,
@@ -1359,10 +1368,18 @@
       },
       "ruleContent": {
         "imageList": "$.images"
+      },
+      "exploreUrl": "https://www.kuaikanmanhua.com/tag/0?region=1&pays=0&state=0&sort=2&page={{page}}",
+      "ruleExplore": {
+        "itemList": "$.items",
+        "itemName": "$.title",
+        "itemUrl": "'https://www.kuaikanmanhua.com/' + $.id",
+        "itemCover": "$.cover",
+        "hasNextPage": "$.hasNext"
       }
     },
     {
-      "bookSourceName": "MangaDex",
+      "bookSourceName": "MangaDex · 简体中文",
       "bookSourceKey": "aurora.zh.mangadex",
       "bookSourceUrl": "https://mangadex.org",
       "bookSourceType": 1,
@@ -1407,7 +1424,7 @@
       "exploreUrl": "https://api.mangadex.org/manga?limit=20&offset={{offset:20}}&includes[]=cover_art&availableTranslatedLanguage[]=zh&order[followedCount]=desc"
     },
     {
-      "bookSourceName": "MangaDex",
+      "bookSourceName": "MangaDex · 繁體中文",
       "bookSourceKey": "aurora.zh-hant.mangadex",
       "bookSourceUrl": "https://mangadex.org",
       "bookSourceType": 1,
@@ -1452,7 +1469,7 @@
       "exploreUrl": "https://api.mangadex.org/manga?limit=20&offset={{offset:20}}&includes[]=cover_art&availableTranslatedLanguage[]=zh-hk&order[followedCount]=desc"
     },
     {
-      "bookSourceName": "MangaDex",
+      "bookSourceName": "MangaDex · 英文",
       "bookSourceKey": "aurora.en.mangadex",
       "bookSourceUrl": "https://mangadex.org",
       "bookSourceType": 1,
@@ -1497,7 +1514,7 @@
       "exploreUrl": "https://api.mangadex.org/manga?limit=20&offset={{offset:20}}&includes[]=cover_art&availableTranslatedLanguage[]=en&order[followedCount]=desc"
     },
     {
-      "bookSourceName": "腾讯漫画（公开免费章节）",
+      "bookSourceName": "腾讯漫画",
       "bookSourceKey": "aurora.zh.tencentcomics.free",
       "bookSourceUrl": "https://ac.qq.com",
       "bookSourceLang": "zh",
@@ -1580,7 +1597,7 @@
       }
     },
     {
-      "bookSourceName": "古风漫画（仅首页目录检索）",
+      "bookSourceName": "古风漫画",
       "bookSourceKey": "aurora.zh.gufengmh",
       "bookSourceUrl": "https://www.gfmh.app",
       "bookSourceLang": "zh",
@@ -1670,7 +1687,7 @@
       }
     },
     {
-      "bookSourceName": "香香腐宅（公开非VIP章节）",
+      "bookSourceName": "香香腐宅",
       "bookSourceKey": "aurora.zh.boylove.public",
       "bookSourceUrl": "https://fulovehouse.net",
       "bookSourceLang": "zh",
@@ -1709,6 +1726,14 @@
       },
       "ruleContent": {
         "imageList": "$.images"
+      },
+      "exploreUrl": "https://boylove.cc/home/api/getpage/tp/1-topestmh-{{offset:1}}",
+      "ruleExplore": {
+        "itemList": "$.items",
+        "itemName": "$.title",
+        "itemUrl": "'https://fulovehouse.net/' + $.id",
+        "itemCover": "$.cover",
+        "hasNextPage": "$.hasNext"
       }
     },
     {
@@ -1751,30 +1776,28 @@
       "exploreUrl": "https://rawkuma.net/wp-json/wp/v2/manga?per_page=20&_embed&page=1"
     },
     {
-      "bookSourceName": "CCC追漫台（公开免费章节）",
+      "bookSourceName": "CCC追漫台",
       "bookSourceKey": "aurora.zh-hant.creativecomic.free",
       "bookSourceUrl": "https://www.creative-comic.tw",
       "bookSourceType": 1,
       "enable": true,
       "bookSourceLang": "zh-Hant",
-      "documentProfile": "ccc-public-v1",
-      "searchUrl": "https://api.creative-comic.tw/book?page={{page}}&rows_per_page=12&keyword={{key}}&category=all&sort_by=updated_at&class=2",
-      "popularUrl": "https://api.creative-comic.tw/book?page={{page}}&rows_per_page=24&sort_by=like_count&class=2",
-      "latestUrl": "https://api.creative-comic.tw/book?page={{page}}&rows_per_page=24&sort_by=updated_at&class=2",
-      "detailsUrl": "https://api.creative-comic.tw/book/{{id}}/info",
-      "chaptersUrl": "https://api.creative-comic.tw/book/{{id}}/chapter",
-      "contentUrl": "https://api.creative-comic.tw/book/chapter/{{id}}",
+      "documentProfile": "ccc-public-v2",
+      "searchUrl": "https://www.creative-comic.tw/api/v1/comic-catalog",
+      "popularUrl": "https://www.creative-comic.tw/api/v1/comic-catalog",
+      "latestUrl": "https://www.creative-comic.tw/api/v1/comic-catalog",
+      "detailsUrl": "https://www.creative-comic.tw/api/v1/comics/{{id}}",
+      "chaptersUrl": "https://www.creative-comic.tw/api/v1/comics/{{id}}",
       "allowedImageHosts": [
         "www.creative-comic.tw",
         "storage.googleapis.com"
       ],
-      "healthCheckQuery": "Day Off",
+      "healthCheckQuery": "簡阿淘",
       "ruleSearch": {
         "itemList": "$.items",
         "itemName": "$.title",
-        "itemUrl": "$.id",
-        "itemCover": "$.cover",
-        "hasNextPage": "$.hasNext"
+        "itemUrl": "'https://www.creative-comic.tw/' + $.id",
+        "itemCover": "$.cover"
       },
       "ruleBookInfo": {
         "name": "$.details.title",
@@ -1784,15 +1807,22 @@
       "ruleChapter": {
         "chapterList": "$.chapters",
         "chapterName": "$.title",
-        "chapterUrl": "$.id",
+        "chapterUrl": "$.url",
         "reverse": true
       },
       "ruleContent": {
         "imageList": "$.images"
+      },
+      "exploreUrl": "https://www.creative-comic.tw/api/v1/comic-catalog",
+      "ruleExplore": {
+        "itemList": "$.items",
+        "itemName": "$.title",
+        "itemUrl": "'https://www.creative-comic.tw/' + $.id",
+        "itemCover": "$.cover"
       }
     },
     {
-      "bookSourceName": "再漫画（公开可读内容）",
+      "bookSourceName": "再漫画",
       "bookSourceKey": "aurora.zh.zaimanhua",
       "bookSourceUrl": "https://manhua.zaimanhua.com",
       "bookSourceType": 1,
@@ -1832,7 +1862,7 @@
       "exploreUrl": "https://v4api.zaimanhua.com/app/v1/comic/rank/list?tag_id=0&page={{page}}"
     },
     {
-      "bookSourceName": "LINE WEBTOON（英文）",
+      "bookSourceName": "LINE WEBTOON · 英文",
       "bookSourceKey": "aurora.en.webtoons",
       "bookSourceUrl": "https://www.webtoons.com",
       "bookSourceType": 1,
@@ -1867,10 +1897,11 @@
       "ruleContent": {
         "imageList": "#_imageList > img[data-url]@data-url"
       },
-      "exploreUrl": "https://www.webtoons.com/en/ranking/trending"
+      "exploreUrl": "https://www.webtoons.com/en/ranking/trending",
+      "healthCheckQuery": "Tower"
     },
     {
-      "bookSourceName": "LINE WEBTOON（印尼文）",
+      "bookSourceName": "LINE WEBTOON · 印尼文",
       "bookSourceKey": "aurora.id.webtoons",
       "bookSourceUrl": "https://www.webtoons.com",
       "bookSourceType": 1,
@@ -1905,10 +1936,11 @@
       "ruleContent": {
         "imageList": "#_imageList > img[data-url]@data-url"
       },
-      "exploreUrl": "https://www.webtoons.com/id/ranking/trending"
+      "exploreUrl": "https://www.webtoons.com/id/ranking/trending",
+      "healthCheckQuery": "Tower"
     },
     {
-      "bookSourceName": "LINE WEBTOON（泰文）",
+      "bookSourceName": "LINE WEBTOON · 泰文",
       "bookSourceKey": "aurora.th.webtoons",
       "bookSourceUrl": "https://www.webtoons.com",
       "bookSourceType": 1,
@@ -1943,10 +1975,11 @@
       "ruleContent": {
         "imageList": "#_imageList > img[data-url]@data-url"
       },
-      "exploreUrl": "https://www.webtoons.com/th/ranking/trending"
+      "exploreUrl": "https://www.webtoons.com/th/ranking/trending",
+      "healthCheckQuery": "คู่หมั้นของฉันคืออดีตนักฆ่า"
     },
     {
-      "bookSourceName": "LINE WEBTOON（西班牙文）",
+      "bookSourceName": "LINE WEBTOON · 西班牙文",
       "bookSourceKey": "aurora.es.webtoons",
       "bookSourceUrl": "https://www.webtoons.com",
       "bookSourceType": 1,
@@ -1981,10 +2014,11 @@
       "ruleContent": {
         "imageList": "#_imageList > img[data-url]@data-url"
       },
-      "exploreUrl": "https://www.webtoons.com/es/ranking/trending"
+      "exploreUrl": "https://www.webtoons.com/es/ranking/trending",
+      "healthCheckQuery": "Tower"
     },
     {
-      "bookSourceName": "LINE WEBTOON（法文）",
+      "bookSourceName": "LINE WEBTOON · 法文",
       "bookSourceKey": "aurora.fr.webtoons",
       "bookSourceUrl": "https://www.webtoons.com",
       "bookSourceType": 1,
@@ -2019,10 +2053,11 @@
       "ruleContent": {
         "imageList": "#_imageList > img[data-url]@data-url"
       },
-      "exploreUrl": "https://www.webtoons.com/fr/ranking/trending"
+      "exploreUrl": "https://www.webtoons.com/fr/ranking/trending",
+      "healthCheckQuery": "Tower"
     },
     {
-      "bookSourceName": "LINE WEBTOON（德文）",
+      "bookSourceName": "LINE WEBTOON · 德文",
       "bookSourceKey": "aurora.de.webtoons",
       "bookSourceUrl": "https://www.webtoons.com",
       "bookSourceType": 1,
@@ -2057,10 +2092,11 @@
       "ruleContent": {
         "imageList": "#_imageList > img[data-url]@data-url"
       },
-      "exploreUrl": "https://www.webtoons.com/de/ranking/trending"
+      "exploreUrl": "https://www.webtoons.com/de/ranking/trending",
+      "healthCheckQuery": "Kaiserin"
     },
     {
-      "bookSourceName": "Sen Manga（仅热门目录检索）",
+      "bookSourceName": "Sen Manga",
       "contentUrl": "https://raw.senmanga.com/{{pathAfter:/}}",
       "bookSourceKey": "aurora.ja.senmanga",
       "bookSourceUrl": "https://raw.senmanga.com",
@@ -2104,7 +2140,7 @@
       "enable": true
     },
     {
-      "bookSourceName": "漫圈子（现漫集市）",
+      "bookSourceName": "漫圈子",
       "bookSourceKey": "aurora.zh.manquanzi",
       "bookSourceUrl": "http://www.9mqz.com",
       "bookSourceLang": "zh-Hans",
@@ -2180,7 +2216,7 @@
       }
     },
     {
-      "bookSourceName": "搜漫（Veryim 路径）",
+      "bookSourceName": "非常爱漫",
       "bookSourceKey": "aurora.zh.soman.veryim",
       "bookSourceUrl": "http://www.veryim.com",
       "bookSourceLang": "zh-Hans",
@@ -2216,7 +2252,7 @@
       "bookSourceType": 1
     },
     {
-      "bookSourceName": "漫画大全（仅首页目录检索）",
+      "bookSourceName": "漫画大全",
       "bookSourceKey": "aurora.zh.manhuadaquan",
       "bookSourceUrl": "http://www.yueman1.cc",
       "bookSourceLang": "zh-Hans",
@@ -2270,7 +2306,9 @@
       "chaptersUrl": "https://www.yydsmh.com/{{pathAfter:/}}",
       "contentUrl": "https://www.yydsmh.com/{{pathAfter:/}}",
       "allowedImageHosts": [
-        "tuer.justpic01pt.com"
+        "tuer.justpic01pt.com",
+        "pic.kasono.xyz",
+        "mkimg.kakeno.xyz"
       ],
       "ruleSearch": {
         "itemList": "$.data[*]",
@@ -2292,7 +2330,7 @@
         "chapterList": "#js_chapters li.comic-chapter-item a.comic-chapter-link[href]",
         "chapterName": "@title",
         "chapterUrl": "@href",
-        "reverse": true
+        "reverse": false
       },
       "ruleContent": {
         "imageList": "#imgsec .reader-pic-slot",
@@ -2346,7 +2384,7 @@
       "ruleContent": {
         "imageList": "#img-box img, .acgn-reader-chapter__item[chapter-pid] > img@src"
       },
-      "healthCheckQuery": "重生指引",
+      "healthCheckQuery": "DearDoor",
       "bookSourceKey": "485ad9a9d9e637e509f74929",
       "ruleExplore": {
         "itemList": "li.card a[href^='/book/']:has(.card-title)",
@@ -2356,7 +2394,7 @@
       }
     },
     {
-      "bookSourceName": "搜漫·极速漫画（连载目录）",
+      "bookSourceName": "极速漫画",
       "bookSourceKey": "aurora.zh.soman.jisu",
       "bookSourceUrl": "https://m.1kkk.com",
       "bookSourceLang": "zh-Hans",
@@ -2407,7 +2445,59 @@
         "itemUrl": "@href",
         "itemCover": "img@src"
       }
+    },
+    {
+      "bookSourceName": "野蛮漫画",
+      "bookSourceUrl": "https://yemancomic.com",
+      "bookSourceType": 1,
+      "enable": true,
+      "bookSourceLang": "zh-Hans",
+      "httpUserAgent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 Chrome/126.0 Mobile Safari/537.36",
+      "header": "Referer:https://yemancomic.com/",
+      "healthCheckQuery": "元尊",
+      "searchUrl": "https://yemancomic.com/api/front/index/search?key={{key}}",
+      "detailsUrl": "https://yemancomic.com/{{pathAfter:/}}",
+      "chaptersUrl": "https://yemancomic.com/{{pathAfter:/}}",
+      "contentUrl": "https://yemancomic.com/{{pathAfter:/}}",
+      "allowedImageHosts": [
+        "pic.kasono.xyz",
+        "mkimg.kakeno.xyz",
+        "mkimg.greenkosovo.com"
+      ],
+      "ruleSearch": {
+        "itemList": "$.data[*]",
+        "itemName": "$.name",
+        "itemUrl": "$.info_url",
+        "itemCover": "$.cover",
+        "itemAuthor": "$.author",
+        "itemDescription": "$.intro_des"
+      },
+      "ruleBookInfo": {
+        "name": "meta[property='og:novel:book_name']@content",
+        "cover": "meta[property='og:image']@content",
+        "author": "meta[property='og:novel:author']@content",
+        "genre": "meta[property='og:novel:category']@content",
+        "status": "meta[property='og:novel:status']@content",
+        "description": "meta[property='og:description']@content"
+      },
+      "ruleChapter": {
+        "chapterList": "#js_chapters li.comic-chapter-item a.comic-chapter-link[href]",
+        "chapterName": "@title",
+        "chapterUrl": "@href",
+        "reverse": false
+      },
+      "ruleContent": {
+        "imageList": "#imgsec .reader-pic-slot",
+        "htmlPageProfile": "yyds-batch-v1"
+      },
+      "bookSourceKey": "aurora.zh.yemancomic",
+      "ruleExplore": {
+        "itemList": "li.card a[href^='/book/']:has(.card-title)",
+        "itemName": ".card-title",
+        "itemUrl": "@href",
+        "itemCover": "img@data-src"
+      }
     }
   ],
-  "updatedAt": "2026-12-15"
+  "updatedAt": "2026-12-16"
 }
