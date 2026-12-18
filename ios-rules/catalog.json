@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 14,
+  "revision": 15,
   "minimumEngineVersion": 2,
   "requiredCapabilities": [
     "catalog.inventory.v1",
@@ -162,7 +162,15 @@
       "healthCheckQuery": "憧憬成为魔法少女",
       "contentUrl": "https://m.manhua456.com/{{pathAfter:/}}",
       "upgradeMediaToHttps": true,
-      "bookSourceKey": "48fd547fffa7d12b84f9075e"
+      "bookSourceKey": "48fd547fffa7d12b84f9075e",
+      "exploreUrl": "https://m.manhua456.com/update/",
+      "ruleExplore": {
+        "itemList": ".itemBox",
+        "itemName": ".itemTxt a.title",
+        "itemUrl": ".itemTxt a.title@href",
+        "itemCover": ".itemImg img@src",
+        "itemLatestChapter": "a.coll"
+      }
     },
     {
       "bookSourceName": "LINE WEBTOON · 繁體中文",
@@ -274,7 +282,8 @@
         "itemList": "a[href^='/book/']:has(img[alt])",
         "itemName": "img@alt",
         "itemUrl": "@href",
-        "itemCover": "img@data-src"
+        "itemCover": "img@data-src",
+        "itemLatestChapter": ".nmain_cl_newc p"
       },
       "ruleBookInfo": {
         "name": "meta[property='og:title']@content",
@@ -293,7 +302,15 @@
       "ruleContent": {
         "imageList": ".comicpage .imgpic img[data-original]@data-original"
       },
-      "healthCheckQuery": "斗罗大陆"
+      "healthCheckQuery": "斗罗大陆",
+      "exploreUrl": "https://www.mh250.com/top.html",
+      "ruleExplore": {
+        "itemList": "a[href^='/book/']:has(img[alt])",
+        "itemName": ".nmain_cl_tit",
+        "itemUrl": "@href",
+        "itemCover": "img@data-src",
+        "itemLatestChapter": ".nmain_cl_newc p"
+      }
     },
     {
       "bookSourceName": "图库漫画",
@@ -333,7 +350,15 @@
       "ruleContent": {
         "imageList": "img.no-drag[data-original]@data-original"
       },
-      "healthCheckQuery": "斗罗大陆"
+      "healthCheckQuery": "斗罗大陆",
+      "exploreUrl": "https://www.tuku.cc/rank/",
+      "ruleExplore": {
+        "itemList": ".rank-item",
+        "itemName": "a.rank-title",
+        "itemUrl": "a.rank-title@href",
+        "itemCover": "img[data-original]@data-original",
+        "itemLatestChapter": ".text-status-wrap .text-name"
+      }
     },
     {
       "bookSourceName": "BikaBika漫画",
@@ -394,7 +419,7 @@
         "itemList": ".common-comic-item, li.comic-item, .comic-list-item",
         "itemName": "a.cover img@alt",
         "itemUrl": "a.cover@href",
-        "itemCover": "a.cover img@data-original"
+        "itemCover": "a.cover img@src"
       },
       "ruleBookInfo": {
         "name": ".j-comic-title, h1.comic-name",
@@ -412,12 +437,14 @@
         "imageList": "li.comic-page img[src^='http']@src"
       },
       "ruleExplore": {
-        "itemList": "a[href^='/index.php/comic/']:has(img[alt])",
-        "itemName": "img@alt",
-        "itemUrl": "@href",
-        "itemCover": "img@data-src"
+        "itemList": "li.comic-item:has(a[href^='/index.php/comic/'])",
+        "itemName": ".comic-name",
+        "itemUrl": "a@href",
+        "itemCover": "img.cover@data-src",
+        "itemLatestChapter": ".comic-tip"
       },
-      "healthCheckQuery": "斗罗大陆"
+      "healthCheckQuery": "斗罗大陆",
+      "exploreUrl": "https://www.360mh.cc/index.php/category/order/hits/page/1"
     },
     {
       "bookSourceName": "zero搬运网",
@@ -437,7 +464,8 @@
         "itemList": "a[href*='/details/?kuid=']:has(h3)",
         "itemName": "h3",
         "itemUrl": "@href",
-        "itemCover": "img@src"
+        "itemCover": "img@src",
+        "itemLatestChapter": "p.manga-card-meta"
       },
       "ruleBookInfo": {
         "name": "main h1",
@@ -453,7 +481,14 @@
       "ruleContent": {
         "imageList": "#image-container img.manga-image@src"
       },
-      "healthCheckQuery": "公寓"
+      "healthCheckQuery": "公寓",
+      "ruleExplore": {
+        "itemList": "a[href*='/details/?kuid=']:has(h3)",
+        "itemName": "h3",
+        "itemUrl": "@href",
+        "itemCover": "img@src",
+        "itemLatestChapter": "p.manga-card-meta"
+      }
     },
     {
       "bookSourceName": "ant搬运网",
@@ -553,7 +588,8 @@
         "itemList": "ul.divide-y.divide-gray-100 > li:has(a.flex-shrink-0[href^='/manhua/detail/'])",
         "itemName": "h2 a",
         "itemUrl": "a.flex-shrink-0@href",
-        "itemCover": "img[data-cover]@src"
+        "itemCover": "img[data-cover]@src",
+        "itemLatestChapter": "a[href^='/manhua/chapter/']"
       },
       "ruleBookInfo": {
         "name": "h1[itemprop='name']",
@@ -574,7 +610,8 @@
         "itemList": "a.comic-card[href^='/manhua/detail/'][title]",
         "itemName": "@title",
         "itemUrl": "@href",
-        "itemCover": "img@src"
+        "itemCover": "img@src",
+        "itemLatestChapter": "p"
       }
     },
     {
@@ -671,7 +708,15 @@
         }
       },
       "detailsUrl": "https://m.sisimanhua.com/manhua/{{lastPathSegment}}/",
-      "healthCheckQuery": "斗罗大陆"
+      "healthCheckQuery": "斗罗大陆",
+      "exploreUrl": "https://m.sisimanhua.com/new/",
+      "ruleExplore": {
+        "itemList": ".itemBox",
+        "itemName": ".itemTxt a.title",
+        "itemUrl": ".itemTxt a.title@href",
+        "itemCover": ".itemImg img@src",
+        "itemLatestChapter": ".itemTxt p.txtItme"
+      }
     },
     {
       "bookSourceName": "泰拉记事社",
@@ -806,6 +851,13 @@
       },
       "ruleContent": {
         "encryptedImages": "kaixinman-params-v1"
+      },
+      "exploreUrl": "https://www.kaixinman.com/update",
+      "ruleExplore": {
+        "itemList": ".comic-item:has(.comic-cover[data-original^='https://img.kaixinman.com/cover/'])",
+        "itemName": ".comic-info h4 a",
+        "itemUrl": ".comic-info h4 a@href",
+        "itemCover": ".comic-cover[data-original]@data-original"
       }
     },
     {
@@ -2316,7 +2368,8 @@
         "itemUrl": "$.info_url",
         "itemCover": "$.cover",
         "itemAuthor": "$.author",
-        "itemDescription": "$.intro_des"
+        "itemDescription": "$.intro_des",
+        "itemLatestChapter": "$.lastchapter"
       },
       "ruleBookInfo": {
         "name": "meta[property='og:novel:book_name']@content",
@@ -2366,7 +2419,8 @@
         "itemCover": "$.cover",
         "itemAuthor": "$.author",
         "itemDescription": "$.intro_des",
-        "filterTitle": true
+        "filterTitle": true,
+        "itemLatestChapter": "$.lastchapter"
       },
       "ruleBookInfo": {
         "name": "meta[property='og:novel:book_name']@content",
@@ -2387,11 +2441,13 @@
       "healthCheckQuery": "DearDoor",
       "bookSourceKey": "485ad9a9d9e637e509f74929",
       "ruleExplore": {
-        "itemList": "li.card a[href^='/book/']:has(.card-title)",
-        "itemName": ".card-title",
+        "itemList": "li.comic-item a[href^='/book/']",
+        "itemName": "p.title",
         "itemUrl": "@href",
-        "itemCover": "img@data-src"
-      }
+        "itemCover": ".thumbnail img@src",
+        "itemLatestChapter": ".thumbnail .chapter"
+      },
+      "exploreUrl": "https://www.aymry.com/lists/9/%E5%85%A8%E9%83%A8/3/1.html"
     },
     {
       "bookSourceName": "极速漫画",
@@ -2444,7 +2500,8 @@
         "itemName": "@title",
         "itemUrl": "@href",
         "itemCover": "img@src"
-      }
+      },
+      "exploreUrl": "https://m.1kkk.com/manhua-rank/"
     },
     {
       "bookSourceName": "野蛮漫画",
@@ -2470,7 +2527,8 @@
         "itemUrl": "$.info_url",
         "itemCover": "$.cover",
         "itemAuthor": "$.author",
-        "itemDescription": "$.intro_des"
+        "itemDescription": "$.intro_des",
+        "itemLatestChapter": "$.lastchapter"
       },
       "ruleBookInfo": {
         "name": "meta[property='og:novel:book_name']@content",
