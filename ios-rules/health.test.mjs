@@ -131,19 +131,21 @@ test('retained r20 sites have discovery, query, chapters and reader fields', () 
   }
 });
 
-test('r21 distinguishes ranking and updates, and removes the unreliable source', () => {
+test('discovery has distinct ranked routes and keeps the retired source out', () => {
   const c = JSON.parse(readFileSync(new URL('./catalog.json', import.meta.url)));
-  assert.ok(c.revision >= 21);
-  if (c.revision === 21) assert.equal(c.sources.length, 47);
+  assert.ok(c.revision >= 22);
+  if (c.revision === 22) assert.equal(c.sources.length, 47);
   assert.ok(!c.sources.some(r => r.bookSourceKey === 'aurora.zh.fumanhua2' ||
     r.bookSourceName === '腐漫画' || r.bookSourceUrl === 'https://www.fumanhua2.com'));
   const byKey = key => c.sources.find(r => r.bookSourceKey === 'aurora.zh.' + key);
   const yy = byKey('waiwaimhx');
-  assert.equal(yy.exploreUrl, 'https://m.waiwaimhx.com/top');
-  assert.equal(yy.popularUrl, 'https://m.waiwaimhx.com/lists');
-  assert.equal(yy.ruleExplore.itemList, 'div.classification');
-  assert.equal(yy.ruleExplore.itemCover, 'img.tit_img@data-src');
-  assert.equal(yy.ruleExplore.itemUrl, 'h2 a@href');
+  assert.deepEqual([yy.exploreUrl, yy.popularUrl, yy.latestUrl],
+    ['/top/allfav.html', '/top', '/lists'].map(path => 'https://m.waiwaimhx.com' + path));
+  assert.equal(yy.ruleExplore.itemList, "div.classification, .works_recommend ul > a[href^='/book/']");
+  assert.equal(yy.ruleExplore.itemName, 'img@alt');
+  assert.equal(yy.ruleExplore.itemCover, 'img@data-src');
+  assert.equal(yy.ruleExplore.itemUrl, "a[href^='/book/']@href");
+  assert.equal(yy.ruleSearch.itemUrl, 'h2 a@href');
   const hm = byKey('hmwu');
   assert.equal(hm.exploreUrl, 'https://www.hmwu.cc/new/');
   assert.equal(hm.popularUrl, 'https://www.hmwu.cc/top/');

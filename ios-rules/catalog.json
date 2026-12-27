@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 21,
+  "revision": 22,
   "minimumEngineVersion": 2,
   "requiredCapabilities": [
     "catalog.inventory.v1",
@@ -1852,7 +1852,7 @@
       "httpUserAgent": "Mozilla/5.0",
       "header": "Referer:https://m.waiwaimhx.com/",
       "searchUrl": "https://m.waiwaimhx.com/search?searchkey={{key}}",
-      "exploreUrl": "https://m.waiwaimhx.com/top",
+      "exploreUrl": "https://m.waiwaimhx.com/top/allfav.html",
       "healthCheckQuery": "反目成仇",
       "allowedImageHosts": [
         "123.77comic.com"
@@ -1865,10 +1865,10 @@
         "itemLatestChapter": "p.describe a"
       },
       "ruleExplore": {
-        "itemList": "div.classification",
-        "itemName": "h2 a",
-        "itemUrl": "h2 a@href",
-        "itemCover": "img.tit_img@data-src",
+        "itemList": "div.classification, .works_recommend ul > a[href^='/book/']",
+        "itemName": "img@alt",
+        "itemUrl": "a[href^='/book/']@href",
+        "itemCover": "img@data-src",
         "itemLatestChapter": "p.describe a"
       },
       "ruleBookInfo": {
@@ -1886,7 +1886,8 @@
         "imageList": "img.man_img@data-src"
       },
       "bookSourceKey": "aurora.zh.waiwaimhx",
-      "popularUrl": "https://m.waiwaimhx.com/lists"
+      "popularUrl": "https://m.waiwaimhx.com/top",
+      "latestUrl": "https://m.waiwaimhx.com/lists"
     },
     {
       "bookSourceName": "W漫画",
