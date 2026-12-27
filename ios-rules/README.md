@@ -146,10 +146,12 @@ YYDS漫画和野蛮漫画的部分封面已迁到新域名。第 35 版未接受
 
 ## 开发者日常更新
 
-1. 编辑 `catalog.json`，保留既有 `bookSourceKey`，每次内容变更增加 `revision`。
-2. 在测试分支验证目标来源的搜索、详情、目录、整章图片和本地续读；分别记录能力支持与现场健康结果。
-3. 推送 main。`Sign iOS rule catalog` 工作流使用 Actions Secret `IOS_RULE_SIGNING_PRIVATE_KEY` 签名并提交 `catalog.signed.json`。
-4. 检查签名工作流成功，再执行 `node ios-rules/sign.mjs --verify`；用户下次检查订阅即可收到兼容的修复。
+1. 编辑 `ios-rules/catalog.json`，保留既有 `bookSourceKey`。签名时会对照上一份有效签名。若内容变了但版本号未变，脚本自动加一。已指定更高版本时沿用该版本，版本倒退时停止发布。
+2. 验证目标来源的发现、搜索、详情、目录、整章下载和本地续读。运行 `node --test ios-rules/health.test.mjs ios-rules/sign.test.mjs`。
+3. 正常推送目录到 `main` 时，已有的 `Sign iOS rule catalog` 工作流会签名、验证，并将目录与签名一起提交。如果选择跳过 CI，先在本地签名并执行 `node ios-rules/sign.mjs --verify`，将两份文件一起推送。
+4. 发布后从正式订阅地址回读 `catalog.signed.json`，核对有效载荷、签名和版本。只在本地编辑、签名或提交，手机都收不到改动。
+
+喵页 0.1.0（45）会在已订阅、启用且联网的情况下，进入前台时检查更新，持续前台运行时每 5 分钟检查一次。应用验签并检查兼容性后自动应用新版本。无需删除或重新导入仓库。手动恢复旧版后会等下一个更高版本。
 
 签名封装是独立发布单元。原始目录先发布、签名任务尚未完成时，用户继续读取上一次完整签名目录，不读取半成品。
 

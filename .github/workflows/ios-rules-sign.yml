@@ -15,17 +15,19 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - name: Test catalog versioning
+        run: node --test ios-rules/sign.test.mjs
       - name: Sign and verify
         run: |
           node ios-rules/sign.mjs
           node ios-rules/sign.mjs --verify
         env:
           IOS_RULE_SIGNING_PRIVATE_KEY: ${{ secrets.IOS_RULE_SIGNING_PRIVATE_KEY }}
-      - name: Commit signed envelope
+      - name: Commit catalog revision and signed envelope together
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add ios-rules/catalog.signed.json
+          git add ios-rules/catalog.json ios-rules/catalog.signed.json
           if ! git diff --cached --quiet; then
             git commit -m 'Update signed iOS rule catalog'
             git push
