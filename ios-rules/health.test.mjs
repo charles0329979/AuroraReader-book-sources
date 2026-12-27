@@ -67,9 +67,9 @@ test('r18 keeps one entry per new source, the approved routes and the public rea
     assert.equal(c.sources.some(r => r.bookSourceKey === id), false, id);
   }
   const byID = new Map(c.sources.map(r => [r.bookSourceKey, r]));
-  assert.equal(c.sources.length, 43);
+  if (c.revision === 18) assert.equal(c.sources.length, 43);
   assert.equal(byID.size, c.sources.length);
-  assert.equal(new Set(c.sources.map(r => r.bookSourceUrl)).size, 35);
+  if (c.revision <= 19) assert.equal(new Set(c.sources.map(r => r.bookSourceUrl)).size, 35);
   const manman = byID.get('aurora.zh.manman');
   assert.equal(manman.chapterProfile, 'manman-free-catalog-v1');
   assert.equal(manman.bookSourceUrl, 'https://m.manmanapp.com');
@@ -80,6 +80,68 @@ test('r18 keeps one entry per new source, the approved routes and the public rea
   assert.equal(raw.documentProfile, undefined);
   assert.equal(raw.ruleContent.imageList, 'main img.readerPage[src]@src');
   assert.equal(candidate(c).changes.length, 0);
+});
+
+test('r19 has one Chinese edition per multilingual site and preserves all 35 sites', () => {
+  const c = JSON.parse(readFileSync(new URL('./catalog.json', import.meta.url)));
+  assert.ok(c.revision >= 19);
+  assert.equal(c.sources.length, new Set(c.sources.map(r => r.bookSourceUrl)).size);
+  const editions = c.sources.filter(r => ['https://mangadex.org', 'https://www.webtoons.com'].includes(r.bookSourceUrl));
+  assert.deepEqual(editions.map(r => r.bookSourceKey).sort(), ['aurora.zh.mangadex', 'aurora.zh.webtoons.zh-hant']);
+  const dex = editions.find(r => r.bookSourceKey === 'aurora.zh.mangadex');
+  assert.equal(dex.bookSourceLang, 'zh-Hans');
+  for (const url of [dex.searchUrl, dex.exploreUrl, dex.popularUrl, dex.latestUrl]) {
+    assert.deepEqual(new URL(url).searchParams.getAll('availableTranslatedLanguage[]'), ['zh']);
+  }
+  assert.deepEqual(new URL(dex.chaptersUrl).searchParams.getAll('translatedLanguage[]'), ['zh']);
+  const line = editions.find(r => r.bookSourceKey === 'aurora.zh.webtoons.zh-hant');
+  assert.equal(line.bookSourceLang, 'zh-Hant');
+  for (const url of [line.searchUrl, line.exploreUrl, line.popularUrl]) {
+    assert.ok(new URL(url).pathname.startsWith('/zh-hant/'));
+  }
+});
+
+test('r20 adds thirteen distinct sources with discovery, query, chapters and reader fields', () => {
+  const c = JSON.parse(readFileSync(new URL('./catalog.json', import.meta.url)));
+  assert.ok(c.revision >= 20);
+  const hosts = ['www.haokantxt.com', 'm.rungesc.com', 'www.manhuahome.com', 'songzimanhua.com',
+    'm.waiwaimhx.com', 'www.wmanhua.com', 'www.manhuaku.com.cn', 'kkwebtoon.com',
+    'www.dingmanhua.com', 'www.qipamh.com', 'www.fumanhua2.com', 'www.hmwu.cc', 'www.ybsight.com'];
+  if (c.revision === 20) assert.equal(c.sources.length, 35 + hosts.length);
+  for (const host of hosts) {
+    const matches = c.sources.filter(s => s.bookSourceUrl === 'https://' + host);
+    assert.equal(matches.length, 1, host);
+    const [r] = matches;
+    assert.ok(r.enable && r.healthCheckQuery && r.allowedImageHosts.length, host);
+    for (const endpoint of [r.searchUrl, r.exploreUrl]) assert.equal(new URL(endpoint).origin, r.bookSourceUrl);
+    assert.ok(r.searchUrl.includes('{{key}}'));
+    for (const list of [r.ruleSearch, r.ruleExplore]) {
+      assert.ok(list.itemList && list.itemName && list.itemUrl && list.itemCover, host);
+    }
+    assert.ok(r.ruleChapter.chapterList && r.ruleChapter.chapterName && r.ruleChapter.chapterUrl, host);
+    assert.ok(r.ruleContent.imageList || r.ruleContent.numberedImages || r.ruleContent.htmlPageProfile, host);
+    if (['www.wmanhua.com', 'www.manhuaku.com.cn', 'www.dingmanhua.com'].includes(host)) {
+      assert.equal(r.chapterProfile, 'public-comic-catalog-v1');
+    }
+    if (host === 'www.hmwu.cc') assert.ok(r.ruleChapter.nextPageSelector);
+  }
+  for (const mirror of ['www.guazimanhua.com', 'm.mhkami.com', '2cycomic.com', 'zcymh.com']) {
+    assert.ok(!c.sources.some(r => new URL(r.bookSourceUrl).hostname === mirror));
+  }
+});
+
+test('discovery uses the desktop rank and distinct approved fallback routes', () => {
+  const c = JSON.parse(readFileSync(new URL('./catalog.json', import.meta.url)));
+  const rule = name => c.sources.find(r => r.bookSourceKey === 'aurora.zh.' + name);
+  assert.equal(rule('dumanwu').exploreUrl, 'https://www.dumanwu.com/rank/5');
+  assert.equal(rule('dumanwu').ruleExplore.itemUrl, '.likeinfo a[href]@abs:href');
+  const boylove = rule('boylove.public');
+  assert.equal(new URL(boylove.exploreUrl).origin, boylove.bookSourceUrl);
+  assert.equal(new URL(boylove.popularUrl).origin, 'https://boylove.cc');
+  const yeman = rule('yemancomic');
+  assert.equal(new URL(yeman.popularUrl).origin, yeman.bookSourceUrl);
+  assert.notEqual(yeman.exploreUrl, yeman.popularUrl);
+  assert.ok(yeman.ruleExplore.itemList.includes('.comic-sort'));
 });
 
 test('the r15 route updates match the active routes and are idempotent', () => {
