@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 20,
+  "revision": 21,
   "minimumEngineVersion": 2,
   "requiredCapabilities": [
     "catalog.inventory.v1",
@@ -1852,7 +1852,7 @@
       "httpUserAgent": "Mozilla/5.0",
       "header": "Referer:https://m.waiwaimhx.com/",
       "searchUrl": "https://m.waiwaimhx.com/search?searchkey={{key}}",
-      "exploreUrl": "https://m.waiwaimhx.com/",
+      "exploreUrl": "https://m.waiwaimhx.com/top",
       "healthCheckQuery": "反目成仇",
       "allowedImageHosts": [
         "123.77comic.com"
@@ -1865,10 +1865,11 @@
         "itemLatestChapter": "p.describe a"
       },
       "ruleExplore": {
-        "itemList": "div.works_recommend ul > a[href]",
-        "itemName": "img@alt",
-        "itemUrl": "@href",
-        "itemCover": "img@src"
+        "itemList": "div.classification",
+        "itemName": "h2 a",
+        "itemUrl": "h2 a@href",
+        "itemCover": "img.tit_img@data-src",
+        "itemLatestChapter": "p.describe a"
       },
       "ruleBookInfo": {
         "name": "h1.title@ownText()",
@@ -1884,7 +1885,8 @@
       "ruleContent": {
         "imageList": "img.man_img@data-src"
       },
-      "bookSourceKey": "aurora.zh.waiwaimhx"
+      "bookSourceKey": "aurora.zh.waiwaimhx",
+      "popularUrl": "https://m.waiwaimhx.com/lists"
     },
     {
       "bookSourceName": "W漫画",
@@ -2114,50 +2116,6 @@
       "bookSourceKey": "aurora.zh.qipamh"
     },
     {
-      "bookSourceName": "腐漫画",
-      "bookSourceUrl": "https://www.fumanhua2.com",
-      "bookSourceType": 1,
-      "enable": true,
-      "bookSourceLang": "zh-Hans",
-      "httpUserAgent": "Mozilla/5.0",
-      "header": "Referer:https://www.fumanhua2.com/",
-      "searchUrl": "https://www.fumanhua2.com/search/?q={{key}}",
-      "exploreUrl": "https://www.fumanhua2.com/",
-      "healthCheckQuery": "星球大战：TIE战斗",
-      "allowedImageHosts": [
-        "img.ddmhjpg.top",
-        "img.fumanhua2.com"
-      ],
-      "ruleSearch": {
-        "itemList": ".h-card",
-        "itemName": ".cover img@alt",
-        "itemUrl": ".cover a@href",
-        "itemCover": ".cover img@data-src",
-        "itemLatestChapter": ".info > div:nth-child(2)"
-      },
-      "ruleExplore": {
-        "itemList": ".v-card .cover a[href^='/manhua/']",
-        "itemName": "img@alt",
-        "itemUrl": "@href",
-        "itemCover": "img@data-src"
-      },
-      "ruleBookInfo": {
-        "name": "h1",
-        "cover": "meta[property='og:image']@content",
-        "description": "meta[name='description']@content"
-      },
-      "ruleChapter": {
-        "chapterList": ".chapter-list li a.chapter-link[href]",
-        "chapterName": ".chapter-name",
-        "chapterUrl": "@href",
-        "reverse": false
-      },
-      "ruleContent": {
-        "imageList": ".comic-images img.lazy@data-src"
-      },
-      "bookSourceKey": "aurora.zh.fumanhua2"
-    },
-    {
       "bookSourceName": "乐乐韩漫",
       "bookSourceUrl": "https://www.hmwu.cc",
       "bookSourceType": 1,
@@ -2166,7 +2124,7 @@
       "httpUserAgent": "Mozilla/5.0",
       "header": "Referer:https://www.hmwu.cc/",
       "searchUrl": "https://www.hmwu.cc/e/search/index.php?keyboard={{key}}&show=title%2Cwriter%2Cbyr&searchget=1",
-      "exploreUrl": "https://www.hmwu.cc/",
+      "exploreUrl": "https://www.hmwu.cc/new/",
       "healthCheckQuery": "美丽新世界",
       "allowedImageHosts": [
         "img1.du8.in"
@@ -2178,10 +2136,11 @@
         "itemCover": "img@src"
       },
       "ruleExplore": {
-        "itemList": "a.img[href^='/comic']",
-        "itemName": "img@alt",
-        "itemUrl": "@href",
-        "itemCover": "img@src"
+        "itemList": "dl",
+        "itemName": "dt img@alt",
+        "itemUrl": "dt a@href",
+        "itemCover": "dt img@src",
+        "itemLatestChapter": "dd.book_other a[title]"
       },
       "ruleBookInfo": {
         "name": "h1",
@@ -2199,7 +2158,8 @@
       "ruleContent": {
         "imageList": ".font_max img[data-original]@data-original"
       },
-      "bookSourceKey": "aurora.zh.hmwu"
+      "bookSourceKey": "aurora.zh.hmwu",
+      "popularUrl": "https://www.hmwu.cc/top/"
     },
     {
       "bookSourceName": "BL漫画",

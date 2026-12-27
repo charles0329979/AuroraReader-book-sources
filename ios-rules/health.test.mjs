@@ -101,12 +101,13 @@ test('r19 has one Chinese edition per multilingual site and preserves all 35 sit
   }
 });
 
-test('r20 adds thirteen distinct sources with discovery, query, chapters and reader fields', () => {
+test('retained r20 sites have discovery, query, chapters and reader fields', () => {
   const c = JSON.parse(readFileSync(new URL('./catalog.json', import.meta.url)));
   assert.ok(c.revision >= 20);
   const hosts = ['www.haokantxt.com', 'm.rungesc.com', 'www.manhuahome.com', 'songzimanhua.com',
     'm.waiwaimhx.com', 'www.wmanhua.com', 'www.manhuaku.com.cn', 'kkwebtoon.com',
-    'www.dingmanhua.com', 'www.qipamh.com', 'www.fumanhua2.com', 'www.hmwu.cc', 'www.ybsight.com'];
+    'www.dingmanhua.com', 'www.qipamh.com', 'www.hmwu.cc', 'www.ybsight.com'];
+  if (c.revision === 20) hosts.push('www.fumanhua2.com');
   if (c.revision === 20) assert.equal(c.sources.length, 35 + hosts.length);
   for (const host of hosts) {
     const matches = c.sources.filter(s => s.bookSourceUrl === 'https://' + host);
@@ -127,6 +128,31 @@ test('r20 adds thirteen distinct sources with discovery, query, chapters and rea
   }
   for (const mirror of ['www.guazimanhua.com', 'm.mhkami.com', '2cycomic.com', 'zcymh.com']) {
     assert.ok(!c.sources.some(r => new URL(r.bookSourceUrl).hostname === mirror));
+  }
+});
+
+test('r21 distinguishes ranking and updates, and removes the unreliable source', () => {
+  const c = JSON.parse(readFileSync(new URL('./catalog.json', import.meta.url)));
+  assert.ok(c.revision >= 21);
+  if (c.revision === 21) assert.equal(c.sources.length, 47);
+  assert.ok(!c.sources.some(r => r.bookSourceKey === 'aurora.zh.fumanhua2' ||
+    r.bookSourceName === '腐漫画' || r.bookSourceUrl === 'https://www.fumanhua2.com'));
+  const byKey = key => c.sources.find(r => r.bookSourceKey === 'aurora.zh.' + key);
+  const yy = byKey('waiwaimhx');
+  assert.equal(yy.exploreUrl, 'https://m.waiwaimhx.com/top');
+  assert.equal(yy.popularUrl, 'https://m.waiwaimhx.com/lists');
+  assert.equal(yy.ruleExplore.itemList, 'div.classification');
+  assert.equal(yy.ruleExplore.itemCover, 'img.tit_img@data-src');
+  assert.equal(yy.ruleExplore.itemUrl, 'h2 a@href');
+  const hm = byKey('hmwu');
+  assert.equal(hm.exploreUrl, 'https://www.hmwu.cc/new/');
+  assert.equal(hm.popularUrl, 'https://www.hmwu.cc/top/');
+  assert.equal(hm.ruleExplore.itemList, 'dl');
+  assert.equal(hm.ruleExplore.itemUrl, 'dt a@href');
+  assert.equal(hm.ruleExplore.itemCover, 'dt img@src');
+  for (const rule of [yy, hm]) {
+    assert.equal(rule.ruleExplore.itemName.length > 0, true);
+    assert.ok(rule.ruleExplore.itemLatestChapter);
   }
 });
 
