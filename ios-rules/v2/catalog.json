@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 36,
+  "revision": 38,
   "minimumEngineVersion": 3,
   "requiredCapabilities": [
     "catalog.inventory.v1",
@@ -1961,7 +1961,72 @@
             }
           ]
         }
-      ]
+      ],
+      "discoverySnapshot": {
+        "date": "2027-01-02",
+        "items": [
+          {
+            "title": "BroKen",
+            "url": "https://fulovehouse.net/35041",
+            "cover": "https://img.fulovehouse.net/bookimages/img/20261030/db079732e93b71839240b122b8a2fdd5.webp"
+          },
+          {
+            "title": "不幸的参数",
+            "url": "https://fulovehouse.net/31898",
+            "cover": "https://img.fulovehouse.net/bookimages/img/20260126/020077d88a9d6bbfcdf0818e208d46ae.webp"
+          },
+          {
+            "title": "The Taming",
+            "url": "https://fulovehouse.net/31661",
+            "cover": "https://img.fulovehouse.net/bookimages/img/20251115/54197bccfa21bfa9364fcf0d6fe97c6d.webp"
+          },
+          {
+            "title": "和平主义",
+            "url": "https://fulovehouse.net/31179",
+            "cover": "https://img.fulovehouse.net/bookimages/img/20250613/33606e21b27baa8f8bdb82cb47a9c85e.webp"
+          },
+          {
+            "title": "公私分明/拜托，请公私分明！",
+            "url": "https://fulovehouse.net/18179",
+            "cover": "https://img.fulovehouse.net/bookimages/img/20230519/436a93f60ca396f96b50347f841f05d6.webp"
+          },
+          {
+            "title": "初次的夏天",
+            "url": "https://fulovehouse.net/28830",
+            "cover": "https://img.fulovehouse.net/bookimages/img/20241012/ebf8f1850e496906cc89c95f0a1a4861.webp"
+          },
+          {
+            "title": "两虎相争",
+            "url": "https://fulovehouse.net/26465",
+            "cover": "https://img.fulovehouse.net/bookimages/img/20240725/5b98bd6ee3dead57b2226fa327bea517.webp"
+          },
+          {
+            "title": "替罪羊",
+            "url": "https://fulovehouse.net/31296",
+            "cover": "https://img.fulovehouse.net/bookimages/img/20250721/a44127dd72fe2b2d2189f36593b24660.webp"
+          },
+          {
+            "title": "耀眼的呼吸",
+            "url": "https://fulovehouse.net/31331",
+            "cover": "https://img.fulovehouse.net/bookimages/img/20250731/7440285b6cedfebcd1e1f011d2a2e0e9.webp"
+          },
+          {
+            "title": "我的惊悚宝贝【无码】",
+            "url": "https://fulovehouse.net/31470",
+            "cover": "https://img.fulovehouse.net/bookimages/img/20250915/d436c907fbff351b9d668cd8e1cc3af5.webp"
+          },
+          {
+            "title": "最后的预言【无码】",
+            "url": "https://fulovehouse.net/34524",
+            "cover": "https://img.fulovehouse.net/bookimages/img/20261012/ea84ca0c84a0b101b860c02049da642b.webp"
+          },
+          {
+            "title": "狗与温暖的热水器【无码】",
+            "url": "https://fulovehouse.net/31202",
+            "cover": "https://img.fulovehouse.net/bookimages/img/20250618/c0ddded88546eeb173857428352f7390.webp"
+          }
+        ]
+      }
     },
     {
       "bookSourceKey": "aurora.ja.rawkuma",
@@ -4026,12 +4091,13 @@
     "aurora.zh.boylove.public": {
       "documents": {
         "fulovehouse.net": [
-          "boylove.cc",
-          "boylove4.xyz"
+          "fuloveboy6.com",
+          "boylove.cc"
         ]
       },
       "images": {
         "img.fulovehouse.net": [
+          "img.fuloveboy6.com",
           "img.boylove.cc",
           "img.boylove4.xyz",
           "img.fulovehouse.net"
