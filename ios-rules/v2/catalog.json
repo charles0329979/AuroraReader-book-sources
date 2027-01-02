@@ -1,0 +1,3447 @@
+{
+  "schemaVersion": 1,
+  "revision": 30,
+  "minimumEngineVersion": 3,
+  "requiredCapabilities": [
+    "catalog.inventory.v1",
+    "catalog.signatures.v1",
+    "catalog.routes.v1",
+    "catalog.policies.v1"
+  ],
+  "sources": [
+    {
+      "bookSourceName": "包子漫画",
+      "bookSourceUrl": "https://cn.bzmgcn.com",
+      "bookSourceType": 1,
+      "enable": true,
+      "bookSourceLang": "zh-Hans",
+      "httpUserAgent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 Chrome/126.0 Mobile Safari/537.36",
+      "header": "Referer:https://cn.webmota.com/",
+      "searchUrl": "https://cn.webmota.com/search?q={{key}}",
+      "popularUrl": "https://cn.webmota.com/classify?page={{page}}",
+      "latestUrl": "https://cn.webmota.com/list/new",
+      "detailsUrl": "https://cn.webmota.com/comic/{{pathAfter:/comic/}}",
+      "chaptersUrl": "https://cn.webmota.com/comic/{{pathAfter:/comic/}}",
+      "contentUrl": "https://cn.webmota.com/comic/chapter/{{query:comic_id}}/{{query:section_slot}}_{{query:chapter_slot}}.html",
+      "healthCheckQuery": "妖神记",
+      "allowedHosts": [
+        "cn.cnbzmg.com",
+        "cn.webmota.com"
+      ],
+      "allowedImageHosts": [
+        "static-tw.baozimh.com",
+        "s2.baozimh.com",
+        "s1.bzcdn.net",
+        "s2.bzcdn.net",
+        "s3.bzcdn.net",
+        "s4.bzcdn.net",
+        "s5.bzcdn.net",
+        "s6.bzcdn.net",
+        "s7.bzcdn.net",
+        "s8.bzcdn.net"
+      ],
+      "ruleSearch": {
+        "itemList": ".comics-card",
+        "itemName": ".comics-card__title",
+        "itemUrl": ".comics-card__poster@href",
+        "itemCover": ".comics-card__poster amp-img@src",
+        "itemAuthor": ".tags"
+      },
+      "ruleBookInfo": {
+        "name": "h1.comics-detail__title",
+        "cover": "meta[name='og:image']@content",
+        "author": "h2.comics-detail__author",
+        "description": "p.comics-detail__desc",
+        "genre": ".tag-list span.tag"
+      },
+      "ruleChapter": {
+        "chapterList": "#chapter-items .comics-chapters, #chapters_other_list .comics-chapters",
+        "chapterName": "text()",
+        "chapterUrl": "a@href",
+        "reverse": true
+      },
+      "ruleContent": {
+        "imageList": ".comic-contain amp-img.comic-contain__item@data-src",
+        "htmlPageProfile": "baozi-amp-v1"
+      },
+      "bookSourceKey": "736f6ec664a5b3c95f78bb03",
+      "exploreUrl": "https://cn.webmota.com/classify?page={{page}}",
+      "sourcePolicy": {
+        "baseURL": "https://cn.bzmgcn.com",
+        "documentHosts": [
+          "cn.bzmgcn.com",
+          "cn.cnbzmg.com",
+          "cn.webmota.com",
+          "www.twbzmg.com"
+        ],
+        "imageHosts": [
+          "static-tw.baozimh.com",
+          "s2.baozimh.com",
+          "s1.bzcdn.net",
+          "s2.bzcdn.net",
+          "s3.bzcdn.net",
+          "s4.bzcdn.net",
+          "s5.bzcdn.net",
+          "s6.bzcdn.net",
+          "s7.bzcdn.net",
+          "s8.bzcdn.net"
+        ]
+      }
+    },
+    {
+      "bookSourceName": "可漫画",
+      "bookSourceUrl": "https://www.dmanhua.com",
+      "bookSourceType": 1,
+      "enable": true,
+      "bookSourceLang": "zh-Hans",
+      "httpUserAgent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 Chrome/139 Mobile Safari/537.36",
+      "header": "Referer:https://www.dmanhua.com/",
+      "searchUrl": "https://www.dmanhua.com/search?query={{key}}&page={{page}}",
+      "popularUrl": "https://www.dmanhua.com/sort?category=0&tag=0&page={{page}}",
+      "latestUrl": "https://www.dmanhua.com",
+      "allowedImageHosts": [
+        "image1.dmanhua.com"
+      ],
+      "ruleSearch": {
+        "itemList": "a[href^=/comic/]:has(article.card)",
+        "itemName": ".cardtitle",
+        "itemUrl": "@href",
+        "itemCover": "img@data-src"
+      },
+      "ruleBookInfo": {
+        "name": ".info h1",
+        "cover": "img.cover@data-src",
+        "author": ".info .author:contains(作者)",
+        "genre": ".info .author:contains(标签)",
+        "status": ".info .status",
+        "description": ".description"
+      },
+      "ruleChapter": {
+        "chapterList": "a.chaper-btn[href^=/chapter/]",
+        "chapterName": "text()",
+        "chapterUrl": "@href"
+      },
+      "ruleContent": {
+        "numberedImages": {
+          "countVariable": "num",
+          "baseVariable": "pasd",
+          "firstIndex": 1,
+          "extension": ".webp"
+        }
+      },
+      "bookSourceKey": "b855d78b0004039640b0b21c",
+      "healthCheckQuery": "斗罗大陆",
+      "sourcePolicy": {
+        "baseURL": "https://www.dmanhua.com",
+        "documentHosts": [
+          "www.dmanhua.com"
+        ],
+        "imageHosts": [
+          "image1.dmanhua.com"
+        ]
+      }
+    },
+    {
+      "bookSourceName": "漫画456",
+      "bookSourceUrl": "https://m.manhua456.com",
+      "bookSourceType": 1,
+      "enable": true,
+      "bookSourceLang": "zh-Hans",
+      "httpUserAgent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 Chrome/126.0 Mobile Safari/537.36",
+      "header": "Referer:https://m.manhua456.com/",
+      "searchUrl": "https://m.manhua456.com/rank/",
+      "popularUrl": "https://m.manhua456.com/rank/",
+      "latestUrl": "https://m.manhua456.com/update/",
+      "detailsUrl": "https://m.manhua456.com/{{pathAfter:/}}",
+      "chaptersUrl": "https://m.manhua456.com/{{pathAfter:/}}",
+      "allowedImageHosts": [
+        "mhpicwwt.tgmhfc.uk",
+        "res.tgmhfc.uk",
+        "res456.tgmhfc.uk"
+      ],
+      "ruleSearch": {
+        "itemList": ".itemBox",
+        "itemName": ".itemTxt a.title",
+        "itemUrl": ".itemTxt a.title@href",
+        "itemCover": ".itemImg img@src",
+        "itemAuthor": ".itemTxt .txtItme:nth-of-type(1)",
+        "itemDescription": ".itemTxt .txtItme:nth-of-type(2)"
+      },
+      "ruleBookInfo": {
+        "name": "#comicName",
+        "cover": "#Cover img@src",
+        "author": ".sub_r .txtItme:nth-of-type(1)",
+        "genre": ".sub_r .txtItme:nth-of-type(2)",
+        "status": ".sub_r .txtItme:nth-of-type(3)",
+        "description": "meta[name='description']@content"
+      },
+      "ruleChapter": {
+        "chapterList": ".chapter-warp .Drama a[href$='.html']",
+        "chapterName": "text()",
+        "chapterUrl": "@href"
+      },
+      "ruleContent": {
+        "scriptArray": {
+          "variable": "chapterImages",
+          "relativeBaseUrl": "https://res456.tgmhfc.uk/",
+          "pathVariable": "chapterPath"
+        }
+      },
+      "catalogSearchUrls": [
+        "https://m.manhua456.com/rank/",
+        "https://m.manhua456.com/update/"
+      ],
+      "healthCheckQuery": "憧憬成为魔法少女",
+      "contentUrl": "https://m.manhua456.com/{{pathAfter:/}}",
+      "upgradeMediaToHttps": true,
+      "bookSourceKey": "48fd547fffa7d12b84f9075e",
+      "exploreUrl": "https://m.manhua456.com/update/",
+      "ruleExplore": {
+        "itemList": ".itemBox",
+        "itemName": ".itemTxt a.title",
+        "itemUrl": ".itemTxt a.title@href",
+        "itemCover": ".itemImg img@src",
+        "itemLatestChapter": "a.coll"
+      },
+      "sourcePolicy": {
+        "baseURL": "https://m.manhua456.com",
+        "documentHosts": [
+          "m.manhua456.com"
+        ],
+        "imageHosts": [
+          "mhpicwwt.tgmhfc.uk",
+          "res.tgmhfc.uk",
+          "res456.tgmhfc.uk"
+        ]
+      }
+    },
+    {
+      "bookSourceName": "LINE WEBTOON · 繁體中文",
+      "bookSourceKey": "aurora.zh.webtoons.zh-hant",
+      "bookSourceUrl": "https://www.webtoons.com",
+      "bookSourceType": 1,
+      "enable": true,
+      "bookSourceLang": "zh-Hant",
+      "httpUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/139.0 Safari/537.36",
+      "header": "Referer:https://www.webtoons.com/",
+      "searchUrl": "https://www.webtoons.com/zh-hant/search?keyword={{key}}",
+      "popularUrl": "https://www.webtoons.com/zh-hant/ranking/trending",
+      "chaptersUrl": "https://m.webtoons.com/api/v1/webtoon/{{query:title_no}}/episodes?pageSize=99999",
+      "allowedImageHosts": [
+        "webtoon-phinf.pstatic.net"
+      ],
+      "ruleSearch": {
+        "itemList": ".webtoon_list li a[href*='/list?title_no=']",
+        "itemName": ".title",
+        "itemUrl": "@href",
+        "itemCover": "img@src"
+      },
+      "ruleBookInfo": {
+        "name": ".detail_header h1.subj",
+        "cover": ".detail_header .thmb img@src",
+        "author": ".detail_header .info .author_area",
+        "genre": ".detail_header .info .genre",
+        "description": "#_asideDetail p.summary"
+      },
+      "ruleChapter": {
+        "chapterList": "$.result.episodeList",
+        "chapterName": "$.episodeTitle",
+        "chapterUrl": "$.viewerLink"
+      },
+      "ruleContent": {
+        "imageList": "#_imageList > img[data-url]@data-url"
+      },
+      "healthCheckQuery": "閻羅降臨",
+      "exploreUrl": "https://www.webtoons.com/zh-hant/ranking/trending",
+      "sourcePolicy": {
+        "baseURL": "https://www.webtoons.com",
+        "documentHosts": [
+          "m.webtoons.com",
+          "www.webtoons.com"
+        ],
+        "imageHosts": [
+          "webtoon-phinf.pstatic.net"
+        ]
+      }
+    },
+    {
+      "bookSourceName": "咚漫漫画",
+      "bookSourceKey": "aurora.zh.dongmanmanhua.web",
+      "maxDocumentBytes": 8000000,
+      "bookSourceUrl": "https://www.dongmanmanhua.cn",
+      "bookSourceType": 1,
+      "enable": true,
+      "bookSourceLang": "zh-Hans",
+      "httpUserAgent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 Chrome/139 Mobile Safari/537.36",
+      "header": "Referer:https://www.dongmanmanhua.cn/",
+      "searchUrl": "https://www.dongmanmanhua.cn/search?keyword={{key}}&page={{page}}",
+      "popularUrl": "https://www.dongmanmanhua.cn/dailySchedule",
+      "latestUrl": "https://www.dongmanmanhua.cn/dailySchedule?sortOrder=UPDATE&webtoonCompleteType=ONGOING",
+      "allowedImageHosts": [
+        "cdn.dongmanmanhua.cn"
+      ],
+      "ruleSearch": {
+        "itemList": "#content .card_wrap.search ul.card_lst li a[href^='/episodeList?']",
+        "itemName": "p.subj",
+        "itemUrl": "@href",
+        "itemCover": "img@src"
+      },
+      "ruleBookInfo": {
+        "name": ".detail_header h1.subj",
+        "cover": ".detail_header .thmb img@src",
+        "author": ".detail_header .info .author",
+        "genre": ".detail_header .info .genre",
+        "description": "#_asideDetail p.summary"
+      },
+      "ruleChapter": {
+        "chapterList": "ul#_listUl li > a[href*='/viewer?']",
+        "chapterName": "span.subj span",
+        "chapterUrl": "@href",
+        "reverse": true,
+        "nextPageSelector": "div.paginate a[onclick] + a[href]",
+        "maxIndexPages": 200,
+        "indexPageLinks": "div.paginate a[href]"
+      },
+      "ruleContent": {
+        "imageList": "#_imageList img[data-url]@data-url"
+      },
+      "healthCheckQuery": "非人哉",
+      "ruleExplore": {
+        "itemList": "a.card_item[href*='/list?title_no=']",
+        "itemName": ".card_front .subj",
+        "itemUrl": "@href",
+        "itemCover": ".card_front img@src"
+      },
+      "sourcePolicy": {
+        "baseURL": "https://www.dongmanmanhua.cn",
+        "documentHosts": [
+          "www.dongmanmanhua.cn"
+        ],
+        "imageHosts": [
+          "cdn.dongmanmanhua.cn"
+        ]
+      }
+    },
+    {
+      "bookSourceName": "250漫画",
+      "bookSourceKey": "aurora.zh.mh250",
+      "bookSourceUrl": "https://www.mh250.com",
+      "bookSourceType": 1,
+      "enable": true,
+      "bookSourceLang": "zh-Hans",
+      "httpUserAgent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 Chrome/139 Mobile Safari/537.36",
+      "header": "Referer:https://www.mh250.com/",
+      "searchUrl": "https://www.mh250.com{{searchPath}}?searchkey={{key}}",
+      "searchPathVariable": "msearchurl",
+      "searchPathSelector": "a.search[href]",
+      "popularUrl": "https://www.mh250.com/",
+      "latestUrl": "https://www.mh250.com/update",
+      "allowedImageHosts": [
+        "res2.tupian.run",
+        "bz23.tupian.run"
+      ],
+      "ruleSearch": {
+        "itemList": "a[href^='/book/']:has(img[alt])",
+        "itemName": "img@alt",
+        "itemUrl": "@href",
+        "itemCover": "img@data-src",
+        "itemLatestChapter": ".nmain_cl_newc p"
+      },
+      "ruleBookInfo": {
+        "name": "meta[property='og:title']@content",
+        "cover": "meta[property='og:image']@content",
+        "author": "meta[property='og:novel:author']@content",
+        "genre": "meta[property='og:novel:category']@content",
+        "status": "meta[property='og:novel:status']@content",
+        "description": "meta[property='og:description']@content"
+      },
+      "ruleChapter": {
+        "chapterList": "#ncp3_ul a[href$='.html'], #detail-list-select-1 a[href$='.html']",
+        "chapterName": "text()",
+        "chapterUrl": "@href",
+        "reverse": true
+      },
+      "ruleContent": {
+        "imageList": ".comicpage .imgpic img[data-original]@data-original"
+      },
+      "healthCheckQuery": "斗罗大陆",
+      "exploreUrl": "https://www.mh250.com/top.html",
+      "ruleExplore": {
+        "itemList": "a[href^='/book/']:has(img[alt])",
+        "itemName": ".nmain_cl_tit",
+        "itemUrl": "@href",
+        "itemCover": "img@data-src",
+        "itemLatestChapter": ".nmain_cl_newc p"
+      },
+      "posterAliases": {
+        "https://hi77-overseas.mangafuna.xyz/feilingheboyi/cover/1687273007.jpg.328x422.jpg": "https://img.boylove.cc/bookimages/img/20250606/1056477d6765bb3a2c405e079ee6ae81.webp"
+      },
+      "sourcePolicy": {
+        "baseURL": "https://www.mh250.com",
+        "documentHosts": [
+          "www.mh250.com"
+        ],
+        "imageHosts": [
+          "flpic.tupian.run",
+          "res2.tupian.run",
+          "bz23.tupian.run"
+        ]
+      }
+    },
+    {
+      "bookSourceName": "图库漫画",
+      "bookSourceKey": "aurora.zh.tuku",
+      "bookSourceUrl": "https://www.tuku.cc",
+      "bookSourceType": 1,
+      "enable": true,
+      "bookSourceLang": "zh-Hans",
+      "httpUserAgent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 Chrome/126.0 Mobile Safari/537.36",
+      "header": "Referer:https://www.tuku.cc/",
+      "searchUrl": "https://www.tuku.cc/search?title={{key}}&page={{page}}",
+      "popularUrl": "https://www.tuku.cc/rank/",
+      "latestUrl": "https://www.tuku.cc/comics/",
+      "allowedNumberedImageHosts": [
+        "image{n}.tuku.cc"
+      ],
+      "ruleSearch": {
+        "itemList": "a[href^='/manga-'][title]:has(img)",
+        "itemName": "@title",
+        "itemUrl": "@href",
+        "itemCover": "img@src",
+        "filterTitle": true
+      },
+      "ruleBookInfo": {
+        "name": ".info-card .info-text .title, .manga-info-card h1",
+        "cover": ".info-card .info-bg img, .manga-info-card .manga-cover img@src",
+        "author": ".info-card .info-text .author a, .manga-info-card .manga-info-wrap p a",
+        "genre": ".info-card .tag-item, .manga-info-card .manga-info-wrap h2 a",
+        "description": ".manga-desc, .manga-info-card .manga-info-wrap p.multi-ellipsis"
+      },
+      "ruleChapter": {
+        "chapterList": "a.chapter-item[href^='/chapter'], a.manga-chapter-item[href^='/chapter']",
+        "chapterName": "text()",
+        "chapterUrl": "@href",
+        "reverse": true
+      },
+      "ruleContent": {
+        "imageList": "img.no-drag[data-original]@data-original"
+      },
+      "healthCheckQuery": "陆道",
+      "exploreUrl": "https://www.tuku.cc/rank/",
+      "ruleExplore": {
+        "itemList": ".rank-item",
+        "itemName": "a.rank-title",
+        "itemUrl": "a.rank-title@href",
+        "itemCover": "img[data-original]@data-original",
+        "itemLatestChapter": ".text-status-wrap .text-name"
+      },
+      "sourcePolicy": {
+        "baseURL": "https://www.tuku.cc",
+        "documentHosts": [
+          "www.tuku.cc"
+        ],
+        "imageHosts": []
+      }
+    },
+    {
+      "bookSourceName": "360漫画",
+      "bookSourceKey": "aurora.zh.manhua360",
+      "bookSourceUrl": "https://www.360mh.cc",
+      "bookSourceType": 1,
+      "enable": true,
+      "bookSourceLang": "zh-Hans",
+      "httpUserAgent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 Chrome/139 Mobile Safari/537.36",
+      "header": "Referer:https://www.360mh.cc/",
+      "searchUrl": "https://www.360mh.cc/index.php/search?key={{key}}",
+      "popularUrl": "https://www.360mh.cc/index.php/category/order/hits/page/{{page}}",
+      "latestUrl": "https://www.360mh.cc/index.php/category/order/addtime/page/{{page}}",
+      "allowedImageHosts": [
+        "s1.baozimh.com",
+        "s2.baozimh.com"
+      ],
+      "ruleSearch": {
+        "itemList": ".common-comic-item, li.comic-item, .comic-list-item",
+        "itemName": "a.cover img@alt",
+        "itemUrl": "a.cover@href",
+        "itemCover": "a.cover img@src"
+      },
+      "ruleBookInfo": {
+        "name": ".j-comic-title, h1.comic-name",
+        "author": ".comic-author .name",
+        "genre": ".comic-tags",
+        "description": ".comic-intro .intro-total, .detail-intro .comic-intro"
+      },
+      "ruleChapter": {
+        "chapterList": ".catalog-list li.chapter-item a[href^='/index.php/chapter/'], .chapter__list a.j-chapter-link[href^='/index.php/chapter/']",
+        "chapterName": "text()",
+        "chapterUrl": "@href",
+        "reverse": true
+      },
+      "ruleContent": {
+        "imageList": "li.comic-page img[src^='http']@src"
+      },
+      "ruleExplore": {
+        "itemList": "li.comic-item:has(a[href^='/index.php/comic/'])",
+        "itemName": ".comic-name",
+        "itemUrl": "a@href",
+        "itemCover": "img.cover@data-src",
+        "itemLatestChapter": ".comic-tip"
+      },
+      "healthCheckQuery": "斗罗大陆",
+      "exploreUrl": "https://www.360mh.cc/index.php/category/order/hits/page/1",
+      "sourcePolicy": {
+        "baseURL": "https://www.360mh.cc",
+        "documentHosts": [
+          "www.360mh.cc"
+        ],
+        "imageHosts": [
+          "s1.baozimh.com",
+          "s2.baozimh.com"
+        ]
+      }
+    },
+    {
+      "bookSourceName": "zero搬运网",
+      "bookSourceKey": "aurora.zh.zerobyw",
+      "bookSourceUrl": "https://www.zerobyw33.com",
+      "bookSourceType": 1,
+      "enable": true,
+      "bookSourceLang": "zh-Hans",
+      "httpUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/121.0",
+      "header": "Referer:https://www.zerobyw33.com/",
+      "searchUrl": "https://www.zerobyw33.com/pc/pc/?keyword={{key}}&page={{page}}",
+      "popularUrl": "https://www.zerobyw33.com/pc/pc/?page={{page}}",
+      "allowedImageHosts": [
+        "tupa.zerobyw33.com"
+      ],
+      "ruleSearch": {
+        "itemList": "a[href*='/details/?kuid=']:has(h3)",
+        "itemName": "h3",
+        "itemUrl": "@href",
+        "itemCover": "img@src",
+        "itemLatestChapter": "p.manga-card-meta"
+      },
+      "ruleBookInfo": {
+        "name": "main h1",
+        "cover": "main img.object-contain@src",
+        "description": "p[x-ref='summaryText']"
+      },
+      "ruleChapter": {
+        "chapterList": "div.grid a[href*='/view/index.php?zjid=']",
+        "chapterName": "text()",
+        "chapterUrl": "@href",
+        "reverse": true
+      },
+      "ruleContent": {
+        "imageList": "#image-container img.manga-image@src"
+      },
+      "healthCheckQuery": "公寓",
+      "ruleExplore": {
+        "itemList": "a[href*='/details/?kuid=']:has(h3)",
+        "itemName": "h3",
+        "itemUrl": "@href",
+        "itemCover": "img@src",
+        "itemLatestChapter": "p.manga-card-meta"
+      },
+      "sourcePolicy": {
+        "baseURL": "https://www.zerobyw33.com",
+        "documentHosts": [
+          "www.zerobyw33.com"
+        ],
+        "imageHosts": [
+          "tupa.zerobyw33.com"
+        ]
+      }
+    },
+    {
+      "bookSourceName": "ant搬运网",
+      "bookSourceKey": "aurora.zh.antbyw",
+      "bookSourceUrl": "https://www.antbyw.com",
+      "bookSourceType": 1,
+      "enable": true,
+      "bookSourceLang": "zh-Hans",
+      "httpUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/121.0",
+      "header": "Referer:https://www.antbyw.com/",
+      "searchUrl": "https://www.antbyw.com/plugin.php?id=jameson_manhua&c=index&a=search&keyword={{key}}",
+      "healthCheckQuery": "世界计划四格漫画",
+      "popularUrl": "https://www.antbyw.com/plugin.php?id=jameson_manhua&c=index&a=ku",
+      "allowedImageHosts": [
+        "imgmh3.antbyw.com",
+        "imgmhc.antbyw.com"
+      ],
+      "ruleSearch": {
+        "itemList": "div.uk-card:has(.uk-card-media-top):has(a[href*='a=bofang'])",
+        "itemName": "p.mt5.mb5 a",
+        "itemUrl": ".uk-card-media-top a@href",
+        "itemCover": ".uk-card-media-top img@src"
+      },
+      "ruleBookInfo": {
+        "name": ".bofangwrap h3.uk-heading-line",
+        "cover": ".bofangwrap img@src",
+        "description": "meta[name='description']@content"
+      },
+      "ruleChapter": {
+        "chapterList": "a.zj-container[href*='zjid=']",
+        "chapterName": "text()",
+        "chapterUrl": "@href",
+        "reverse": true
+      },
+      "ruleContent": {
+        "scriptArray": {
+          "variable": "urls"
+        }
+      },
+      "sourcePolicy": {
+        "baseURL": "https://www.antbyw.com",
+        "documentHosts": [
+          "www.antbyw.com"
+        ],
+        "imageHosts": [
+          "imgmh3.antbyw.com",
+          "imgmhc.antbyw.com"
+        ]
+      }
+    },
+    {
+      "bookSourceName": "漫画1234",
+      "bookSourceKey": "aurora.zh.wmh1234",
+      "bookSourceUrl": "https://m.wmh1234.com",
+      "bookSourceType": 1,
+      "enable": true,
+      "bookSourceLang": "zh-Hans",
+      "httpUserAgent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 Chrome/139 Mobile Safari/537.36",
+      "header": "Referer:https://m.wmh1234.com/",
+      "searchUrl": "https://m.wmh1234.com/search?key={{key}}",
+      "healthCheckQuery": "三生三世十里桃花",
+      "popularUrl": "https://m.wmh1234.com/",
+      "contentUrl": "https://reader.hqread.cc/r/{{pathAfter:/go/}}",
+      "allowedImageHosts": [
+        "wmh1234.wszwhg.net"
+      ],
+      "ruleSearch": {
+        "itemList": "body:has(#searchInput) section.container > .comic-grid > article.comic-card, body:not(:has(#searchInput)) article.comic-card",
+        "itemName": "h3.comic-card__title",
+        "itemUrl": "a.comic-card__link@href",
+        "itemCover": "img.comic-card__image@data-src"
+      },
+      "ruleBookInfo": {
+        "name": "#mintWorkTitle, .mint-work-info h1",
+        "cover": "#mintWorkCover@src",
+        "author": ".mint-work-info p:first-of-type",
+        "status": ".mint-work-info .mint-tag",
+        "description": "meta[property='og:description']@content"
+      },
+      "ruleChapter": {
+        "chapterList": ".mint-chapter-grid a[href^='/go/'], .mint-chapter-grid a[href^='/comic/']",
+        "chapterName": "text()",
+        "chapterUrl": "@href",
+        "reverse": true
+      },
+      "ruleContent": {
+        "imageList": "main[data-mint-reader] img.reader-image[data-src]@data-src"
+      },
+      "sourcePolicy": {
+        "baseURL": "https://m.wmh1234.com",
+        "documentHosts": [
+          "m.wmh1234.com",
+          "reader.hqread.cc"
+        ],
+        "imageHosts": [
+          "wmh1234.wszwhg.net"
+        ]
+      }
+    },
+    {
+      "bookSourceName": "动漫啦",
+      "bookSourceKey": "aurora.zh.dongmanla",
+      "bookSourceUrl": "https://www.dongman.la",
+      "bookSourceType": 1,
+      "enable": true,
+      "bookSourceLang": "zh-Hans",
+      "httpUserAgent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 Chrome/139 Mobile Safari/537.36",
+      "header": "Referer:https://www.dongman.la/",
+      "searchUrl": "https://www.dongman.la/manhua/so/{{key}}/",
+      "healthCheckQuery": "筋肉人二世究极双打篇",
+      "popularUrl": "https://www.dongman.la/manhua/serial/{{page}}.html",
+      "contentUrl": "https://www.dongman.la/manhua/chapter/{{pathAfter:/manhua/chapter/}}all.html",
+      "allowedImageHosts": [
+        "img.dongman.la"
+      ],
+      "ruleSearch": {
+        "itemList": "ul.divide-y.divide-gray-100 > li:has(a.flex-shrink-0[href^='/manhua/detail/'])",
+        "itemName": "h2 a",
+        "itemUrl": "a.flex-shrink-0@href",
+        "itemCover": "img[data-cover]@src",
+        "itemLatestChapter": "a[href^='/manhua/chapter/']"
+      },
+      "ruleBookInfo": {
+        "name": "h1[itemprop='name']",
+        "cover": ".detail-cover img@src",
+        "author": ".detail-meta",
+        "description": ".detail-description p"
+      },
+      "ruleChapter": {
+        "chapterList": "#chapterList a[href^='/manhua/chapter/']",
+        "chapterName": "text()",
+        "chapterUrl": "@href",
+        "reverse": true
+      },
+      "ruleContent": {
+        "imageList": "img.lazy-image.reader-img[data-src]@data-src"
+      },
+      "ruleExplore": {
+        "itemList": "a.comic-card[href^='/manhua/detail/'][title]",
+        "itemName": "@title",
+        "itemUrl": "@href",
+        "itemCover": "img@src",
+        "itemLatestChapter": "p"
+      },
+      "sourcePolicy": {
+        "baseURL": "https://www.dongman.la",
+        "documentHosts": [
+          "www.dongman.la"
+        ],
+        "imageHosts": [
+          "img.dongman.la"
+        ]
+      }
+    },
+    {
+      "bookSourceName": "看漫画",
+      "bookSourceKey": "aurora.zh.kanman.free",
+      "bookSourceUrl": "https://m.kanman.com",
+      "bookSourceType": 1,
+      "enable": true,
+      "bookSourceLang": "zh-Hans",
+      "httpUserAgent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 Chrome/139 Mobile Safari/537.36",
+      "header": "Referer:https://m.kanman.com/",
+      "searchUrl": "https://comic.321mh.com/app_api/v5/getsortlist/?page={{page}}&size=30&orderby=click&search_type=&comic_sort=&search_key={{key}}&platformname=android&productname=kmh",
+      "popularUrl": "https://comic.321mh.com/app_api/v5/getsortlist/?page={{page}}&size=30&orderby=click&search_type=&comic_sort=&search_key=&platformname=android&productname=kmh",
+      "latestUrl": "https://comic.321mh.com/app_api/v5/getsortlist/?page={{page}}&size=30&orderby=date&search_type=&comic_sort=&search_key=&platformname=android&productname=kmh",
+      "detailsUrl": "https://comic.321mh.com/app_api/v5/getcomicinfo_body/?comic_id={{pathAfter:/comic/}}&platformname=android&productname=kmh",
+      "chaptersUrl": "https://comic.321mh.com/app_api/v5/getcomicinfo_body/?comic_id={{pathAfter:/comic/}}&platformname=android&productname=kmh",
+      "contentUrl": "https://m.kanman.com/api/getchapterinfov2?product_id=1&productname=kmh&platformname=wap&comic_id={{query:comic_id}}&chapter_newid={{query:chapter_newid}}&isWebp=1&quality=low",
+      "allowedImageHosts": [
+        "hw-chapter2.kaimanhua.com",
+        "image.yqmh.com",
+        "hw-chapter3.kaimanhua.com"
+      ],
+      "ruleSearch": {
+        "itemList": "$.data",
+        "itemName": "$.comic_name",
+        "itemUrl": "'/comic/' + $.comic_id",
+        "itemCover": "'https://image.yqmh.com/mh/' + $.comic_id + '.jpg-300x400.webp'",
+        "itemAuthor": "$.comic_author"
+      },
+      "ruleBookInfo": {
+        "name": "$.comic_name",
+        "author": "$.comic_author",
+        "description": "$.comic_desc",
+        "status": "$.update_status_str"
+      },
+      "ruleChapter": {
+        "chapterList": "$.comic_chapter",
+        "chapterName": "$.chapter_name",
+        "chapterUrl": "$.chapter_id",
+        "chapterUrlTemplate": "https://m.kanman.com/reader?comic_id={{mangaId}}&chapter_newid={{chapterId}}",
+        "freeWhenZero": [
+          "$.price",
+          "$.islock"
+        ],
+        "reverse": true
+      },
+      "ruleContent": {
+        "imageList": "$.data.current_chapter.chapter_img_list"
+      },
+      "exploreUrl": "https://comic.321mh.com/app_api/v5/getsortlist/?page={{page}}&size=30&orderby=click&search_type=&comic_sort=&search_key=&platformname=android&productname=kmh",
+      "healthCheckQuery": "陆少的甜心公主",
+      "sourcePolicy": {
+        "baseURL": "https://m.kanman.com",
+        "documentHosts": [
+          "comic.321mh.com",
+          "m.kanman.com"
+        ],
+        "imageHosts": [
+          "hw-chapter2.kaimanhua.com",
+          "image.yqmh.com",
+          "hw-chapter3.kaimanhua.com"
+        ]
+      }
+    },
+    {
+      "bookSourceName": "思思漫画",
+      "bookSourceKey": "aurora.zh.sisimanhua",
+      "bookSourceUrl": "https://m.sisimanhua.com",
+      "bookSourceType": 1,
+      "enable": true,
+      "bookSourceLang": "zh-Hans",
+      "httpUserAgent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 Chrome/124.0 Mobile Safari/537.36",
+      "header": "Referer:https://m.sisimanhua.com/",
+      "searchUrl": "https://m.sisimanhua.com/statics/search.aspx?key={{key}}",
+      "popularUrl": "https://m.sisimanhua.com/",
+      "allowedImageHosts": [
+        "f2-img.534zm.com",
+        "s1.baozimh.com",
+        "s2.baozimh.com",
+        "pic.wulawei.com"
+      ],
+      "upgradeMediaToHttps": true,
+      "ruleSearch": {
+        "itemList": "li:has(a.ImgA[href^='/mh/']), li:has(a.ImgA[href^='/manhua/'])",
+        "itemName": "a.txtA",
+        "itemUrl": "a.ImgA@href",
+        "itemCover": "a.ImgA img@src"
+      },
+      "ruleBookInfo": {
+        "name": ".Introduct_Sub h1.title",
+        "cover": ".Introduct_Sub .pic img@src",
+        "author": ".Introduct_Sub .sub_r p.txtItme:nth-of-type(2)",
+        "genre": ".Introduct_Sub .sub_r p.txtItme:nth-of-type(3)",
+        "description": "p.txtDesc"
+      },
+      "ruleChapter": {
+        "chapterList": "#mh-chapter-list-ol-0 a[href^='/manhua/'], #mh-chapter-list-ol-0 a[href^='/mh/']",
+        "chapterName": "span",
+        "chapterUrl": "@href",
+        "reverse": true
+      },
+      "ruleContent": {
+        "base64ImageList": {
+          "variable": "qTcms_S_m_murl_e",
+          "separator": "$qingtiandy$"
+        }
+      },
+      "detailsUrl": "https://m.sisimanhua.com/manhua/{{lastPathSegment}}/",
+      "healthCheckQuery": "斗罗大陆",
+      "exploreUrl": "https://m.sisimanhua.com/new/",
+      "ruleExplore": {
+        "itemList": ".itemBox",
+        "itemName": ".itemTxt a.title",
+        "itemUrl": ".itemTxt a.title@href",
+        "itemCover": ".itemImg img@src",
+        "itemLatestChapter": ".itemTxt p.txtItme"
+      },
+      "posterAliases": {
+        "https://img.maomimh.com/upload2/507/2024/03-19/202403191823337kamuo_small.jpg": "https://static-tw.baozimh.com/cover/hanghaiwang-weitianrongyilang.jpg",
+        "https://img.maomimh.com/upload2/40643/2024/05-31/20240531140830bhomm4_small.jpg": "https://static-tw.baozimh.com/cover/quanzhifashi-yuewenmanhua.jpg",
+        "https://img.maomimh.com/upload2/61168/2025/07-12/20250712120536iuge7x_small.jpg": "https://static-tw.baozimh.com/cover/qingxubing-zhazhushidede.jpg",
+        "https://img.maomimh.com/upload2/67414/2026/12-23/20261223235842g1t1xl_small.jpg": "https://static-tw.baozimh.com/cover/jiejiedehuhuashizhe-mungich.jpg",
+        "https://img.maomimh.com/upload2/60173/2025/05-09/20250509072342g330qw_small.jpg": "https://static-tw.baozimh.com/cover/shenshouyoueryuan-yeonuggeulmatmimba.jpg",
+        "https://img.maomimh.com/upload2/67463/2027/01-01/202701011029061ww9it_small.jpg": "https://static-tw.baozimh.com/cover/lixiangxingzhaipeifuwu-rosayudin.jpg",
+        "https://img.maomimh.com/upload2/58527/2025/02-14/20250214111452jshew8_small.jpg": "https://static-tw.baozimh.com/cover/tianmozhixianggouzhao-kijemakhseulwoo.jpg",
+        "https://img.maomimh.com/upload2/67462/2027/01-01/202701011029037g5pwr_small.jpg": "https://static-tw.baozimh.com/cover/haichaolingyugudaotaosheng-zhaoshizhaoshi.jpg",
+        "https://img.maomimh.com/upload2/59109/2025/03-14/20250314095536r0csqv_small.jpg": "https://static-tw.baozimh.com/cover/juedaijunlin-yhjangsidae.jpg",
+        "https://img.maomimh.com/upload2/42066/2024/07-26/20240726091437i62721_small.jpg": "https://static-tw.baozimh.com/cover/zhongjizhixingguan-leejehwanparkbumjin.jpg",
+        "https://cover1.baozimh.org/cover/bzcom/yuanzhumindoubimanhua/yuanzhumindoubimanhua-yuanzhuminyuanzhumin.webp": "https://static-tw.baozimh.com/cover/yuanzhumindoubimanhua-yuanzhuminyuanzhumin.jpg",
+        "https://img.maomimh.com/upload2/65643/2026/07-30/202607300258520foirk_small.jpg": "https://static-tw.baozimh.com/cover/huoguojiazudibaji-zhongboshi.jpg",
+        "https://img.maomimh.com/upload2/67461/2027/01-01/202701011028581hk4us_small.jpg": "https://static-tw.baozimh.com/cover/xilindezhongquanjun-yafengmiyato.jpg",
+        "https://img.maomimh.com/upload2/67460/2027/01-01/20270101102857dp7927_small.jpg": "https://static-tw.baozimh.com/cover/zhanlipinqianjinxieliershitulongluoxiangyaoshasitadezhangfu-kuzumiwuwei.jpg",
+        "https://img.maomimh.com/upload2/67459/2027/01-01/20270101102856o2d0dc_small.jpg": "https://static-tw.baozimh.com/cover/kuaileyishijieshenqibaobeidashiyangchengji-ganjuyusuratounokiri.jpg",
+        "https://img.maomimh.com/upload2/67458/2027/01-01/20270101102855c75tc4_small.jpg": "https://static-tw.baozimh.com/cover/silingmofadexianyifan-onio.jpg",
+        "https://img.maomimh.com/upload2/67457/2027/01-01/202701011028540l2eyu_small.jpg": "https://static-tw.baozimh.com/cover/tayanruyu-moxianshe.jpg",
+        "https://img.maomimh.com/upload2/33422/2024/04-18/20240418094628tkxje0_small.jpg": "https://static-tw.baozimh.com/cover/guaishoudehuashu-yuhuashenyi.jpg",
+        "https://img.sisimanhua.com/upload2/43796/2024/08-25/20240825223331571a41_small.jpg": "https://static-tw.baozimh.com/cover/anshiailisi-shouyeayumi.jpg",
+        "https://img.maomimh.com/upload2/56667/2024/12-24/20241224003531iyhv3j_small.jpg": "https://static-tw.baozimh.com/cover/wodenanhaiziqinuyoushizaitaikeailiao-niurumaigofan.jpg",
+        "https://img.maomimh.com/upload2/67456/2027/01-01/2027010110285065w1b5_small.jpg": "https://static-tw.baozimh.com/cover/nayangde14sui-tengyuanyun.jpg",
+        "https://img.maomimh.com/upload2/67455/2027/01-01/20270101102849a72s6a_small.jpg": "https://static-tw.baozimh.com/cover/wodenuxingpengyouyiwaidiyouqiubiying-rokuro.jpg",
+        "https://img.maomimh.com/upload2/67454/2027/01-01/20270101102848wytsox_small.jpg": "https://static-tw.baozimh.com/cover/woyongyuanbuhuiwangjicanlanyishunjiandeni-hetimazhiyesatorudongyeyekong.jpg",
+        "https://img.maomimh.com/upload2/2041/2024/03-20/202403200723494cj6ld_small.jpg": "https://static-tw.baozimh.com/cover/bingjiaomeimeizhixiangrangwoqifuta-rumenghuashe.jpg",
+        "https://img.maomimh.com/upload2/67453/2027/01-01/202701011028450gupbf_small.jpg": "https://static-tw.baozimh.com/cover/youlianpengyouyulianrennihuixuannayige-yugonghexichetian.jpg",
+        "https://img.maomimh.com/upload2/66890/2026/08-31/20260831222729dk0gvd_small.jpg": "https://static-tw.baozimh.com/cover/zuihoudecheshou-seanmurphy.jpg",
+        "https://img.maomimh.com/upload2/52844/2024/12-22/20241222102422id5fw9_small.jpg": "https://static-tw.baozimh.com/cover/qudeqilongzhizhaodenugaozhongsheng-gaoyeyuye.jpg",
+        "https://img.maomimh.com/upload2/3662/2024/03-24/20240324002324cx7y4a_small.jpg": "https://static-tw.baozimh.com/cover/yanimao-niyanniyanhuakutori.jpg",
+        "https://img.maomimh.com/upload2/67452/2027/01-01/20270101102839eldxuj_small.jpg": "https://static-tw.baozimh.com/cover/qilingzuiqiangzhuixukaijujieshounuzhiqingheshuangbaotai-fanqiemanhua.jpg",
+        "https://img.maomimh.com/upload2/36164/2024/04-22/20240422131045psy0s4_small.jpg": "https://static-tw.baozimh.com/cover/huiyedaxiaojiexiangrangwogaobaitiancaimendelianaitounaozhan-chibanming.jpg",
+        "https://img.maomimh.com/upload2/67451/2027/01-01/202701011028376i8oug_small.jpg": "https://static-tw.baozimh.com/cover/jianghubadamenwozaiminjianxingpiandesanshinian-kandianmanhua.jpg",
+        "https://img.maomimh.com/upload2/67450/2027/01-01/20270101102836lfths4_small.jpg": "https://static-tw.baozimh.com/cover/suiranshipopodantaoyanpoxiwenti-yuanzhubluesofazhubibboogiebianjuonchupincarrotoonkwbooks.jpg",
+        "https://img.maomimh.com/upload2/2440/2024/03-20/20240320101849xwd3rv_small.jpg": "https://static-tw.baozimh.com/cover/shizunzhegechongshinitucaibushishengzi-fengqiyueyuanzhuyuandiangezigongzuoshi.jpg",
+        "https://img.maomimh.com/upload2/67449/2027/01-01/20270101102833tku1c8_small.jpg": "https://static-tw.baozimh.com/cover/piguzhixie-dparkredicestudiopumpkinbirdredicestudiobaeksunobleriverse.jpg",
+        "https://img.maomimh.com/upload2/67448/2027/01-01/20270101102832w9cgkf_small.jpg": "https://static-tw.baozimh.com/cover/shenweizuizhongbossdewochengliaosudidenuli-zuozhehujingzuowenwen.jpg",
+        "https://img.maomimh.com/upload2/67349/2026/11-11/20261111224435is74de_small.jpg": "https://static-tw.baozimh.com/cover/zhedalangbuduijing-miaomiaodongman.jpg",
+        "https://img2.yangcongxia.com/images/epti4b56Oya3eWQM6BIc_10_FOXYSiTETfyuElr4YdxGbjmYu8RkKY4FAugM7TjFqihQyAUD_a4rZgnQ2GxdzQ_10_X81Y1_10_amvoPDPZJzo8VLcvo_20_.webp": "https://static-tw.baozimh.com/cover/banbenrichang-lingmuyoudoujiyingshe.jpg",
+        "https://img.maomimh.com/upload2/67447/2027/01-01/202701011028268pv5hs_small.jpg": "https://static-tw.baozimh.com/cover/eyijijiejintianyezaikoushixinfei-gulamanshe.jpg",
+        "https://img.maomimh.com/upload2/1268/2024/03-20/20240320032217epc5fv_small.jpg": "https://static-tw.baozimh.com/cover/lianji20nianchumenjiushimanjifanpai-haiwaizizhushangchuan1.jpg",
+        "https://img.maomimh.com/upload2/62887/2025/11-24/202511241212538h2yqb_small.jpg": "https://static-tw.baozimh.com/cover/xixieguimashangsi-penzhimuzhiqiutianshudian.jpg",
+        "https://img.maomimh.com/upload2/67446/2027/01-01/202701011028161tuexl_small.jpg": "https://static-tw.baozimh.com/cover/wodeshiyoubukemiaoshu-biubiu.jpg",
+        "https://img.maomimh.com/upload2/61235/2025/07-14/20250714101006hfle6e_small.jpg": "https://static-tw.baozimh.com/cover/wozaishengxiayujianxue-lingjiyidong.jpg",
+        "https://img.maomimh.com/upload2/67445/2027/01-01/20270101102815ql0bx0_small.jpg": "https://static-tw.baozimh.com/cover/shourongwuyekeyizuojiushizhu-amubanfan.jpg",
+        "https://img.maomimh.com/upload2/158/2024/03-18/2024031811174764a2tk_small.jpg": "https://static-tw.baozimh.com/cover/womeizhousuijiyigexinzhiye-yuewenmanhua.jpg",
+        "https://img.maomimh.com/upload2/67444/2027/01-01/20270101102814jr1mhh_small.jpg": "https://static-tw.baozimh.com/cover/furentazhendezhicuoliao-daxingdaodongman.jpg",
+        "https://img.maomimh.com/upload2/67443/2027/01-01/20270101102813gcsmcv_small.jpg": "https://static-tw.baozimh.com/cover/huiguimoshidesjiyingxiong-daxingdaodongman.jpg",
+        "https://img.maomimh.com/upload2/67442/2027/01-01/202701011028133v4elv_small.jpg": "https://static-tw.baozimh.com/cover/yurenyudexiariyueding-daxingdaodongman.jpg",
+        "https://img.maomimh.com/upload2/67441/2027/01-01/20270101102813lph1eo_small.jpg": "https://static-tw.baozimh.com/cover/manshipingjuncongzhedeshengbeizhanzheng-2srgubbo9j2n.jpg",
+        "https://img.maomimh.com/upload2/67440/2027/01-01/20270101102813mu8ggh_small.jpg": "https://static-tw.baozimh.com/cover/lianmeimoduhuibeixiapaodeheijiangtongxue-jicunxiaxi.jpg",
+        "https://cover1.baozimh.org/cover/tx/douluodaliu5chongshengtangsan/18_13_58_c05d7c64cd9967dcbdbcab05ae2ccb8c_1642485487404.webp": "https://static-tw.baozimh.com/cover/douluodalu-fengxuandongman.jpg",
+        "https://img.maomimh.com/upload2/1121/2024/03-20/20240320010133vnpjmo_small.jpg": "https://static-tw.baozimh.com/cover/douluodalu4zhongjidouluo-shenman.jpg",
+        "https://img.maomimh.com/upload2/56610/2024/12-24/20241224002534q1hkqs_small.jpg": "https://static-tw.baozimh.com/cover/douluodalu5zhongshengtangsan-shenmanjun.jpg",
+        "https://img.maomimh.com/upload2/1219/2024/03-20/202403200241359h3kje_small.jpg": "https://static-tw.baozimh.com/cover/douluodaluiijueshitangmen-shenmanjun.jpg",
+        "https://img.maomimh.com/upload2/2308/2024/03-20/20240320093707490ui4_small.jpg": "https://static-tw.baozimh.com/cover/douluodalu5zhongshengtangsan-shenmanjun.jpg",
+        "https://img.maomimh.com/upload2/28818/2024/04-03/2024040312070474i805_small.jpg": "https://static-tw.baozimh.com/cover/douluodaludisanbulongwangchuanshuo-shenmanjun.jpg",
+        "https://img.sisimanhua.com/upload2/42446/2024/08-15/20240815092848m3nfdl_small.jpg": "https://static-tw.baozimh.com/cover/douluodaluwaichuanshenjiechuanshuo-shenman.jpg",
+        "https://img.maomimh.com/upload2/40747/2024/06-03/20240603171635d00npa_small.jpg": "https://static-tw.baozimh.com/cover/douluodaluwaichuantangmenyingxiongchuan-shenmanjun.jpg",
+        "https://img.maomimh.com/upload2/4004/2024/03-24/20240324114804srek1a_small.jpg": "https://static-tw.baozimh.com/cover/douluodaludisanbulongwangchuanshuo-shenmanjun.jpg"
+      },
+      "shortDetailIDs": [
+        "jjdhhsz",
+        "lxxzpfw",
+        "hclygdts",
+        "xldzqj",
+        "zlpqjxlestllxysstdzf",
+        "klysjsqbbdsycj",
+        "slmfdxyf",
+        "tyry",
+        "nyd14s",
+        "wdnxpyywdyqby",
+        "wyybhwjclysjdn",
+        "ylpyylrnhxnyg496",
+        "qlzqzxkjjsnzqhsbt",
+        "jhbdmwzmjxpdssn",
+        "srsppdtypxwt",
+        "hgzx",
+        "swzzbossdwclsddnl717",
+        "eyjjjtyzksxf326",
+        "wdsybkms",
+        "srwykyzjsz",
+        "frtzdzcl",
+        "hgmsdsjyx",
+        "yrydxryd",
+        "mspjczdsbzz",
+        "lzmdhbxpdhjtx"
+      ],
+      "sourcePolicy": {
+        "baseURL": "https://m.sisimanhua.com",
+        "documentHosts": [
+          "m.sisimanhua.com"
+        ],
+        "imageHosts": [
+          "f2-img.534zm.com",
+          "s1.baozimh.com",
+          "s2.baozimh.com",
+          "pic.wulawei.com"
+        ]
+      }
+    },
+    {
+      "bookSourceName": "泰拉记事社",
+      "bookSourceKey": "aurora.zh.terrahistoricus",
+      "bookSourceUrl": "https://comic.hypergryph.com",
+      "bookSourceType": 1,
+      "enable": true,
+      "bookSourceLang": "zh-Hans",
+      "httpUserAgent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 Chrome/139 Mobile Safari/537.36",
+      "header": "Referer:https://comic.hypergryph.com/",
+      "searchUrl": "https://comic.hypergryph.com/api/comic?topicKey=terra-historicus",
+      "catalogSearchUrls": [
+        "https://comic.hypergryph.com/api/comic?topicKey=terra-historicus",
+        "https://comic.hypergryph.com/api/comic?topicKey=talos-ii-historicus"
+      ],
+      "popularUrl": "https://comic.hypergryph.com/api/comic?topicKey=terra-historicus",
+      "detailsUrl": "https://comic.hypergryph.com/api/comic/{{pathAfter:/comic/}}",
+      "chaptersUrl": "https://comic.hypergryph.com/api/comic/{{pathAfter:/comic/}}",
+      "contentUrl": "https://comic.hypergryph.com/api/comic/{{pathAfter:/comic/}}",
+      "allowedImageHosts": [
+        "res01.hycdn.cn",
+        "web.hycdn.cn"
+      ],
+      "ruleSearch": {
+        "itemList": "$.data",
+        "itemName": "$.title",
+        "itemUrl": "'/api/comic/' + $.cid",
+        "itemCover": "$.cover"
+      },
+      "ruleBookInfo": {
+        "name": "$.data.title",
+        "cover": "$.data.cover",
+        "description": "$.data.introduction"
+      },
+      "ruleChapter": {
+        "chapterList": "$.data.episodes",
+        "chapterName": "$.title",
+        "chapterUrl": "$.cid",
+        "chapterUrlTemplate": "https://comic.hypergryph.com/api/comic/{{mangaId}}/episode/{{chapterId}}"
+      },
+      "ruleContent": {
+        "pageApi": {
+          "pageList": "$.data.pageInfos",
+          "pageUrlTemplate": "https://comic.hypergryph.com/api/comic/{{pathAfter:/comic/}}/page?pageNum={{page}}",
+          "imageUrl": "$.data.url"
+        }
+      },
+      "healthCheckQuery": "序言组曲",
+      "sourcePolicy": {
+        "baseURL": "https://comic.hypergryph.com",
+        "documentHosts": [
+          "comic.hypergryph.com"
+        ],
+        "imageHosts": [
+          "res01.hycdn.cn",
+          "web.hycdn.cn"
+        ]
+      }
+    },
+    {
+      "bookSourceName": "沐沐漫画",
+      "bookSourceKey": "aurora.zh.talkmanhua",
+      "bookSourceUrl": "https://www.talkmanhua.com",
+      "bookSourceType": 1,
+      "enable": true,
+      "bookSourceLang": "zh-Hans",
+      "httpUserAgent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 Chrome/126.0 Mobile Safari/537.36",
+      "header": "Referer:https://www.talkmanhua.com/",
+      "searchUrl": "https://www.talkmanhua.com/search",
+      "searchForm": {
+        "field": "title"
+      },
+      "healthCheckQuery": "与龙行",
+      "popularUrl": "https://www.talkmanhua.com/all?sectionId=3&page=1&size=30",
+      "detailsUrl": "https://www.talkmanhua.com/detail/{{pathAfter:/detail/}}",
+      "chaptersUrl": "https://www.talkmanhua.com/detail/{{pathAfter:/detail/}}",
+      "contentUrl": "https://www.talkmanhua.com/contents/{{pathAfter:/contents/}}",
+      "allowedImageHosts": [
+        "cdn.mumuyuedu.com"
+      ],
+      "ruleSearch": {
+        "itemList": "$.data",
+        "itemName": "$.title",
+        "itemUrl": "'https://www.talkmanhua.com/detail/' + $.id + '.html'",
+        "itemCover": "$.cover",
+        "itemAuthor": "$.author",
+        "itemDescription": "$.intro"
+      },
+      "ruleBookInfo": {
+        "name": "#bookd",
+        "cover": ".detail-book-cover img@src",
+        "author": ".detail-book-author",
+        "description": ".detail-book-summary",
+        "genre": ".detail-book-keyword"
+      },
+      "ruleChapter": {
+        "chapterList": ".detail-chapters-list a.detail-chapters-list-item[href]",
+        "chapterName": ".detail-chapters-list-item-bookName",
+        "chapterUrl": "@href"
+      },
+      "ruleContent": {
+        "imageList": "img.chapter-img-new[data-original]@data-original"
+      },
+      "ruleExplore": {
+        "itemList": "a[href*='/detail/']:has(img.book-cover-new[alt])",
+        "itemName": "img@alt",
+        "itemUrl": "@href",
+        "itemCover": "img@src"
+      },
+      "sourcePolicy": {
+        "baseURL": "https://www.talkmanhua.com",
+        "documentHosts": [
+          "www.talkmanhua.com"
+        ],
+        "imageHosts": [
+          "cdn.mumuyuedu.com"
+        ]
+      }
+    },
+    {
+      "bookSourceName": "开心漫画",
+      "bookSourceKey": "aurora.zh.kaixinman",
+      "bookSourceUrl": "https://www.kaixinman.com",
+      "bookSourceType": 1,
+      "bookSourceLang": "zh-Hans",
+      "enable": true,
+      "searchUrl": "https://www.kaixinman.com/search?q={{key}}",
+      "popularUrl": "https://www.kaixinman.com/",
+      "healthCheckQuery": "末日物流中心",
+      "allowedImageHosts": [
+        "s1.bzcdn.net",
+        "s2.bzcdn.net"
+      ],
+      "ruleSearch": {
+        "itemList": ".comic-item",
+        "itemName": ".comic-info h4 a",
+        "itemUrl": ".comic-info h4 a@href",
+        "itemCover": ".comic-cover[data-original]@data-original"
+      },
+      "ruleBookInfo": {
+        "name": ".comic-detail h1.title > span:first-child",
+        "cover": ".comic-cover-box img@src",
+        "author": ".comic-detail p.data span:contains(作者)",
+        "description": ".comic-detail p.desc .left"
+      },
+      "ruleChapter": {
+        "chapterList": ".chapter-list li a[href^='/chapter/']",
+        "chapterName": "text()",
+        "chapterUrl": "@href",
+        "reverse": true
+      },
+      "ruleContent": {
+        "encryptedImages": "kaixinman-params-v1"
+      },
+      "exploreUrl": "https://www.kaixinman.com/update",
+      "ruleExplore": {
+        "itemList": ".comic-item:has(.comic-cover[data-original^='https://img.kaixinman.com/cover/'])",
+        "itemName": ".comic-info h4 a",
+        "itemUrl": ".comic-info h4 a@href",
+        "itemCover": ".comic-cover[data-original]@data-original"
+      },
+      "sourcePolicy": {
+        "baseURL": "https://www.kaixinman.com",
+        "documentHosts": [
+          "www.kaixinman.com"
+        ],
+        "imageHosts": [
+          "s1.bzcdn.net",
+          "s2.bzcdn.net"
+        ]
+      }
+    },
+    {
+      "bookSourceName": "漫蛙",
+      "bookSourceKey": "aurora.zh.manwashizuku",
+      "bookSourceUrl": "https://manwaxu.cc",
+      "bookSourceType": 1,
+      "bookSourceLang": "zh-Hans",
+      "enable": true,
+      "catalogProfile": "manwa-catalog-v1",
+      "searchUrl": "https://www.manwacs.cc/api/search?type=mh&page={{page}}&pageSize=20&keyword={{key}}",
+      "catalogSearchUrls": [
+        "https://www.manwacs.cc/api/search?type=mh&page={{page}}&pageSize=20&keyword={{key}}"
+      ],
+      "detailsUrl": "https://www.manwacs.cc/comic/{{lastPathSegment}}",
+      "chaptersUrl": "https://www.manwacs.cc/comic/{{lastPathSegment}}",
+      "contentUrl": "https://www.manwacs.cc/api/comic/image/{{lastPathSegment}}?page=1&page_size=100",
+      "healthCheckQuery": "校园人鱼",
+      "allowedImageHosts": [
+        "tu.mwzu.cc",
+        "mwtuwu.cc",
+        "tu.mhttu.cc",
+        "ce.mwzu.cc"
+      ],
+      "ruleSearch": {
+        "itemList": "$.data.list",
+        "itemName": "$.title",
+        "itemUrl": "$.url",
+        "itemCover": "$.cover",
+        "itemAuthor": "$.author",
+        "itemDescription": "$.description"
+      },
+      "ruleBookInfo": {
+        "name": "#page-title",
+        "cover": "img.comic-cover@data-src",
+        "author": "#author-container",
+        "description": "p.comic-desc",
+        "genre": "#tagsContainer",
+        "status": "#status"
+      },
+      "ruleChapter": {
+        "chapterList": "#chapter-grid-container > a[data-locked=false][href]",
+        "chapterName": "div.chapter-name",
+        "chapterUrl": "@href",
+        "reverse": false
+      },
+      "ruleContent": {
+        "imageList": "$.data.images",
+        "imageUrl": "$.url",
+        "imageResponse": "manwa-image-v1",
+        "imagePagination": {
+          "pageParameter": "page",
+          "currentPage": "$.data.pagination.current_page",
+          "totalPages": "$.data.pagination.total_pages",
+          "totalImages": "$.data.pagination.total"
+        }
+      },
+      "exploreUrl": "https://www.manwacs.cc/",
+      "ruleExplore": {
+        "itemList": ".bm-box .item",
+        "itemName": ".title",
+        "itemUrl": "a@href",
+        "itemCover": ".thumb_img@data-src"
+      },
+      "sourcePolicy": {
+        "baseURL": "https://manwaxu.cc",
+        "documentHosts": [
+          "manwads.cc",
+          "www.manwacs.cc",
+          "www.manwacx.cc",
+          "www.mwli.cc",
+          "manwaxu.cc"
+        ],
+        "imageHosts": [
+          "tu.mwzu.cc",
+          "mwtuwu.cc",
+          "tu.mhttu.cc",
+          "ce.mwzu.cc"
+        ]
+      }
+    },
+    {
+      "bookSourceName": "读漫屋",
+      "bookSourceKey": "aurora.zh.dumanwu",
+      "bookSourceUrl": "https://m.dumanwu.org",
+      "bookSourceType": 1,
+      "bookSourceLang": "zh-Hans",
+      "enable": true,
+      "httpUserAgent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 Chrome/139 Mobile Safari/537.36",
+      "searchUrl": "https://m.dumanwu.org/index.php/search?key={{key}}",
+      "popularUrl": "https://m.dumanwu.org/custom/top",
+      "latestUrl": "https://m.dumanwu.org/custom/update",
+      "healthCheckQuery": "海贼王",
+      "allowedImageHosts": [
+        "dmw.546457.xyz",
+        "p6.ecombdimg.com",
+        "www.dumanwu.org"
+      ],
+      "upgradeMediaToHttps": true,
+      "ruleSearch": {
+        "itemList": "li:has(.info .title):has(a[href^='/comic/'])",
+        "itemName": ".info .title",
+        "itemUrl": "a[href^='/comic/']:not([href$='.html'])@href",
+        "itemCover": "a[href^='/comic/'] img@src"
+      },
+      "ruleBookInfo": {
+        "name": ".detailTop .content .title",
+        "cover": ".detailTop .content img.cover@src",
+        "author": ".detailTop .content .subtitle:contains(作者)",
+        "description": ".detailContent > p"
+      },
+      "ruleChapter": {
+        "chapterList": ".chapterList a[href$='.html']",
+        "chapterName": "text()",
+        "chapterUrl": "@href",
+        "reverse": true
+      },
+      "ruleContent": {
+        "encryptedImages": "dumanwu-params-v1"
+      },
+      "searchIntervalMs": 5000,
+      "exploreUrl": "https://www.dumanwu.com/rank/5",
+      "ruleExplore": {
+        "itemList": ".likedata",
+        "itemName": ".likeinfo .le-t",
+        "itemUrl": ".likeinfo a[href]@abs:href",
+        "itemCover": ".likeimg img@data-src"
+      },
+      "sourcePolicy": {
+        "baseURL": "https://m.dumanwu.org",
+        "documentHosts": [
+          "m.dumanwu.org",
+          "www.dumanwu.com"
+        ],
+        "imageHosts": [
+          "dmw.546457.xyz",
+          "p6.ecombdimg.com",
+          "p3-zhuxiaobang-sign.shimolife.com",
+          "p6-zhuxiaobang-sign.shimolife.com",
+          "p9-zhuxiaobang-sign.shimolife.com",
+          "www.dumanwu.org"
+        ]
+      }
+    },
+    {
+      "bookSourceName": "GoDa漫画",
+      "bookSourceKey": "aurora.zh.goda",
+      "bookSourceUrl": "https://baozimh.org",
+      "bookSourceType": 1,
+      "enable": true,
+      "bookSourceLang": "zh-Hans",
+      "httpUserAgent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 Chrome/139 Mobile Safari/537.36",
+      "header": "Referer:https://baozimh.org/",
+      "searchUrl": "https://baozimh.org/s/{{key}}?page={{page}}",
+      "popularUrl": "https://baozimh.org/",
+      "chaptersUrl": "https://api-get-v3.mgsearcher.com/api/manga/get?mid={{detailId}}&mode=all",
+      "chapterIdSelector": "#mangachapters@data-mid",
+      "contentUrl": "https://api-get-v3.mgsearcher.com/api/v2/chapter/getinfo?m={{query:m}}&c={{query:c}}",
+      "allowedImageHosts": [
+        "c-nc-1.6wm.top",
+        "c-nd2-1.6wm.top"
+      ],
+      "healthCheckQuery": "我！天命大反派",
+      "ruleSearch": {
+        "itemList": "*:not(:has(> h2:contains(您可能喜歡))) > .cardlist .pb-2 a[href^='/manga/']",
+        "itemName": "h3.cardtitle@ownText()",
+        "itemUrl": "@href",
+        "itemCover": "img@src"
+      },
+      "ruleBookInfo": {
+        "name": "main h1@ownText()",
+        "cover": "meta[property='og:image']@content",
+        "description": "meta[name='description']@content"
+      },
+      "ruleChapter": {
+        "chapterList": "$.data.chapters",
+        "chapterName": "$.attributes.title",
+        "chapterUrl": "$.id",
+        "chapterUrlTemplate": "https://baozimh.org/chapter?m={{mangaId}}&c={{chapterId}}",
+        "reverse": true
+      },
+      "ruleContent": {
+        "encryptedImages": "goda-images-v1"
+      },
+      "exploreUrl": "https://baozimh.org/newss",
+      "sourcePolicy": {
+        "baseURL": "https://baozimh.org",
+        "documentHosts": [
+          "api-get-v3.mgsearcher.com",
+          "baozimh.org"
+        ],
+        "imageHosts": [
+          "c-nc-1.6wm.top",
+          "c-nd2-1.6wm.top"
+        ]
+      }
+    },
+    {
+      "bookSourceName": "快看漫画",
+      "bookSourceKey": "aurora.zh.kuaikan.free",
+      "bookSourceUrl": "https://www.kuaikanmanhua.com",
+      "bookSourceType": 1,
+      "enable": true,
+      "bookSourceLang": "zh-Hans",
+      "documentProfile": "kuaikan-nuxt-v1",
+      "httpUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/139.0.0.0 Safari/537.36",
+      "header": "Referer:https://www.kuaikanmanhua.com/",
+      "searchUrl": "https://api.kkmh.com/v1/search/topic?q={{key}}&since={{offset:10}}&size=10",
+      "popularUrl": "https://www.kuaikanmanhua.com/tag/0?region=1&pays=0&state=0&sort=2&page={{page}}",
+      "latestUrl": "https://www.kuaikanmanhua.com/tag/0?region=1&pays=0&state=0&sort=3&page={{page}}",
+      "detailsUrl": "https://www.kuaikanmanhua.com/web/topic/{{id}}/",
+      "chaptersUrl": "https://www.kuaikanmanhua.com/web/topic/{{id}}/",
+      "contentUrl": "https://www.kuaikanmanhua.com/webs/comic-next/{{id}}",
+      "allowedImageHosts": [
+        "tn1.kkmh.com",
+        "tn1-f2.kkmh.com",
+        "f2.kkmh.com",
+        "f1.kkmh.com",
+        "hs1-p1.v3mh.com"
+      ],
+      "healthCheckQuery": "绘心一笑",
+      "ruleSearch": {
+        "itemList": "$.items",
+        "itemName": "$.title",
+        "itemUrl": "$.id",
+        "itemCover": "$.cover",
+        "hasNextPage": "$.hasNext"
+      },
+      "ruleBookInfo": {
+        "name": "$.details.title",
+        "cover": "$.details.cover",
+        "author": "$.details.author",
+        "description": "$.details.description",
+        "status": "$.details.status"
+      },
+      "ruleChapter": {
+        "chapterList": "$.chapters",
+        "chapterName": "$.title",
+        "chapterUrl": "$.id",
+        "reverse": true
+      },
+      "ruleContent": {
+        "imageList": "$.images"
+      },
+      "exploreUrl": "https://www.kuaikanmanhua.com/tag/0?region=1&pays=0&state=0&sort=2&page={{page}}",
+      "ruleExplore": {
+        "itemList": "$.items",
+        "itemName": "$.title",
+        "itemUrl": "'https://www.kuaikanmanhua.com/' + $.id",
+        "itemCover": "$.cover",
+        "hasNextPage": "$.hasNext"
+      },
+      "sourcePolicy": {
+        "baseURL": "https://www.kuaikanmanhua.com",
+        "documentHosts": [
+          "api.kkmh.com",
+          "www.kuaikanmanhua.com"
+        ],
+        "imageHosts": [
+          "tn1.kkmh.com",
+          "tn1-f2.kkmh.com",
+          "f2.kkmh.com",
+          "f1.kkmh.com",
+          "hs1-p1.v3mh.com"
+        ]
+      }
+    },
+    {
+      "bookSourceName": "MangaDex · 简体中文",
+      "bookSourceKey": "aurora.zh.mangadex",
+      "bookSourceUrl": "https://mangadex.org",
+      "bookSourceType": 1,
+      "enable": true,
+      "bookSourceLang": "zh-Hans",
+      "documentProfile": "mangadex-api-v1",
+      "chapterProfile": "mangadex-feed-v1",
+      "httpUserAgent": "AuroraReader/0.1 (rule-conversion-validation)",
+      "header": "Referer:https://mangadex.org/",
+      "searchUrl": "https://api.mangadex.org/manga?title={{key}}&limit=20&offset={{offset:20}}&includes[]=cover_art&availableTranslatedLanguage[]=zh",
+      "popularUrl": "https://api.mangadex.org/manga?limit=20&offset={{offset:20}}&includes[]=cover_art&availableTranslatedLanguage[]=zh&order[followedCount]=desc",
+      "latestUrl": "https://api.mangadex.org/manga?limit=20&offset={{offset:20}}&includes[]=cover_art&availableTranslatedLanguage[]=zh&order[latestUploadedChapter]=desc",
+      "detailsUrl": "https://api.mangadex.org/manga/{{id}}?includes[]=cover_art&includes[]=author",
+      "chaptersUrl": "https://api.mangadex.org/manga/{{id}}/feed?limit=500&offset=0&translatedLanguage[]=zh&order[volume]=desc&order[chapter]=desc&includeFuturePublishAt=0&includeEmptyPages=0&includeExternalUrl=0",
+      "contentUrl": "https://api.mangadex.org/at-home/server/{{id}}?forcePort443=true",
+      "allowedImageHosts": [
+        "uploads.mangadex.org"
+      ],
+      "healthCheckQuery": "Kimi wa Yotsuba no Clover",
+      "ruleSearch": {
+        "itemList": "$.items",
+        "itemName": "$.title",
+        "itemUrl": "$.id",
+        "itemCover": "$.cover",
+        "hasNextPage": "$.hasNext"
+      },
+      "ruleBookInfo": {
+        "name": "$.details.title",
+        "cover": "$.details.cover",
+        "author": "$.details.author",
+        "description": "$.details.description",
+        "status": "$.details.status"
+      },
+      "ruleChapter": {
+        "chapterList": "$.chapters",
+        "chapterName": "$.title",
+        "chapterUrl": "$.id"
+      },
+      "ruleContent": {
+        "imageList": "$.images"
+      },
+      "exploreUrl": "https://api.mangadex.org/manga?limit=20&offset={{offset:20}}&includes[]=cover_art&availableTranslatedLanguage[]=zh&order[followedCount]=desc",
+      "sourcePolicy": {
+        "baseURL": "https://mangadex.org",
+        "documentHosts": [
+          "api.mangadex.org",
+          "mangadex.org"
+        ],
+        "imageHosts": [
+          "uploads.mangadex.org"
+        ]
+      }
+    },
+    {
+      "bookSourceName": "腾讯漫画",
+      "bookSourceKey": "aurora.zh.tencentcomics.free",
+      "bookSourceUrl": "https://ac.qq.com",
+      "bookSourceLang": "zh",
+      "bookSourceType": 1,
+      "enable": true,
+      "documentProfile": "tencent-public-v1",
+      "httpUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/139 Safari/537.36",
+      "searchUrl": "https://ac.qq.com/Comic/searchList/search/{{key}}/page/{{page}}",
+      "popularUrl": "https://ac.qq.com/Comic/all/search/hot/page/{{page}}",
+      "latestUrl": "https://ac.qq.com/Comic/all/search/time/page/{{page}}",
+      "detailsUrl": "https://ac.qq.com/Comic/comicInfo/id/{{id}}",
+      "chaptersUrl": "https://ac.qq.com/Comic/comicInfo/id/{{id}}",
+      "contentUrl": "https://ac.qq.com/{{pathAfter:/}}",
+      "allowedImageHosts": [
+        "manhua.acimg.cn"
+      ],
+      "healthCheckQuery": "非人哉",
+      "ruleSearch": {
+        "itemList": "$.items",
+        "itemName": "$.title",
+        "itemUrl": "$.id",
+        "itemCover": "$.cover",
+        "hasNextPage": "$.hasNext"
+      },
+      "ruleBookInfo": {
+        "name": "$.details.title",
+        "cover": "$.details.cover",
+        "description": "$.details.description",
+        "author": "$.details.author"
+      },
+      "ruleChapter": {
+        "chapterList": "$.chapters",
+        "chapterName": "$.title",
+        "chapterUrl": "$.url",
+        "reverse": true
+      },
+      "ruleContent": {
+        "imageList": "$.images"
+      },
+      "exploreUrl": "https://ac.qq.com/Comic/all/search/hot/page/{{page}}",
+      "sourcePolicy": {
+        "baseURL": "https://ac.qq.com",
+        "documentHosts": [
+          "ac.qq.com"
+        ],
+        "imageHosts": [
+          "manhua.acimg.cn"
+        ]
+      }
+    },
+    {
+      "bookSourceName": "如漫画",
+      "bookSourceKey": "aurora.zh.rumanhua",
+      "bookSourceUrl": "http://www.rumanhua2.com",
+      "bookSourceLang": "zh",
+      "bookSourceType": 1,
+      "enable": true,
+      "searchUrl": "https://www.rumanhua2.com/s",
+      "searchForm": {
+        "field": "k",
+        "profile": "rumanhua-search-v1"
+      },
+      "exploreUrl": "https://www.rumanhua2.com/rank/1",
+      "popularUrl": "https://www.rumanhua2.com/rank/1",
+      "latestUrl": "https://www.rumanhua2.com/rank/5",
+      "chapterProfile": "rumanhua-more-v1",
+      "contentUrl": "https://m.rumanhua2.com/{{pathAfter:/}}",
+      "allowedImageHosts": [
+        "www.rumanhua2.com",
+        "m.rumanhua2.com",
+        "p3-zhuxiaobang-sign.shimolife.com",
+        "p6-zhuxiaobang-sign.shimolife.com",
+        "p9-zhuxiaobang-sign.shimolife.com",
+        "p6.ecombdimg.com"
+      ],
+      "healthCheckQuery": "一人之下",
+      "ruleSearch": {
+        "itemList": ".item-data > div, .likedata",
+        "itemName": ".e-title, .title, .le-t",
+        "itemUrl": "a@href",
+        "itemCover": "img@data-src"
+      },
+      "ruleBookInfo": {
+        "name": ".comicInfo .detinfo h1, h1.name_mh",
+        "cover": ".comicInfo img@data-src",
+        "description": ".comicInfo .content",
+        "author": ".comicInfo .detinfo > p span"
+      },
+      "ruleChapter": {
+        "chapterList": ".chapterlistload ul a[href]",
+        "chapterName": "@text",
+        "chapterUrl": "@href",
+        "reverse": true
+      },
+      "ruleContent": {
+        "encryptedImages": "rumanhua-mmlook-v1"
+      },
+      "sourcePolicy": {
+        "baseURL": "http://www.rumanhua2.com",
+        "httpsOriginApproved": true,
+        "documentHosts": [
+          "m.rumanhua2.com",
+          "www.rumanhua2.com"
+        ],
+        "imageHosts": [
+          "www.rumanhua2.com",
+          "m.rumanhua2.com",
+          "p3-zhuxiaobang-sign.shimolife.com",
+          "p6-zhuxiaobang-sign.shimolife.com",
+          "p9-zhuxiaobang-sign.shimolife.com",
+          "p6.ecombdimg.com"
+        ]
+      }
+    },
+    {
+      "bookSourceName": "香香腐宅",
+      "bookSourceKey": "aurora.zh.boylove.public",
+      "bookSourceUrl": "https://fulovehouse.net",
+      "bookSourceLang": "zh",
+      "bookSourceType": 1,
+      "enable": true,
+      "documentProfile": "boylove-public-v1",
+      "searchUrl": "https://fulovehouse.net/home/api/searchk?keyword={{key}}&type=1&pageNo={{page}}",
+      "popularUrl": "https://boylove.cc/home/api/getpage/tp/1-topestmh-1",
+      "latestUrl": "https://fulovehouse.net/home/Api/getDailyUpdate.html?widx=4&page={{offset:1}}&limit=10",
+      "detailsUrl": "https://fulovehouse.net/home/book/index/id/{{id}}",
+      "chaptersUrl": "https://fulovehouse.net/home/api/chapter_list/tp/{{id}}",
+      "contentUrl": "https://fulovehouse.net/{{pathAfter:/}}?workId={{query:workId}}",
+      "allowedImageHosts": [
+        "img.boylove.cc",
+        "blcnimghost2.cc",
+        "img.fulovehouse.net"
+      ],
+      "healthCheckQuery": "Dear.00",
+      "ruleSearch": {
+        "itemList": "$.items",
+        "itemName": "$.title",
+        "itemUrl": "$.id",
+        "itemCover": "$.cover",
+        "hasNextPage": "$.hasNext"
+      },
+      "ruleBookInfo": {
+        "name": "$.details.title",
+        "cover": "$.details.cover",
+        "description": "$.details.description"
+      },
+      "ruleChapter": {
+        "chapterList": "$.chapters",
+        "chapterName": "$.title",
+        "chapterUrl": "$.url",
+        "reverse": false
+      },
+      "ruleContent": {
+        "imageList": "$.images"
+      },
+      "exploreUrl": "https://fulovehouse.net/home/api/getpage/tp/1-topestmh-{{offset:1}}",
+      "ruleExplore": {
+        "itemList": "$.items",
+        "itemName": "$.title",
+        "itemUrl": "'https://fulovehouse.net/' + $.id",
+        "itemCover": "$.cover",
+        "hasNextPage": "$.hasNext"
+      },
+      "sourcePolicy": {
+        "baseURL": "https://fulovehouse.net",
+        "documentHosts": [
+          "boylove.cc",
+          "fulovehouse.net"
+        ],
+        "imageHosts": [
+          "img.boylove.cc",
+          "blcnimghost2.cc",
+          "img.fulovehouse.net"
+        ]
+      }
+    },
+    {
+      "bookSourceKey": "aurora.ja.rawkuma",
+      "bookSourceName": "Rawkuma",
+      "bookSourceUrl": "https://rawkuma.net",
+      "bookSourceLang": "ja",
+      "bookSourceType": 1,
+      "enable": true,
+      "searchUrl": "https://rawkuma.net/search?q={{key}}",
+      "exploreUrl": "https://rawkuma.net/",
+      "allowedImageHosts": [
+        "rawkuma.net",
+        "cdn.rawkuma.com"
+      ],
+      "healthCheckQuery": "Shigoto",
+      "ruleSearch": {
+        "itemList": "a.mangaLink[href^='/series/'][title]",
+        "itemName": "@title",
+        "itemUrl": "@href",
+        "itemCover": "img@src"
+      },
+      "ruleBookInfo": {
+        "name": "h1",
+        "cover": "meta[property='og:image']@content",
+        "description": "p.mangaSynopsis"
+      },
+      "ruleChapter": {
+        "chapterList": "a.chapterMainLink[href]",
+        "chapterName": "text()",
+        "chapterUrl": "@href",
+        "reverse": true
+      },
+      "ruleContent": {
+        "imageList": "main img.readerPage[src]@src"
+      },
+      "ruleExplore": {
+        "itemList": "a.card[href^='/series/']",
+        "itemName": ".title",
+        "itemUrl": "@href",
+        "itemCover": "img@src",
+        "itemLatestChapter": ".latestChapterLabel"
+      },
+      "sourcePolicy": {
+        "baseURL": "https://rawkuma.net",
+        "documentHosts": [
+          "rawkuma.net"
+        ],
+        "imageHosts": [
+          "rawkuma.net",
+          "cdn.rawkuma.com"
+        ]
+      }
+    },
+    {
+      "bookSourceName": "CCC追漫台",
+      "bookSourceKey": "aurora.zh-hant.creativecomic.free",
+      "bookSourceUrl": "https://www.creative-comic.tw",
+      "bookSourceType": 1,
+      "enable": true,
+      "bookSourceLang": "zh-Hant",
+      "documentProfile": "ccc-public-v2",
+      "searchUrl": "https://www.creative-comic.tw/api/v1/comic-catalog",
+      "popularUrl": "https://www.creative-comic.tw/api/v1/comic-catalog",
+      "latestUrl": "https://www.creative-comic.tw/api/v1/comic-catalog",
+      "detailsUrl": "https://www.creative-comic.tw/api/v1/comics/{{id}}",
+      "chaptersUrl": "https://www.creative-comic.tw/api/v1/comics/{{id}}",
+      "allowedImageHosts": [
+        "www.creative-comic.tw",
+        "storage.googleapis.com"
+      ],
+      "healthCheckQuery": "簡阿淘",
+      "ruleSearch": {
+        "itemList": "$.items",
+        "itemName": "$.title",
+        "itemUrl": "'https://www.creative-comic.tw/' + $.id",
+        "itemCover": "$.cover"
+      },
+      "ruleBookInfo": {
+        "name": "$.details.title",
+        "cover": "$.details.cover",
+        "description": "$.details.description"
+      },
+      "ruleChapter": {
+        "chapterList": "$.chapters",
+        "chapterName": "$.title",
+        "chapterUrl": "$.url",
+        "reverse": true
+      },
+      "ruleContent": {
+        "imageList": "$.images"
+      },
+      "exploreUrl": "https://www.creative-comic.tw/api/v1/comic-catalog",
+      "ruleExplore": {
+        "itemList": "$.items",
+        "itemName": "$.title",
+        "itemUrl": "'https://www.creative-comic.tw/' + $.id",
+        "itemCover": "$.cover"
+      },
+      "sourcePolicy": {
+        "baseURL": "https://www.creative-comic.tw",
+        "documentHosts": [
+          "api.creative-comic.tw",
+          "www.creative-comic.tw"
+        ],
+        "imageHosts": [
+          "www.creative-comic.tw",
+          "storage.googleapis.com"
+        ]
+      },
+      "titleIndex": {
+        "2": "英容宛在",
+        "3": "一頂安全帽引發的家庭革命",
+        "4": "瑠公圳殺人事件",
+        "5": "湄友那塊地",
+        "6": "眷戀",
+        "7": "鴨母明王",
+        "8": "花綻",
+        "9": "黃金之河哆羅滿",
+        "10": "莎萊與安妮塔",
+        "11": "世紀末總司令",
+        "12": "退在魚歌水心",
+        "13": "悲傷彈塗淚",
+        "14": "同盟學園 Assassin",
+        "15": "流水姑娘",
+        "16": "黃蘗寺",
+        "17": "永生草",
+        "18": "獸",
+        "19": "四海游魚",
+        "20": "神泉語",
+        "21": "到八重山去",
+        "22": "孤魂",
+        "23": "二十四世紀斯文豪傳說",
+        "24": "Sweet Punch",
+        "25": "萬華殘夢",
+        "26": "親結",
+        "27": "火神異聞錄",
+        "28": "春之光",
+        "29": "記憶之味",
+        "30": "模x墨物語",
+        "31": "隧道的盡頭",
+        "32": "繫情",
+        "33": "畢業旅行",
+        "34": "Sacred Spirit",
+        "35": "扮真",
+        "36": "五月雪之神",
+        "37": "珠光之夏",
+        "38": "外☆籍新娘",
+        "39": "南十字☆打工渡假",
+        "40": "深海更多浬",
+        "41": "深海很多浬",
+        "42": "頂樓祕境",
+        "43": "揆一的最後一局",
+        "44": "新說‧矮靈傳奇",
+        "45": "網路星球莫拉克",
+        "46": "彈頭降臨之日",
+        "47": "樓友在臺南",
+        "48": "譯言難盡：隔壁的翻譯少女",
+        "49": "森榮歲月",
+        "50": "閻鐵花",
+        "51": "雀榕",
+        "52": "石滬浮洸",
+        "53": "小裁縫作嫁",
+        "54": "青島東路見聞錄",
+        "57": "Lo星大探險",
+        "58": "被記得的樣子",
+        "59": "名為未知的惡魔",
+        "60": "夜巡",
+        "63": "每個人都是一座島嶼",
+        "64": "小心水深",
+        "65": "這裡從未現代過",
+        "66": "Swimming Pool",
+        "67": "殤否",
+        "68": "說不的人",
+        "69": "紙月亮",
+        "70": "試衣間",
+        "71": "QQ",
+        "72": "採集人的野帳",
+        "73": "STAGE-1",
+        "74": "末日",
+        "75": "四個初夏的藍天——虎尾眷村今生",
+        "76": "青苔咖啡店",
+        "77": "不可知論偵探",
+        "78": "似逝而非",
+        "79": "綺譚花物語",
+        "80": "太子爺",
+        "81": "酷獸奇航：追尋之旅",
+        "82": "蜉蝣之島",
+        "83": "無能戀愛諮商中心",
+        "84": "海倫娜與大野狼先生",
+        "85": "歸來的MOMENT",
+        "86": "石唬搶救大作戰",
+        "87": "夜的事變",
+        "88": "那條線",
+        "89": "河畔幽夢",
+        "90": "魔王與終焉雪",
+        "91": "散步散步",
+        "92": "樓友一號房",
+        "93": "2021原創漫畫創作營-翻頁漫畫成果作品",
+        "94": "2021原創漫畫創作營-數位條漫成果作品",
+        "95": "2020原創漫畫暨劇本創作競賽 頁漫組",
+        "96": "2020原創漫畫暨劇本創作競賽 條漫組",
+        "97": "正義之下",
+        "98": "百花百色",
+        "99": "一個藝術計畫",
+        "100": "台湾漫画夜市 試し読み",
+        "101": "守娘",
+        "102": "一輩子守著妳",
+        "103": "海色北極星",
+        "104": "傾聽我的心",
+        "105": "Stars心星之眸",
+        "106": "Psyche",
+        "107": "曙色來臨之際",
+        "108": "1/2的晴天",
+        "109": "16歲，與你相遇",
+        "110": "在我身邊好不好",
+        "111": "沒辦法，是人生啊！──倉鼠女的東岸流浪教學日誌",
+        "112": "魔法少女通緝中！",
+        "113": "夏至秋時",
+        "114": "煙淡雨初晴",
+        "115": "世界末日也要和你在一起",
+        "116": "福爾摩沙調查筆記",
+        "117": "Day Off",
+        "118": "再見！皮諾丘～雙子物語～",
+        "119": "我不忍說的第三類接觸",
+        "120": "今日會長也吉星高照！",
+        "121": "貝莉塔的魔法手札",
+        "122": "微光的召喚師",
+        "123": "囍宴機器人",
+        "124": "再次見面，請多指教",
+        "125": "送葬協奏曲",
+        "127": "此岸．彼岸",
+        "128": "過氣英雄傳",
+        "129": "友繪的小梅屋記事簿",
+        "130": "幻鏡少女ALICE",
+        "131": "阿綠與阿墨",
+        "132": "被我推坑的偶像同學",
+        "133": "百年爛漫：漫畫與臺灣美術的相遇",
+        "134": "長途觀景巴士HER",
+        "135": "良漁良魚",
+        "136": "籃球鬥犬",
+        "137": "台灣特有種",
+        "138": "毒藥貓",
+        "139": "滬尾守衛阿火旦",
+        "141": "嗨！阿公！—從陪伴到離別的點點滴滴",
+        "142": "黃昏的散步者",
+        "143": "貓妖傳",
+        "144": "香菸糖",
+        "145": "疼愛的滋味",
+        "147": "魔王經紀人",
+        "148": "吉花5號",
+        "149": "虛幻彼方",
+        "150": "燄凰",
+        "151": "我那看似文青的室友",
+        "152": "武憶錄",
+        "153": "魔王勇者",
+        "154": "王領騎士",
+        "155": "2021跟著臺漫過暑假／頁漫",
+        "156": "2021跟著臺漫過暑假／條漫",
+        "157": "末日情書",
+        "158": "瘋狂母親",
+        "159": "阿嬤與Q妹",
+        "160": "早安您好，來點正能量嗎？",
+        "161": "異人茶跡",
+        "162": "蘭人異聞錄",
+        "163": "貓與海的彼端",
+        "164": "海巫事務所",
+        "165": "北城百畫帖",
+        "166": "上上籤",
+        "167": "TAIWAN COMIC CITY（ENGLISH）｜COMIC",
+        "168": "TAIWAN COMIC CITY（日本語）｜漫画",
+        "169": "TAIWAN COMIC CITY（français）｜Bande-Dessinées",
+        "170": "TAIWAN COMIC CITY（日本語）｜縦スクロール漫画",
+        "171": "TAIWAN COMIC CITY（français）｜Webtoon",
+        "172": "違反校規的跳投",
+        "173": "TAIWAN COMIC CITY（ENGLISH）｜Webtoon",
+        "174": "臨時預約 陰陽堂",
+        "175": "新世紀北港神拳",
+        "176": "龍泉俠大戰謎霧人",
+        "177": "時空鐵道之旅",
+        "178": "2021原創漫畫創作營特別篇-四格漫畫成果作品",
+        "179": "2021原創漫畫創作營特別篇-單頁漫畫成果作品",
+        "180": "2021原創漫畫創作營特別篇-短篇漫畫成果作品",
+        "181": "阿里山林鐵奇事",
+        "182": "2021巴哈姆特ACG創作大賽",
+        "183": "Q比的情人節",
+        "184": "看見神之翼",
+        "185": "小丑醫生─最後一次說再見─",
+        "186": "戰場通信",
+        "187": "花開千年",
+        "188": "潘朵拉的禁忌之吻",
+        "189": "元辰劍俠傳",
+        "190": "我吃了那男孩一整年的早餐",
+        "192": "最軟！東京人夫日記",
+        "193": "我的幸運，因你而起～追星男孩～",
+        "194": "我的幸運，因你而起～水中的星星～",
+        "195": "戀愛教戰手冊",
+        "196": "借你勇敢，好嗎？",
+        "197": "第九號愛麗絲",
+        "199": "獅子藏匿的書屋",
+        "200": "打怪前先離婚？",
+        "201": "冥戰錄",
+        "202": "只吃貓飯的男人",
+        "203": "棒球人生賽",
+        "205": "收視最前線",
+        "206": "雷丘律師有話要說",
+        "207": "狗血耽美劇的攻略技巧",
+        "208": "雷丘律師有話要說Q",
+        "209": "宗成與天兵太太—台灣漫畫家夫妻的育兒日常",
+        "210": "打怪後再結婚！",
+        "211": "神之鄉",
+        "212": "我與城隍的49天",
+        "213": "諾亞動物病歷紀錄簿",
+        "214": "大城小事",
+        "215": "貓劍客：江戶篇．十二命花魁",
+        "216": "六都爭霸：台灣縣市攻略物語",
+        "217": "未曾聽聞海潮之聲",
+        "218": "哀傷浮游",
+        "219": "為神明跑腿的那些日子",
+        "220": "煉乳咖啡滴答滴",
+        "221": "失業殺手互助會",
+        "222": "雲狼之里",
+        "223": "百鬼夜行誌",
+        "224": "輕輕灑落的晨曦",
+        "225": "我的幸運，因你而起～星的重量～",
+        "226": "視線交會的三秒後",
+        "227": "吃冰",
+        "228": "垂釣",
+        "229": "一刀傳",
+        "230": "百合小姐請妳先等一下！",
+        "232": "墨世曙光",
+        "234": "2022原創漫畫創作營進階班 成果作品",
+        "235": "尋能第4小隊",
+        "236": "點墨山河",
+        "237": "我的幸運，因你而起～星的碎片～",
+        "238": "夜貓兄弟留宿中！？",
+        "239": "軌道分岔的旅行",
+        "240": "忍",
+        "241": "時間遊戲",
+        "242": "狩SOUL",
+        "243": "第13屆金漫獎試閱專區",
+        "244": "紅繩子",
+        "245": "畫電影的人：手繪海報的美好時光",
+        "246": "無名歌",
+        "248": "我的幸運，因你而起～星之洞～",
+        "249": "糊旅糊塗台南GO",
+        "250": "告白卻在死之後",
+        "251": "—鎮邪甲冑—劍獅",
+        "252": "小乖的人類觀察日誌",
+        "253": "中途車站",
+        "254": "2022原創漫畫創作營基礎班 成果作品",
+        "255": "逆風救援隊",
+        "256": "龍血戰記",
+        "257": "赤月下的雙子",
+        "258": "孤村草人",
+        "260": "日落套房",
+        "261": "Have I Found You？",
+        "262": "生命中不能承受之衰",
+        "263": "雪女",
+        "264": "採集",
+        "265": "DAYS",
+        "266": "罐頭工廠",
+        "268": "SMALL",
+        "269": "2073年的電子玩具",
+        "270": "尋山人",
+        "271": "1934穿越的星與夢",
+        "272": "前進吧！獅子！",
+        "273": "大西遊",
+        "274": "九號天鵝",
+        "275": "人機一體",
+        "276": "集合！RENDEZVOUS",
+        "278": "勇者系列",
+        "279": "芭蕉的芽",
+        "280": "大魔法搜查線RESET",
+        "284": "一封漫畫信",
+        "285": "紙上美第奇",
+        "286": "陷眠者",
+        "287": "異人",
+        "288": "一人部門的IP日常手札",
+        "289": "左手",
+        "290": "幸運兔",
+        "291": "配速員",
+        "292": "永遠的第1名×第2名的逆襲：WBL番外漫畫",
+        "293": "消逝的後街光影",
+        "294": "光明之死",
+        "295": "菜比巴警鴿成長日記",
+        "296": "帶我去球場",
+        "297": "IVE",
+        "299": "真命天子",
+        "300": "手路菜",
+        "301": "婚禮大作戰",
+        "302": "狗臉的歲月-記1629梯",
+        "303": "成為奪心魔之必要",
+        "304": "金馬桶",
+        "305": "一樣的天空",
+        "306": "35歲的告白",
+        "307": "方形的約定-引渡案件001-",
+        "308": "臺灣名人傳記漫畫：巴克禮【臺文版】",
+        "309": "帶我回家",
+        "310": "微甜關係",
+        "313": "靈魂的約定",
+        "314": "春秋師聖",
+        "315": "前進吧！獅子！（條漫版）",
+        "316": "３次元男子戀愛攻略",
+        "318": "戀愛生存論",
+        "319": "臺灣名人傳記漫畫：湯德章【臺文版】",
+        "322": "夢醒之時",
+        "325": "在星星落下的地方",
+        "326": "台大裸體藝術社",
+        "327": "許個願吧！大喜",
+        "328": "正孽緣",
+        "329": "Lovely無所不在",
+        "330": "TAIWAN COMIC CITY（한국어）｜웹툰",
+        "331": "TAIWAN COMIC CITY（한국어）｜만화",
+        "332": "TAIWAN COMIC CITY（ภาษาไทย）｜เว็บตูน",
+        "333": "TAIWAN COMIC CITY（ภาษาไทย）｜การ์ตูน",
+        "334": "我的焦慮室友",
+        "335": "一九四五夏末",
+        "336": "瀕臨絕種團，前進校園！",
+        "337": "有何不可",
+        "338": "浴室好朋友",
+        "340": "燃燒的西太平洋",
+        "341": "16647",
+        "342": "虎虎觀察日記",
+        "343": "Vtuber孔子",
+        "344": "大仙術士李白",
+        "345": "櫥窗裡的魔法娃娃",
+        "346": "言不由衷的偏愛記事",
+        "347": "樂園的寶藏",
+        "348": "新北軼聞錄",
+        "350": "永夜中，你揭開黎明",
+        "351": "水都物語",
+        "352": "疑似怪談的那些事",
+        "353": "冥戰錄～天妃現世～",
+        "354": "為失眠的夜點上玫瑰香氛",
+        "355": "無光區",
+        "356": "殭屍畫家",
+        "357": "XPG 極競傳說：蜜拉的試煉",
+        "358": "雨後國度",
+        "359": "乩身：踏火伏魔的罪人",
+        "361": "少年道士",
+        "362": "跳躍吧！大同萌會",
+        "363": "我的幸運，因你而起～星之日常～(全)",
+        "364": "篆刻師手札",
+        "365": "無上西天",
+        "366": "南機場的咖啡香",
+        "367": "超齡有什麼關係～",
+        "368": "日日",
+        "369": "大貓族",
+        "370": "第14屆金漫獎試閱專區",
+        "371": "2023原創漫畫創作營 條漫養成班 成果作品",
+        "372": "2023原創漫畫創作營 頁漫培訓班 成果作品",
+        "373": "免疫屏蔽",
+        "374": "新世紀國軍戰士",
+        "375": "奇蹟 番外漫畫",
+        "376": "沒有那麼甜",
+        "377": "不悠哉的農村日記",
+        "378": "看不見的舞蹈",
+        "379": "孩子們在集體自殺",
+        "380": "○",
+        "381": "Friday Night",
+        "382": "不能言說之物",
+        "383": "最後的魔術家族",
+        "384": "南機場生存指南",
+        "385": "時光當舖漫畫版～思念物的歸處～",
+        "386": "時光當舖漫畫版～思念物的繾綣～",
+        "387": "晦澀之門",
+        "389": "二零七之骨",
+        "390": "器官拼圖",
+        "391": "微醺島之味",
+        "392": "表裡不一與表裡不一",
+        "393": "獵人們：貓爸爸、李家寶",
+        "394": "跳遠選手退休了",
+        "395": "黑道甜點店",
+        "396": "籤的朗誦者",
+        "399": "大人的角色扮演",
+        "400": "月與花束",
+        "401": "犬系警探",
+        "402": "鹿野苑薔薇",
+        "403": "禮物",
+        "404": "一百萬次的揮棒",
+        "405": "即使世界末日也要閃閃發光",
+        "406": "與植寒暄",
+        "407": "啵啵起司",
+        "408": "我畫你咬牠叫",
+        "409": "鯨舟堂休業中",
+        "410": "雲之獸",
+        "411": "日本留學生存手冊",
+        "412": "餵貓的女孩",
+        "413": "歸鄉儀式",
+        "414": "指縫中的太陽",
+        "415": "2023巴哈姆特ACG創作大賽",
+        "416": "2022巴哈姆特ACG創作大賽",
+        "417": "無線人生",
+        "418": "黃昏時不要打開課本",
+        "419": "死路鎮CULDESAC",
+        "420": "您的好兄弟要加熱嗎？",
+        "421": "你的工作 & 你的休假",
+        "422": "改寫冷門本命的不幸結局",
+        "423": "可憐沒人愛",
+        "424": "粉紅色的運動鞋",
+        "425": "Setback",
+        "426": "青春羽球社",
+        "427": "小屋人類圖鑑",
+        "428": "Fly Again",
+        "429": "STAND BY YOU!",
+        "430": "阿直和阿渣",
+        "431": "黎明前的回聲",
+        "435": "人善被龍騎",
+        "436": "灰燼花園",
+        "437": "冥冥之衷",
+        "438": "在夏日之際擁抱冬天",
+        "439": "CCC追漫台4周年★來自老師們的賀圖",
+        "440": "進擊吧！花漾正義",
+        "443": "第15屆金漫獎試閱專區",
+        "444": "我在詐騙公司上班",
+        "445": "男男結婚那檔事",
+        "446": "青春覆寫",
+        "447": "一桿秤仔（漫畫版）",
+        "448": "槍聲與紅鞋子：台灣男子簡阿淘",
+        "449": "星艦圖書館",
+        "450": "享年&小白@仁誼街！",
+        "451": "不朽與獸之歌",
+        "452": "神明便利商店",
+        "453": "2024原創漫畫創作營 敘事強化班 成果作品",
+        "454": "決勝球！Money Pitch！",
+        "455": "植有木瓜樹的小鎮（漫畫版）",
+        "456": "2024原創漫畫創作營 改編實戰班 成果作品",
+        "457": "神明製造之後 倒轉方舟",
+        "458": "殺手的戀愛相談",
+        "459": "2024原創漫畫創作營 印務體驗班 成果作品",
+        "460": "2025新年賀圖",
+        "461": "絕對佔領",
+        "462": "CCC新年紅包",
+        "463": "大偷盜家",
+        "464": "反派千金甜點師的有效主推攻略",
+        "465": "被拋棄的轉生公主在敵國假扮聖女",
+        "467": "不死物哀鳴，魔神仔鎮魂",
+        "468": "牽到殺人魔",
+        "470": "G4D PURGE -肅清四神-",
+        "472": "啟程",
+        "473": "流氓書店",
+        "474": "誰怕誰",
+        "475": "Big Fantastic",
+        "476": "怪獸保母生存指南",
+        "477": "柯氏小隊",
+        "478": "公園獅咖啡館「妖島綺麗幻夢譚」",
+        "479": "龍朝大都",
+        "480": "找回狗狗的完美方法",
+        "481": "C級哨兵備忘錄",
+        "482": "惡龍少女有點餓",
+        "483": "2024 TAICCA × BIPA 條漫新秀培育課　成果作品",
+        "484": "2024 TAICCA × BIPA 專業進修條漫課　成果作品",
+        "485": "在異世界法律諮詢是否搞錯了什麼？",
+        "486": "再次聽見晴空的迴音",
+        "487": "毛球國家防衛部的災難",
+        "488": "鬼仙：開荒卷",
+        "489": "2024巴哈姆特ACG創作大賽",
+        "490": "天使物流",
+        "491": "偶魂",
+        "492": "追憶心約",
+        "493": "魔女歌頌著童話",
+        "494": "魔女露露的煩惱",
+        "495": "黑美早餐店",
+        "496": "第16屆金漫獎試閱專區",
+        "497": "因與聿．案簿錄",
+        "498": "驅魔頻道",
+        "499": "煙花之月",
+        "500": "2024 TAICCA × BIPA",
+        "501": "獨佔接班人：His Love, His Redemption",
+        "502": "REVERCORE超常事件簿",
+        "503": "2025原創漫畫創作營 條漫基礎班 成果作品",
+        "504": "怪島奇譚",
+        "506": "「2025 國際條漫大賽」入圍作品公告及試閱",
+        "507": "阿嬤走跳彰化",
+        "508": "貓咪與他們的產地",
+        "509": "只要道歉就能躺著過關嗎",
+        "510": "暗戀對象加入了邪教該怎麼辦",
+        "511": "心靈扭蛋屋-夢之拼圖",
+        "512": "NG男女",
+        "513": "先愛後殺的心動策略",
+        "514": "外星少女回家攻略",
+        "515": "龍朝大都 (條漫版)",
+        "516": "長晴鯨歌",
+        "517": "沒有明天的我們",
+        "518": "【朵莉 DOLLY】",
+        "519": "2025漫畫基地進修課程 我組隊升級－漫畫團隊培訓 成果作品",
+        "520": "2025原創漫畫創作營 故事轉譯班 成果作品",
+        "521": "★CCC IDOL POP STAGE★",
+        "522": "第1屆青漫獎試閱專區",
+        "523": "白色牢影：台灣男子簡阿淘2",
+        "524": "光柔之吻",
+        "525": "死神不活了",
+        "526": "劍獅。KOXINGA(條漫版)",
+        "527": "劍獅。KOXINGA(頁漫版)",
+        "528": "鏽色山城",
+        "529": "敵國鬼子",
+        "530": "地下街的透明少女",
+        "531": "來補來坦來輸出",
+        "532": "國漫館限定",
+        "533": "異世界國家阿爾奇美拉～最弱之王與無雙大軍～",
+        "534": "角頭：王者再起",
+        "535": "針跡：修補時光的人",
+        "537": "追兇500天",
+        "538": "惡魔與我即將毀滅世界？",
+        "539": "小小神明修煉的那些日子",
+        "540": "青春無忌MISS愛愛",
+        "541": "2025巴哈姆特ACG創作大賽",
+        "542": "為什麼不能把珍珠放進炒飯裡？",
+        "543": "泛紅的臉",
+        "544": "失落王女轉生縣市議員",
+        "545": "漫星舞台計畫★應援舞台票選",
+        "546": "薛普先生與波希先生",
+        "547": "人怖：日本恐怖實話",
+        "548": "紙青蛙：再見1987",
+        "549": "漫星舞台計畫★C-STAR6 限定團出道票選",
+        "551": "CCC追漫台6周年★偶像幕後特輯",
+        "552": "第17屆金漫獎試閱專區",
+        "553": "哭聲（圖像版）",
+        "554": "外送到地下城!",
+        "555": "月娘咬耳",
+        "556": "我喜歡上弟弟的前女友",
+        "557": "寂寞專員",
+        "558": "多出來的那張門票",
+        "559": "異星留學記",
+        "560": "神獸應援供給過多！",
+        "561": "追逐星星的孩子",
+        "562": "交會線",
+        "565": "罌粟花 Heroin-E",
+        "566": "醫院也瘋狂",
+        "567": "CCC追漫台6周年★造星導師賀圖",
+        "568": "鯊魚大飯店",
+        "569": "告密者（圖像版）",
+        "570": "良田：柚子異色精選集",
+        "571": "空笑夢圖像小說：第一卷 黃金樓",
+        "573": "被留在櫃子裡的人們：台灣男子簡阿淘外傳"
+      }
+    },
+    {
+      "bookSourceName": "再漫画",
+      "bookSourceKey": "aurora.zh.zaimanhua",
+      "bookSourceUrl": "https://manhua.zaimanhua.com",
+      "bookSourceType": 1,
+      "enable": true,
+      "bookSourceLang": "zh",
+      "documentProfile": "zaimanhua-public-v1",
+      "searchUrl": "https://v4api.zaimanhua.com/app/v1/search/index?source=0&size=10&page={{page}}&keyword={{key}}",
+      "popularUrl": "https://v4api.zaimanhua.com/app/v1/comic/rank/list?tag_id=0&page={{page}}",
+      "latestUrl": "https://v4api.zaimanhua.com/app/v1/comic/update/list/0/{{page}}",
+      "detailsUrl": "https://v4api.zaimanhua.com/app/v1/comic/detail/{{id}}?_v=2.2.5",
+      "chaptersUrl": "https://v4api.zaimanhua.com/app/v1/comic/detail/{{id}}?_v=2.2.5",
+      "contentUrl": "https://v4api.zaimanhua.com/{{pathAfter:/}}?_v=2.2.5",
+      "allowedImageHosts": [
+        "images.zaimanhua.com"
+      ],
+      "healthCheckQuery": "我们的葬礼",
+      "ruleSearch": {
+        "itemList": "$.items",
+        "itemName": "$.title",
+        "itemUrl": "$.id",
+        "itemCover": "$.cover",
+        "hasNextPage": "$.hasNext"
+      },
+      "ruleBookInfo": {
+        "name": "$.details.title",
+        "cover": "$.details.cover",
+        "description": "$.details.description"
+      },
+      "ruleChapter": {
+        "chapterList": "$.chapters",
+        "chapterName": "$.title",
+        "chapterUrl": "$.url"
+      },
+      "ruleContent": {
+        "imageList": "$.images"
+      },
+      "exploreUrl": "https://v4api.zaimanhua.com/app/v1/comic/rank/list?tag_id=0&page={{page}}",
+      "sourcePolicy": {
+        "baseURL": "https://manhua.zaimanhua.com",
+        "documentHosts": [
+          "manhua.zaimanhua.com",
+          "v4api.zaimanhua.com"
+        ],
+        "imageHosts": [
+          "images.zaimanhua.com"
+        ]
+      }
+    },
+    {
+      "bookSourceName": "非常爱漫",
+      "bookSourceKey": "aurora.zh.soman.veryim",
+      "bookSourceUrl": "http://www.veryim.com",
+      "bookSourceLang": "zh-Hans",
+      "searchUrl": "http://www.veryim.com/statics/search.aspx?key={{key}}",
+      "popularUrl": "http://www.veryim.com/",
+      "latestUrl": "http://www.veryim.com/update/",
+      "allowedImageHosts": [
+        "www.veryim.com",
+        "i.hamreus.com"
+      ],
+      "healthCheckQuery": "海贼王",
+      "ruleSearch": {
+        "itemList": ".media:has(a[href^=/manhua/][title])",
+        "itemName": "a[href^=/manhua/][title]@title",
+        "itemUrl": "a[href^=/manhua/][title]@href",
+        "itemCover": "img@src"
+      },
+      "ruleBookInfo": {
+        "name": "meta[property=og:title]@content",
+        "cover": "meta[property=og:image]@content",
+        "description": "meta[property=og:description]@content",
+        "author": "meta[property=og:novel:author]@content"
+      },
+      "ruleChapter": {
+        "chapterList": ".rowzhangjie .list-charts a[href^=/manhua/][href$=.html]",
+        "chapterName": "text()",
+        "chapterUrl": "@href"
+      },
+      "ruleContent": {
+        "encryptedImages": "veryim-images-v1"
+      },
+      "enable": true,
+      "bookSourceType": 1,
+      "sourcePolicy": {
+        "baseURL": "http://www.veryim.com",
+        "documentHosts": [
+          "www.veryim.com"
+        ],
+        "imageHosts": [
+          "www.veryim.com",
+          "i.hamreus.com",
+          "img1.du8.in",
+          "img.fuman.me"
+        ],
+        "httpsOriginApproved": true
+      }
+    },
+    {
+      "bookSourceName": "YYDS漫画",
+      "bookSourceUrl": "https://www.yydsmh.com",
+      "bookSourceType": 1,
+      "enable": true,
+      "bookSourceLang": "zh-Hans",
+      "httpUserAgent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 Chrome/126.0 Mobile Safari/537.36",
+      "header": "Referer:https://www.yydsmh.com/",
+      "healthCheckQuery": "海贼王",
+      "searchUrl": "https://www.yydsmh.com/api/front/index/search?key={{key}}",
+      "detailsUrl": "https://www.yydsmh.com/{{pathAfter:/}}",
+      "chaptersUrl": "https://www.yydsmh.com/{{pathAfter:/}}",
+      "contentUrl": "https://www.yydsmh.com/{{pathAfter:/}}",
+      "allowedImageHosts": [
+        "tuer.justpic01pt.com",
+        "pic.kasono.xyz",
+        "mkimg.kakeno.xyz"
+      ],
+      "ruleSearch": {
+        "itemList": "$.data[*]",
+        "itemName": "$.name",
+        "itemUrl": "$.info_url",
+        "itemCover": "$.cover",
+        "itemAuthor": "$.author",
+        "itemDescription": "$.intro_des",
+        "itemLatestChapter": "$.lastchapter"
+      },
+      "ruleBookInfo": {
+        "name": "meta[property='og:novel:book_name']@content",
+        "cover": "meta[property='og:image']@content",
+        "author": "meta[property='og:novel:author']@content",
+        "genre": "meta[property='og:novel:category']@content",
+        "status": "meta[property='og:novel:status']@content",
+        "description": "meta[name='description']@content"
+      },
+      "ruleChapter": {
+        "chapterList": "#js_chapters li.comic-chapter-item a.comic-chapter-link[href]",
+        "chapterName": "@title",
+        "chapterUrl": "@href",
+        "reverse": false
+      },
+      "ruleContent": {
+        "imageList": "#imgsec .reader-pic-slot",
+        "htmlPageProfile": "yyds-batch-v1"
+      },
+      "bookSourceKey": "c83a5def9152db9d4e003f79",
+      "ruleExplore": {
+        "itemList": "li.card a[href^='/manga/']:has(.card-title)",
+        "itemName": ".card-title",
+        "itemUrl": "@href",
+        "itemCover": "img@data-src"
+      },
+      "sourcePolicy": {
+        "baseURL": "https://www.yydsmh.com",
+        "documentHosts": [
+          "www.yydsmh.com"
+        ],
+        "imageHosts": [
+          "tuer.justpic01pt.com",
+          "pic.kasono.xyz",
+          "mkimg.kakeno.xyz"
+        ]
+      }
+    },
+    {
+      "bookSourceName": "艾米免费漫画",
+      "bookSourceUrl": "http://www.aymry.com",
+      "bookSourceType": 1,
+      "enable": true,
+      "bookSourceLang": "zh-Hans",
+      "httpUserAgent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 Chrome/126.0 Mobile Safari/537.36",
+      "header": "Referer:http://www.aymry.com/",
+      "searchUrl": "https://www.aymry.com/search?searchkey={{key}}",
+      "detailsUrl": "http://www.aymry.com/{{pathAfter:/}}",
+      "chaptersUrl": "http://www.aymry.com/{{pathAfter:/}}",
+      "contentUrl": "http://www.aymry.com/{{pathAfter:/}}",
+      "allowedImageHosts": [
+        "cfimgt1.bmwz1.com"
+      ],
+      "ruleSearch": {
+        "itemList": "li.comic-item a[href^='/book/']",
+        "itemName": "p.title",
+        "itemUrl": "@href",
+        "itemCover": ".thumbnail img@src",
+        "itemLatestChapter": ".thumbnail .chapter",
+        "filterTitle": true
+      },
+      "ruleBookInfo": {
+        "name": "meta[property='og:novel:book_name']@content",
+        "cover": "meta[property='og:image']@content",
+        "author": "meta[property='og:novel:author']@content",
+        "genre": "meta[property='og:novel:category']@content",
+        "status": "meta[property='og:novel:status']@content",
+        "description": "meta[name='description']@content"
+      },
+      "ruleChapter": {
+        "chapterList": "#j_chapter_list li.item a[href], #js_chapter_list a.comic-chapter-link[href]",
+        "chapterName": "@title",
+        "chapterUrl": "@href"
+      },
+      "ruleContent": {
+        "imageList": "#img-box img, .acgn-reader-chapter__item[chapter-pid] > img@src",
+        "paginationProfile": "aimi-chapter-pages-v1"
+      },
+      "healthCheckQuery": "DearDoor",
+      "bookSourceKey": "485ad9a9d9e637e509f74929",
+      "ruleExplore": {
+        "itemList": "li.comic-item a[href^='/book/']",
+        "itemName": "p.title",
+        "itemUrl": "@href",
+        "itemCover": ".thumbnail img@src",
+        "itemLatestChapter": ".thumbnail .chapter"
+      },
+      "exploreUrl": "https://www.aymry.com/lists/9/%E5%85%A8%E9%83%A8/3/1.html",
+      "searchFallback": "discovery",
+      "sourcePolicy": {
+        "baseURL": "http://www.aymry.com",
+        "documentHosts": [
+          "www.aymry.com"
+        ],
+        "imageHosts": [
+          "cfimgt1.bmwz1.com"
+        ],
+        "httpsOriginApproved": true
+      }
+    },
+    {
+      "bookSourceName": "极速漫画",
+      "bookSourceKey": "aurora.zh.soman.jisu",
+      "bookSourceUrl": "https://m.1kkk.com",
+      "bookSourceLang": "zh-Hans",
+      "bookSourceType": 1,
+      "enable": true,
+      "httpUserAgent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 Chrome/126.0 Mobile Safari/537.36",
+      "header": "Referer:https://m.1kkk.com/",
+      "healthCheckQuery": "妖神记",
+      "searchUrl": "https://m.1kkk.com/search?title={{key}}&language=1",
+      "allowedImageHosts": [
+        "manhua1033-61-174-50-99.cdndm5.com",
+        "mhfm1tel.cdndm5.com",
+        "mhfm2tel.cdndm5.com",
+        "mhfm3tel.cdndm5.com",
+        "mhfm4tel.cdndm5.com",
+        "mhfm5tel.cdndm5.com",
+        "mhfm6tel.cdndm5.com",
+        "mhfm7tel.cdndm5.com",
+        "mhfm8tel.cdndm5.com",
+        "mhfm9tel.cdndm5.com"
+      ],
+      "ruleSearch": {
+        "itemList": "ul.book-list > li",
+        "itemName": ".book-list-info-title",
+        "itemUrl": ".book-list-cover a@href",
+        "itemCover": ".book-list-cover img@src",
+        "itemDescription": ".book-list-info-desc",
+        "filterTitle": true
+      },
+      "ruleBookInfo": {
+        "name": ".detail-main-info-title",
+        "cover": ".detail-main-cover img@src",
+        "author": ".detail-main-info-author",
+        "description": ".detail-desc"
+      },
+      "ruleChapter": {
+        "chapterList": "#detail-list-select-1 a.chapteritem[href]",
+        "chapterName": "text()",
+        "chapterUrl": "@href",
+        "reverse": true
+      },
+      "ruleContent": {
+        "encryptedImages": "jisu-packed-images-v1"
+      },
+      "ruleExplore": {
+        "itemList": "a[href^='/manhua'][title]:has(.rank-list-cover)",
+        "itemName": "@title",
+        "itemUrl": "@href",
+        "itemCover": "img@src"
+      },
+      "exploreUrl": "https://m.1kkk.com/manhua-rank/",
+      "sourcePolicy": {
+        "baseURL": "https://m.1kkk.com",
+        "documentHosts": [
+          "m.1kkk.com"
+        ],
+        "imageHosts": [
+          "manhua1033zjcdn79.cdndm5.com",
+          "manhua1003zjcdn79.cdndm5.com",
+          "manhua1032zjcdn79.cdndm5.com",
+          "manhua1032zjcdn26.cdndm5.com",
+          "manhua1035zjcdn26.cdndm5.com",
+          "manhua1036zjcdn26.cdndm5.com",
+          "manhua1033-61-174-50-99.cdndm5.com",
+          "mhfm1tel.cdndm5.com",
+          "mhfm2tel.cdndm5.com",
+          "mhfm3tel.cdndm5.com",
+          "mhfm4tel.cdndm5.com",
+          "mhfm5tel.cdndm5.com",
+          "mhfm6tel.cdndm5.com",
+          "mhfm7tel.cdndm5.com",
+          "mhfm8tel.cdndm5.com",
+          "mhfm9tel.cdndm5.com"
+        ]
+      }
+    },
+    {
+      "bookSourceName": "野蛮漫画",
+      "bookSourceUrl": "https://yemancomic.com",
+      "bookSourceType": 1,
+      "enable": true,
+      "bookSourceLang": "zh-Hans",
+      "httpUserAgent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 Chrome/126.0 Mobile Safari/537.36",
+      "header": "Referer:https://yemancomic.com/",
+      "healthCheckQuery": "元尊",
+      "searchUrl": "https://yemancomic.com/api/front/index/search?key={{key}}",
+      "detailsUrl": "https://yemancomic.com/{{pathAfter:/}}",
+      "chaptersUrl": "https://yemancomic.com/{{pathAfter:/}}",
+      "contentUrl": "https://yemancomic.com/{{pathAfter:/}}",
+      "allowedImageHosts": [
+        "pic.kasono.xyz",
+        "mkimg.kakeno.xyz",
+        "mkimg.greenkosovo.com"
+      ],
+      "ruleSearch": {
+        "itemList": "$.data[*]",
+        "itemName": "$.name",
+        "itemUrl": "$.info_url",
+        "itemCover": "$.cover",
+        "itemAuthor": "$.author",
+        "itemDescription": "$.intro_des",
+        "itemLatestChapter": "$.lastchapter"
+      },
+      "ruleBookInfo": {
+        "name": "meta[property='og:novel:book_name']@content",
+        "cover": "meta[property='og:image']@content",
+        "author": "meta[property='og:novel:author']@content",
+        "genre": "meta[property='og:novel:category']@content",
+        "status": "meta[property='og:novel:status']@content",
+        "description": "meta[property='og:description']@content"
+      },
+      "ruleChapter": {
+        "chapterList": "#js_chapters li.comic-chapter-item a.comic-chapter-link[href]",
+        "chapterName": "@title",
+        "chapterUrl": "@href",
+        "reverse": false
+      },
+      "ruleContent": {
+        "imageList": "#imgsec .reader-pic-slot",
+        "htmlPageProfile": "yyds-batch-v1"
+      },
+      "bookSourceKey": "aurora.zh.yemancomic",
+      "ruleExplore": {
+        "itemList": "li.card > a[href^='/book/'], .comic-sort > li.comic-item > a[href^='/book/']",
+        "itemName": ".card-title, p.title",
+        "itemUrl": "@href",
+        "itemCover": "img@src"
+      },
+      "exploreUrl": "https://yemancomic.com/",
+      "popularUrl": "https://yemancomic.com/comiclists/9/%E5%85%A8%E9%83%A8/3/1.html",
+      "sourcePolicy": {
+        "baseURL": "https://yemancomic.com",
+        "documentHosts": [
+          "yemancomic.com"
+        ],
+        "imageHosts": [
+          "pic.kasono.xyz",
+          "mkimg.kakeno.xyz",
+          "mkimg.greenkosovo.com"
+        ]
+      }
+    },
+    {
+      "bookSourceKey": "aurora.zh.manman",
+      "bookSourceName": "漫漫漫画",
+      "bookSourceUrl": "https://m.manmanapp.com",
+      "bookSourceLang": "zh",
+      "bookSourceType": 1,
+      "enable": true,
+      "searchUrl": "https://m.manmanapp.com/",
+      "catalogSearchUrls": [
+        "https://m.manmanapp.com/"
+      ],
+      "exploreUrl": "https://m.manmanapp.com/",
+      "allowedImageHosts": [
+        "images.manmanapp.com",
+        "images.tmanga.com"
+      ],
+      "healthCheckQuery": "真真难为",
+      "ruleSearch": {
+        "itemList": "a[href^='/comic-']:has(h6):has(img)",
+        "itemName": "h6",
+        "itemUrl": "@href",
+        "itemCover": "img@src"
+      },
+      "ruleBookInfo": {
+        "name": "a.title",
+        "cover": "li.pic img@src",
+        "description": ".cartoon_introduce p"
+      },
+      "ruleChapter": {
+        "chapterList": ".cartoon_catalog a",
+        "chapterName": "h6",
+        "chapterUrl": "@href",
+        "reverse": false
+      },
+      "ruleContent": {
+        "imageList": "ul.cartoon img[data-original]@data-original"
+      },
+      "chapterProfile": "manman-free-catalog-v1",
+      "sourcePolicy": {
+        "baseURL": "https://m.manmanapp.com",
+        "documentHosts": [
+          "m.manmanapp.com",
+          "www.manmanapp.com"
+        ],
+        "imageHosts": [
+          "images.manmanapp.com",
+          "images.tmanga.com"
+        ]
+      }
+    },
+    {
+      "bookSourceKey": "aurora.zh.tmsmh",
+      "bookSourceName": "超爱看漫",
+      "bookSourceUrl": "https://tmsmh.com",
+      "bookSourceLang": "zh",
+      "bookSourceType": 1,
+      "enable": true,
+      "searchUrl": "https://tmsmh.com/",
+      "catalogSearchUrls": [
+        "https://tmsmh.com/"
+      ],
+      "exploreUrl": "https://tmsmh.com/",
+      "allowedImageHosts": [
+        "pic.ratuno.xyz",
+        "pppic.greenkosovo.com",
+        "mkimg.kakeno.xyz"
+      ],
+      "healthCheckQuery": "间谍过家家",
+      "ruleSearch": {
+        "itemList": "a[title][href^='/book/']:has(img)",
+        "itemName": "@title",
+        "itemUrl": "@href",
+        "itemCover": "img@data-src"
+      },
+      "ruleBookInfo": {
+        "name": "h1.title",
+        "cover": "meta[property='og:image']@content",
+        "description": "meta[property='og:description']@content"
+      },
+      "ruleChapter": {
+        "chapterList": "#j_chapter_list a[title][href^='/chapter/']",
+        "chapterName": "@title",
+        "chapterUrl": "@href",
+        "reverse": false
+      },
+      "ruleContent": {
+        "imageList": "#img-box img[data-km-pace-url]@data-km-pace-url"
+      },
+      "sourcePolicy": {
+        "baseURL": "https://tmsmh.com",
+        "documentHosts": [
+          "tmsmh.com"
+        ],
+        "imageHosts": [
+          "pic.ratuno.xyz",
+          "pppic.greenkosovo.com",
+          "mkimg.kakeno.xyz"
+        ]
+      }
+    },
+    {
+      "bookSourceName": "漫趣阁",
+      "bookSourceUrl": "https://www.haokantxt.com",
+      "bookSourceType": 1,
+      "enable": true,
+      "bookSourceLang": "zh-Hans",
+      "httpUserAgent": "Mozilla/5.0",
+      "header": "Referer:https://www.haokantxt.com/",
+      "searchUrl": "https://www.haokantxt.com/search?key={{key}}",
+      "exploreUrl": "https://www.haokantxt.com/",
+      "healthCheckQuery": "一人之下",
+      "allowedImageHosts": [
+        "comic.5um.net",
+        "manhua.5um.net"
+      ],
+      "ruleSearch": {
+        "itemList": ".comic-item",
+        "itemName": "h3 a",
+        "itemUrl": "a.comic-cover@href",
+        "itemCover": "img@src"
+      },
+      "ruleExplore": {
+        "itemList": ".comic-item",
+        "itemName": "h3 a",
+        "itemUrl": "a.comic-cover@href",
+        "itemCover": "img@src"
+      },
+      "ruleBookInfo": {
+        "name": "h1",
+        "cover": "img[src*='/comic/cover/']@src",
+        "description": "meta[name='description']@content"
+      },
+      "ruleChapter": {
+        "chapterList": "#chapter-list .chapter-item a[href]",
+        "chapterName": "text()",
+        "chapterUrl": "@href",
+        "reverse": false
+      },
+      "ruleContent": {
+        "imageList": "div.comic-content img.comic-image@data-src"
+      },
+      "bookSourceKey": "aurora.zh.haokantxt",
+      "sourcePolicy": {
+        "baseURL": "https://www.haokantxt.com",
+        "documentHosts": [
+          "www.haokantxt.com"
+        ],
+        "imageHosts": [
+          "comic.5um.net",
+          "manhua.5um.net"
+        ]
+      }
+    },
+    {
+      "bookSourceName": "漫画之家",
+      "bookSourceUrl": "https://www.manhuahome.com",
+      "bookSourceType": 1,
+      "enable": true,
+      "bookSourceLang": "zh-Hans",
+      "httpUserAgent": "Mozilla/5.0",
+      "header": "Referer:https://www.manhuahome.com/",
+      "searchUrl": "https://www.manhuahome.com/search.html?wd={{key}}",
+      "exploreUrl": "https://www.manhuahome.com/",
+      "healthCheckQuery": "记忆深渊",
+      "allowedImageHosts": [
+        "www.manhuahome.com"
+      ],
+      "ruleSearch": {
+        "itemList": "a.mg-search-thumb[href]",
+        "itemName": "@title",
+        "itemUrl": "@href",
+        "itemCover": "@data-original"
+      },
+      "ruleExplore": {
+        "itemList": "a.mg-vod-thumb[href]",
+        "itemName": "@title",
+        "itemUrl": "@href",
+        "itemCover": "@data-original"
+      },
+      "ruleBookInfo": {
+        "name": "h1.mg-detail-title",
+        "cover": "meta[property='og:image']@content",
+        "description": "meta[name='description']@content"
+      },
+      "ruleChapter": {
+        "chapterList": "#mg-chapter-list-0 a[href]",
+        "chapterName": "text()",
+        "chapterUrl": "@href",
+        "reverse": false
+      },
+      "ruleContent": {
+        "htmlPageProfile": "manhuahome-pages-v1"
+      },
+      "bookSourceKey": "aurora.zh.manhuahome",
+      "sourcePolicy": {
+        "baseURL": "https://www.manhuahome.com",
+        "documentHosts": [
+          "www.manhuahome.com"
+        ],
+        "imageHosts": [
+          "www.manhuahome.com"
+        ]
+      }
+    },
+    {
+      "bookSourceName": "松子漫画",
+      "bookSourceUrl": "https://songzimanhua.com",
+      "bookSourceType": 1,
+      "enable": true,
+      "bookSourceLang": "zh-Hans",
+      "httpUserAgent": "Mozilla/5.0",
+      "header": "Referer:https://songzimanhua.com/",
+      "searchUrl": "https://songzimanhua.com/search/?q={{key}}",
+      "exploreUrl": "https://songzimanhua.com/",
+      "healthCheckQuery": "恰似寒光遇骄阳",
+      "allowedImageHosts": [
+        "img.songzimanhua.com"
+      ],
+      "ruleSearch": {
+        "itemList": "a.comic-card",
+        "itemName": "strong",
+        "itemUrl": "@href",
+        "itemCover": "img@src"
+      },
+      "ruleExplore": {
+        "itemList": "section.sz-hero, .today-list a, a.home-hot-card, a.rank-row, a.new-card",
+        "itemName": "h2.hero-title, strong",
+        "itemUrl": "a[href^='/book/']@href",
+        "itemCover": "img@src"
+      },
+      "ruleBookInfo": {
+        "name": "h1",
+        "cover": "meta[property='og:image']@content",
+        "description": "meta[name='description']@content"
+      },
+      "ruleChapter": {
+        "chapterList": "#all-chapters a[href]",
+        "chapterName": "text()",
+        "chapterUrl": "@href",
+        "reverse": true
+      },
+      "ruleContent": {
+        "imageList": "figure.reader-page-img img@src"
+      },
+      "bookSourceKey": "aurora.zh.songzimanhua",
+      "sourcePolicy": {
+        "baseURL": "https://songzimanhua.com",
+        "documentHosts": [
+          "songzimanhua.com"
+        ],
+        "imageHosts": [
+          "img.songzimanhua.com"
+        ]
+      }
+    },
+    {
+      "bookSourceName": "歪歪漫画",
+      "bookSourceUrl": "https://m.waiwaimhx.com",
+      "bookSourceType": 1,
+      "enable": true,
+      "bookSourceLang": "zh-Hans",
+      "httpUserAgent": "Mozilla/5.0",
+      "header": "Referer:https://m.waiwaimhx.com/",
+      "searchUrl": "https://m.waiwaimhx.com/search?searchkey={{key}}",
+      "exploreUrl": "https://m.waiwaimhx.com/top/allfav.html",
+      "healthCheckQuery": "反目成仇",
+      "allowedImageHosts": [
+        "123.77comic.com"
+      ],
+      "ruleSearch": {
+        "itemList": "div.classification",
+        "itemName": "h2 a",
+        "itemUrl": "h2 a@href",
+        "itemCover": "img.tit_img@data-src",
+        "itemLatestChapter": "p.describe a"
+      },
+      "ruleExplore": {
+        "itemList": "div.classification, .works_recommend ul > a[href^='/book/']",
+        "itemName": "img@alt",
+        "itemUrl": "a[href^='/book/']@href",
+        "itemCover": "img@data-src",
+        "itemLatestChapter": "p.describe a"
+      },
+      "ruleBookInfo": {
+        "name": "h1.title@ownText()",
+        "cover": ".ctdbLeft img@src",
+        "description": "meta[name='description']@content"
+      },
+      "ruleChapter": {
+        "chapterList": "#detail-list-select-1 li a[href]",
+        "chapterName": "text()",
+        "chapterUrl": "@href",
+        "reverse": false
+      },
+      "ruleContent": {
+        "imageList": "img.man_img@data-src"
+      },
+      "bookSourceKey": "aurora.zh.waiwaimhx",
+      "popularUrl": "https://m.waiwaimhx.com/top",
+      "latestUrl": "https://m.waiwaimhx.com/lists",
+      "sourcePolicy": {
+        "baseURL": "https://m.waiwaimhx.com",
+        "documentHosts": [
+          "m.waiwaimhx.com"
+        ],
+        "imageHosts": [
+          "123.77comic.com"
+        ]
+      }
+    },
+    {
+      "bookSourceName": "W漫画",
+      "bookSourceUrl": "https://www.wmanhua.com",
+      "bookSourceType": 1,
+      "enable": true,
+      "bookSourceLang": "zh-Hans",
+      "httpUserAgent": "Mozilla/5.0",
+      "header": "Referer:https://www.wmanhua.com/",
+      "searchUrl": "https://www.wmanhua.com/search?query={{key}}",
+      "exploreUrl": "https://www.wmanhua.com/",
+      "healthCheckQuery": "试着用土下座来拜托她",
+      "allowedImageHosts": [
+        "image4.wmanhua.com"
+      ],
+      "ruleSearch": {
+        "itemList": "section.catalog a.book",
+        "itemName": "h3",
+        "itemUrl": "@href",
+        "itemCover": ".thumb@src",
+        "itemLatestChapter": ".thumb@data-title"
+      },
+      "ruleExplore": {
+        "itemList": "article.comic-feature, article.comic-book",
+        "itemName": "h3 a",
+        "itemUrl": "h3 a@href",
+        "itemCover": "img@src",
+        "itemLatestChapter": ".comic-chapter-label"
+      },
+      "ruleBookInfo": {
+        "name": "h1",
+        "cover": "meta[property='og:image']@content",
+        "description": "meta[name='description']@content"
+      },
+      "ruleChapter": {
+        "chapterList": "#chaptersList a[href]",
+        "chapterName": "text()",
+        "chapterUrl": "@href",
+        "reverse": false
+      },
+      "ruleContent": {
+        "htmlPageProfile": "wmanhua-pages-v1"
+      },
+      "bookSourceKey": "aurora.zh.wmanhua",
+      "chapterProfile": "public-comic-catalog-v1",
+      "sourcePolicy": {
+        "baseURL": "https://www.wmanhua.com",
+        "documentHosts": [
+          "www.wmanhua.com"
+        ],
+        "imageHosts": [
+          "image4.wmanhua.com"
+        ]
+      }
+    },
+    {
+      "bookSourceName": "漫画库",
+      "bookSourceUrl": "https://www.manhuaku.com.cn",
+      "bookSourceType": 1,
+      "enable": true,
+      "bookSourceLang": "zh-Hans",
+      "httpUserAgent": "Mozilla/5.0",
+      "header": "Referer:https://www.manhuaku.com.cn/",
+      "searchUrl": "https://www.manhuaku.com.cn/search?query={{key}}",
+      "exploreUrl": "https://www.manhuaku.com.cn/",
+      "healthCheckQuery": "成為遙遠存在的青梅竹",
+      "allowedImageHosts": [
+        "image1.manhuaku.com.cn"
+      ],
+      "ruleSearch": {
+        "itemList": "section.catalog a.book",
+        "itemName": "h3",
+        "itemUrl": "@href",
+        "itemCover": ".thumb@src",
+        "itemLatestChapter": ".thumb@data-title"
+      },
+      "ruleExplore": {
+        "itemList": "article.home-featured-item, article.home-comic-card",
+        "itemName": "h3 a",
+        "itemUrl": "h3 a@href",
+        "itemCover": "img@src",
+        "itemLatestChapter": "a.home-comic-cover span"
+      },
+      "ruleBookInfo": {
+        "name": "h1",
+        "cover": "meta[property='og:image']@content",
+        "description": "meta[name='description']@content"
+      },
+      "ruleChapter": {
+        "chapterList": "#chaptersList a[href]",
+        "chapterName": "text()",
+        "chapterUrl": "@href",
+        "reverse": false
+      },
+      "ruleContent": {
+        "imageList": "img.chapter-image@data-src"
+      },
+      "bookSourceKey": "aurora.zh.manhuaku",
+      "chapterProfile": "public-comic-catalog-v1",
+      "sourcePolicy": {
+        "baseURL": "https://www.manhuaku.com.cn",
+        "documentHosts": [
+          "www.manhuaku.com.cn"
+        ],
+        "imageHosts": [
+          "image1.manhuaku.com.cn"
+        ]
+      }
+    },
+    {
+      "bookSourceName": "酷看漫画",
+      "bookSourceUrl": "https://kkwebtoon.com",
+      "bookSourceType": 1,
+      "enable": true,
+      "bookSourceLang": "zh-Hans",
+      "httpUserAgent": "Mozilla/5.0",
+      "header": "Referer:https://kkwebtoon.com/",
+      "searchUrl": "https://kkwebtoon.com/search?key={{key}}",
+      "exploreUrl": "https://kkwebtoon.com/",
+      "healthCheckQuery": "一人之下",
+      "allowedImageHosts": [
+        "s3-tbu-og.kkwebtoon.com"
+      ],
+      "ruleSearch": {
+        "itemList": "article.comic-list-item",
+        "itemName": "h2.comic-name a",
+        "itemUrl": "h2.comic-name a@href",
+        "itemCover": "img@src"
+      },
+      "ruleExplore": {
+        "itemList": "a.lz-card[href]",
+        "itemName": ".lz-card-title",
+        "itemUrl": "@href",
+        "itemCover": "img.lz-card-img@src"
+      },
+      "ruleBookInfo": {
+        "name": "h1.lz-detail-title",
+        "cover": "meta[property='og:image']@content",
+        "description": "meta[name='description']@content"
+      },
+      "ruleChapter": {
+        "chapterList": "li.chapter-item a[href]",
+        "chapterName": ".lz-ep-main strong",
+        "chapterUrl": "@href",
+        "reverse": false
+      },
+      "ruleContent": {
+        "imageList": "li.comic-page img@src"
+      },
+      "bookSourceKey": "aurora.zh.kkwebtoon",
+      "sourcePolicy": {
+        "baseURL": "https://kkwebtoon.com",
+        "documentHosts": [
+          "kkwebtoon.com"
+        ],
+        "imageHosts": [
+          "s3-tbu-og.kkwebtoon.com"
+        ]
+      }
+    },
+    {
+      "bookSourceName": "顶漫画",
+      "bookSourceUrl": "https://www.dingmanhua.com",
+      "bookSourceType": 1,
+      "enable": true,
+      "bookSourceLang": "zh-Hans",
+      "httpUserAgent": "Mozilla/5.0",
+      "header": "Referer:https://www.dingmanhua.com/",
+      "searchUrl": "https://www.dingmanhua.com/search?query={{key}}",
+      "exploreUrl": "https://www.dingmanhua.com/",
+      "healthCheckQuery": "我！天命大反派",
+      "allowedImageHosts": [
+        "image1.dingmanhua.com"
+      ],
+      "ruleSearch": {
+        "itemList": ".manga-card",
+        "itemName": "img@alt",
+        "itemUrl": "a@href",
+        "itemCover": "img@data-src",
+        "itemLatestChapter": ".chapter-badge"
+      },
+      "ruleExplore": {
+        "itemList": ".manga-card",
+        "itemName": "img@alt",
+        "itemUrl": "a@href",
+        "itemCover": "img@data-src",
+        "itemLatestChapter": ".chapter-badge"
+      },
+      "ruleBookInfo": {
+        "name": "h1.manga-title",
+        "cover": "meta[property='og:image']@content",
+        "description": "meta[name='description']@content"
+      },
+      "ruleChapter": {
+        "chapterList": "#chaptersGrid a[href]",
+        "chapterName": ".chapter-title",
+        "chapterUrl": "@href",
+        "reverse": true
+      },
+      "ruleContent": {
+        "numberedImages": {
+          "countVariable": "num",
+          "baseVariable": "pasd",
+          "firstIndex": 1,
+          "extension": ".webp"
+        }
+      },
+      "bookSourceKey": "aurora.zh.dingmanhua",
+      "chapterProfile": "public-comic-catalog-v1",
+      "sourcePolicy": {
+        "baseURL": "https://www.dingmanhua.com",
+        "documentHosts": [
+          "www.dingmanhua.com"
+        ],
+        "imageHosts": [
+          "image1.dingmanhua.com"
+        ]
+      }
+    },
+    {
+      "bookSourceName": "奇葩漫画",
+      "bookSourceUrl": "https://www.qipamh.com",
+      "bookSourceType": 1,
+      "enable": true,
+      "bookSourceLang": "zh-Hans",
+      "httpUserAgent": "Mozilla/5.0",
+      "header": "Referer:https://www.qipamh.com/",
+      "searchUrl": "https://www.qipamh.com/{{searchPath}}?searchkey={{key}}",
+      "exploreUrl": "https://www.qipamh.com/",
+      "healthCheckQuery": "我偏要装",
+      "allowedImageHosts": [
+        "cover.tupian.run",
+        "pp1.tupian.run",
+        "ppimg.tupian.run"
+      ],
+      "ruleSearch": {
+        "itemList": ".common-comic-item",
+        "itemName": "p.comic__title a",
+        "itemUrl": "a.cover@href",
+        "itemCover": "img@data-original",
+        "itemLatestChapter": ".comic-update a",
+        "filterTitle": true
+      },
+      "ruleExplore": {
+        "itemList": ".slide-item a[href^='/comic/']:not(:has(img[data-original*='images.idmzj.com'])), .in-banner--type1 a[href^='/comic/']:not(:has(img[data-original*='images.idmzj.com'])), .in-banner--type2 a[href^='/comic/']:not(:has(img[data-original*='images.idmzj.com'])), a.cover[href^='/comic/']:not(:has(img[data-original*='images.idmzj.com']))",
+        "itemName": "img@alt",
+        "itemUrl": "@href",
+        "itemCover": "img@data-original"
+      },
+      "ruleBookInfo": {
+        "name": ".de-info__box .j-comic-title",
+        "cover": "meta[property='og:image']@content",
+        "description": "meta[name='description']@content"
+      },
+      "ruleChapter": {
+        "chapterList": ".chapter__list-box a.j-chapter-link[href]",
+        "chapterName": "text()",
+        "chapterUrl": "@href",
+        "reverse": false
+      },
+      "ruleContent": {
+        "imageList": ".imgpic img@data-original"
+      },
+      "bookSourceKey": "aurora.zh.qipamh",
+      "searchFallback": "discovery",
+      "searchPathProfile": "search-button-v1",
+      "sourcePolicy": {
+        "baseURL": "https://www.qipamh.com",
+        "documentHosts": [
+          "www.qipamh.com"
+        ],
+        "imageHosts": [
+          "cover.tupian.run",
+          "flpic.tupian.run",
+          "pp1.tupian.run",
+          "ppimg.tupian.run"
+        ]
+      }
+    },
+    {
+      "bookSourceName": "乐乐韩漫",
+      "bookSourceUrl": "https://www.hmwu.cc",
+      "bookSourceType": 1,
+      "enable": true,
+      "bookSourceLang": "zh-Hans",
+      "httpUserAgent": "Mozilla/5.0",
+      "header": "Referer:https://www.hmwu.cc/",
+      "searchUrl": "https://www.hmwu.cc/e/search/index.php?keyboard={{key}}&show=title%2Cwriter%2Cbyr&searchget=1",
+      "exploreUrl": "https://www.hmwu.cc/new/",
+      "healthCheckQuery": "美丽新世界",
+      "allowedImageHosts": [
+        "img1.du8.in"
+      ],
+      "ruleSearch": {
+        "itemList": "dt a[href^='/comic']",
+        "itemName": "img@alt",
+        "itemUrl": "@href",
+        "itemCover": "img@src"
+      },
+      "ruleExplore": {
+        "itemList": "dl",
+        "itemName": "dt img@alt",
+        "itemUrl": "dt a@href",
+        "itemCover": "dt img@src",
+        "itemLatestChapter": "dd.book_other a[title]"
+      },
+      "ruleBookInfo": {
+        "name": "h1",
+        "cover": "meta[property='og:image']@content",
+        "description": "meta[name='description']@content"
+      },
+      "ruleChapter": {
+        "chapterList": ".book_list2 li a[href]",
+        "chapterName": "text()",
+        "chapterUrl": "@href",
+        "reverse": false,
+        "nextPageSelector": ".pages a.page-link:contains(Next)",
+        "maxIndexPages": 50
+      },
+      "ruleContent": {
+        "imageList": ".font_max img[data-original]@data-original"
+      },
+      "bookSourceKey": "aurora.zh.hmwu",
+      "popularUrl": "https://www.hmwu.cc/top/",
+      "sourcePolicy": {
+        "baseURL": "https://www.hmwu.cc",
+        "documentHosts": [
+          "www.hmwu.cc"
+        ],
+        "imageHosts": [
+          "img1.du8.in"
+        ]
+      }
+    }
+  ],
+  "updatedAt": "2027-01-02",
+  "routes": {
+    "736f6ec664a5b3c95f78bb03": {
+      "documents": {
+        "cn.webmota.com": [
+          "www.twbzmg.com"
+        ]
+      },
+      "images": {}
+    },
+    "b855d78b0004039640b0b21c": {
+      "documents": {},
+      "images": {}
+    },
+    "48fd547fffa7d12b84f9075e": {
+      "documents": {},
+      "images": {}
+    },
+    "aurora.zh.webtoons.zh-hant": {
+      "documents": {},
+      "images": {}
+    },
+    "aurora.zh.dongmanmanhua.web": {
+      "documents": {},
+      "images": {}
+    },
+    "aurora.zh.mh250": {
+      "documents": {},
+      "images": {}
+    },
+    "aurora.zh.tuku": {
+      "documents": {},
+      "images": {}
+    },
+    "aurora.zh.manhua360": {
+      "documents": {},
+      "images": {}
+    },
+    "aurora.zh.zerobyw": {
+      "documents": {},
+      "images": {}
+    },
+    "aurora.zh.antbyw": {
+      "documents": {},
+      "images": {}
+    },
+    "aurora.zh.wmh1234": {
+      "documents": {},
+      "images": {}
+    },
+    "aurora.zh.dongmanla": {
+      "documents": {},
+      "images": {}
+    },
+    "aurora.zh.kanman.free": {
+      "documents": {},
+      "images": {}
+    },
+    "aurora.zh.sisimanhua": {
+      "documents": {},
+      "images": {}
+    },
+    "aurora.zh.terrahistoricus": {
+      "documents": {},
+      "images": {}
+    },
+    "aurora.zh.talkmanhua": {
+      "documents": {},
+      "images": {}
+    },
+    "aurora.zh.kaixinman": {
+      "documents": {},
+      "images": {}
+    },
+    "aurora.zh.manwashizuku": {
+      "documents": {
+        "www.manwacs.cc": [
+          "www.mwli.cc"
+        ]
+      },
+      "images": {
+        "tu.mhttu.cc": [
+          "tu.mwzu.cc",
+          "tu.mhttu.cc"
+        ]
+      }
+    },
+    "aurora.zh.dumanwu": {
+      "documents": {},
+      "images": {}
+    },
+    "aurora.zh.goda": {
+      "documents": {},
+      "images": {}
+    },
+    "aurora.zh.kuaikan.free": {
+      "documents": {},
+      "images": {}
+    },
+    "aurora.zh.mangadex": {
+      "documents": {},
+      "images": {}
+    },
+    "aurora.zh.tencentcomics.free": {
+      "documents": {},
+      "images": {}
+    },
+    "aurora.zh.rumanhua": {
+      "documents": {},
+      "images": {}
+    },
+    "aurora.zh.boylove.public": {
+      "documents": {
+        "fulovehouse.net": [
+          "boylove.cc"
+        ]
+      },
+      "images": {
+        "img.fulovehouse.net": [
+          "img.boylove.cc",
+          "img.fulovehouse.net"
+        ]
+      }
+    },
+    "aurora.ja.rawkuma": {
+      "documents": {},
+      "images": {}
+    },
+    "aurora.zh-hant.creativecomic.free": {
+      "documents": {},
+      "images": {}
+    },
+    "aurora.zh.zaimanhua": {
+      "documents": {},
+      "images": {}
+    },
+    "aurora.zh.soman.veryim": {
+      "documents": {},
+      "images": {}
+    },
+    "c83a5def9152db9d4e003f79": {
+      "documents": {},
+      "images": {}
+    },
+    "485ad9a9d9e637e509f74929": {
+      "documents": {},
+      "images": {}
+    },
+    "aurora.zh.soman.jisu": {
+      "documents": {},
+      "images": {}
+    },
+    "aurora.zh.yemancomic": {
+      "documents": {},
+      "images": {}
+    },
+    "aurora.zh.manman": {
+      "documents": {},
+      "images": {}
+    },
+    "aurora.zh.tmsmh": {
+      "documents": {},
+      "images": {}
+    },
+    "aurora.zh.haokantxt": {
+      "documents": {},
+      "images": {}
+    },
+    "aurora.zh.manhuahome": {
+      "documents": {},
+      "images": {}
+    },
+    "aurora.zh.songzimanhua": {
+      "documents": {},
+      "images": {}
+    },
+    "aurora.zh.waiwaimhx": {
+      "documents": {},
+      "images": {}
+    },
+    "aurora.zh.wmanhua": {
+      "documents": {},
+      "images": {}
+    },
+    "aurora.zh.manhuaku": {
+      "documents": {},
+      "images": {}
+    },
+    "aurora.zh.kkwebtoon": {
+      "documents": {},
+      "images": {}
+    },
+    "aurora.zh.dingmanhua": {
+      "documents": {},
+      "images": {}
+    },
+    "aurora.zh.qipamh": {
+      "documents": {},
+      "images": {}
+    },
+    "aurora.zh.hmwu": {
+      "documents": {},
+      "images": {}
+    }
+  }
+}
