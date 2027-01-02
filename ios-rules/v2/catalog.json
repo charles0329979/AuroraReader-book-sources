@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 33,
+  "revision": 36,
   "minimumEngineVersion": 3,
   "requiredCapabilities": [
     "catalog.inventory.v1",
@@ -85,6 +85,71 @@
           "s6.bzcdn.net",
           "s7.bzcdn.net",
           "s8.bzcdn.net"
+        ]
+      },
+      "discoverySnapshot": {
+        "date": "2027-01-02",
+        "items": [
+          {
+            "title": "劍尊歸來",
+            "url": "https://cn.bzmgcn.com/comic/jianzunguilai-bigalico",
+            "cover": "https://static-tw.baozimh.com/cover/jianzunguilai-bigalico.jpg?w=285&h=375&q=100"
+          },
+          {
+            "title": "絕對迴歸",
+            "url": "https://cn.bzmgcn.com/comic/jueduihuigui-yhjangjppozhenhuan",
+            "cover": "https://static-tw.baozimh.com/cover/jueduihuigui-yhjangjppozhenhuan.jpg?w=285&h=375&q=100"
+          },
+          {
+            "title": "絕對劍感",
+            "url": "https://cn.bzmgcn.com/comic/jueduijiangan-xianyueyekdrmti",
+            "cover": "https://static-tw.baozimh.com/cover/jueduijiangan-xianyueyekdrmti.jpg?w=285&h=375&q=100"
+          },
+          {
+            "title": "我成了反派們的金主",
+            "url": "https://cn.bzmgcn.com/comic/wochengliaofanpaimendejinzhu-licojogenbomhanbangul",
+            "cover": "https://static-tw.baozimh.com/cover/wochengliaofanpaimendejinzhu-licojogenbomhanbangul.jpg?w=285&h=375&q=100"
+          },
+          {
+            "title": "化身野蠻人在異界生存",
+            "url": "https://cn.bzmgcn.com/comic/huashenyemanrenzaiyijieshengcun-hantaesujungyoonkangmidnightstudio",
+            "cover": "https://static-tw.baozimh.com/cover/huashenyemanrenzaiyijieshengcun-hantaesujungyoonkangmidnightstudio.jpg?w=285&h=375&q=100"
+          },
+          {
+            "title": "死靈法師！我即是天災",
+            "url": "https://cn.bzmgcn.com/comic/silingfashiwojishitianzai-mantudezhuyuanzhuheiniaoshe",
+            "cover": "https://static-tw.baozimh.com/cover/silingfashiwojishitianzai-mantudezhuyuanzhuheiniaoshe.jpg?w=285&h=375&q=100"
+          },
+          {
+            "title": "我的徒弟都是大反派",
+            "url": "https://cn.bzmgcn.com/comic/wodetudidushidafanpai-yuetian",
+            "cover": "https://static-tw.baozimh.com/cover/wodetudidushidafanpai-yuetian.jpg?w=285&h=375&q=100"
+          },
+          {
+            "title": "星劍大師",
+            "url": "https://cn.bzmgcn.com/comic/xingjiandashi-hongdayiq10juno",
+            "cover": "https://static-tw.baozimh.com/cover/xingjiandashi-hongdayiq10juno.jpg?w=285&h=375&q=100"
+          },
+          {
+            "title": "全知讀者視角",
+            "url": "https://cn.bzmgcn.com/comic/quanzhiduzheshijiao-sleepcsingsyong",
+            "cover": "https://static-tw.baozimh.com/cover/quanzhiduzheshijiao-sleepcsingsyong.jpg?w=285&h=375&q=100"
+          },
+          {
+            "title": "這一世我要當至尊",
+            "url": "https://cn.bzmgcn.com/comic/zheyishiwoyaodangzhizun-taiyishengshuiyuanzhua4manye",
+            "cover": "https://static-tw.baozimh.com/cover/zheyishiwoyaodangzhizun-taiyishengshuiyuanzhua4manye.jpg?w=285&h=375&q=100"
+          },
+          {
+            "title": "重生傭兵王的復仇",
+            "url": "https://cn.bzmgcn.com/comic/zhongshengyongbingwangdefuchou-goldhaengjjjsss",
+            "cover": "https://static-tw.baozimh.com/cover/zhongshengyongbingwangdefuchou-goldhaengjjjsss.jpg?w=285&h=375&q=100"
+          },
+          {
+            "title": "44課時生存教學",
+            "url": "https://cn.bzmgcn.com/comic/44keshishengcunjiaoxue-sangcsangc",
+            "cover": "https://static-tw.baozimh.com/cover/44keshishengcunjiaoxue-sangcsangc.jpg?w=285&h=375&q=100"
+          }
         ]
       }
     },
@@ -261,6 +326,91 @@
         ],
         "imageHosts": [
           "webtoon-phinf.pstatic.net"
+        ]
+      },
+      "compatibilityProfiles": [
+        {
+          "minimumEngine": 4,
+          "requires": [
+            "endpoints.v1",
+            "discovery-fallback.v1"
+          ],
+          "discovery": [
+            {
+              "url": "https://www.webtoons.com/zh-hant/ranking/trending"
+            },
+            {
+              "url": "https://m.webtoons.com/zh-hant/ranking/trending"
+            },
+            {
+              "url": "https://www.webtoons.com/zh-hant/ranking/popular"
+            }
+          ]
+        }
+      ],
+      "discoverySnapshot": {
+        "date": "2027-01-02",
+        "items": [
+          {
+            "title": "絕對回歸",
+            "url": "https://www.webtoons.com/zh-hant/martial-arts/absolute-regression/list?title_no=6876",
+            "cover": "https://webtoon-phinf.pstatic.net/20250205_237/17387198884727PENS_JPEG/6876.jpg?type=q90"
+          },
+          {
+            "title": "枯萎的花淚",
+            "url": "https://www.webtoons.com/zh-hant/romance-m/tears-for-the-withered-flower/list?title_no=6930",
+            "cover": "https://webtoon-phinf.pstatic.net/20250205_175/1738719856356fcrfU_JPEG/6930.jpg?type=q90"
+          },
+          {
+            "title": "我的虎系青梅竹馬",
+            "url": "https://www.webtoons.com/zh-hant/romance-m/the-tiger-next-door/list?title_no=8420",
+            "cover": "https://webtoon-phinf.pstatic.net/20261109_150/1794221035381E6f99_PNG/44__Thumb_Poster.png?type=q90"
+          },
+          {
+            "title": "鬥神轉生記",
+            "url": "https://www.webtoons.com/zh-hant/fantasy/doombreaker/list?title_no=3126",
+            "cover": "https://webtoon-phinf.pstatic.net/20261211_90/17969781748336B808_JPEG/6Thumb_Poster.jpg?type=q90"
+          },
+          {
+            "title": "天下第一人的青梅竹馬",
+            "url": "https://www.webtoons.com/zh-hant/martial-arts/the-childhood-friend-of-the-greatest-under-heaven/list?title_no=8405",
+            "cover": "https://webtoon-phinf.pstatic.net/20250811_77/1754895947416kDTOY_JPEG/4)%20Thumb_Poster_8405.jpg?type=q90"
+          },
+          {
+            "title": "看臉時代：宗健教導所",
+            "url": "https://www.webtoons.com/zh-hant/action/lookism-prison-wars/list?title_no=11896",
+            "cover": "https://webtoon-phinf.pstatic.net/20261216_139/1797392186577dPHbP_JPEG/1Thumb_Poster.jpg?type=q90"
+          },
+          {
+            "title": "賣藥的皇太子",
+            "url": "https://www.webtoons.com/zh-hant/fantasy/the-apothecary-prince/list?title_no=6360",
+            "cover": "https://webtoon-phinf.pstatic.net/20251222_225/1766373605367qvXvp_JPEG/Thumb_Poster_6360.jpg?type=q90"
+          },
+          {
+            "title": "迷霧監獄",
+            "url": "https://www.webtoons.com/zh-hant/fantasy/fog-land/list?title_no=9257",
+            "cover": "https://webtoon-phinf.pstatic.net/20260520_54/1779264934805YRPiV_JPEG/4Thumb_Poster.jpg?type=q90"
+          },
+          {
+            "title": "財閥家的小兒子",
+            "url": "https://www.webtoons.com/zh-hant/adaptation/reborn-rich/list?title_no=4922",
+            "cover": "https://webtoon-phinf.pstatic.net/20250205_51/1738719553589AhNMv_JPEG/4922.jpg?type=q90"
+          },
+          {
+            "title": "重生拳王",
+            "url": "https://www.webtoons.com/zh-hant/martial-arts/reincarnation-of-the-fist-king/list?title_no=8723",
+            "cover": "https://webtoon-phinf.pstatic.net/20251226_167/1766717787544VExGq_JPEG/Thumb_Poster.jpg?type=q90"
+          },
+          {
+            "title": "武林全知者",
+            "url": "https://www.webtoons.com/zh-hant/martial-arts/the-martial-genius-who-remembers-everything/list?title_no=10666",
+            "cover": "https://webtoon-phinf.pstatic.net/20260824_76/1787560182965GA4UJ_JPEG/7Thumb_Poster.jpg?type=q90"
+          },
+          {
+            "title": "逆轉人生的詐騙電話",
+            "url": "https://www.webtoons.com/zh-hant/drama/voice-phishing-changed-my-life/list?title_no=7278",
+            "cover": "https://webtoon-phinf.pstatic.net/20261223_154/1798008845471AvJpV_JPEG/7__________thumb_Poster.jpg?type=q90"
+          }
         ]
       }
     },
@@ -492,12 +642,39 @@
       "sourcePolicy": {
         "baseURL": "https://www.360mh.cc",
         "documentHosts": [
-          "www.360mh.cc"
+          "www.360mh.cc",
+          "www.umh5.com"
         ],
         "imageHosts": [
           "s1.baozimh.com",
           "s2.baozimh.com"
         ]
+      },
+      "compatibilityProfiles": [
+        {
+          "minimumEngine": 4,
+          "requires": [
+            "endpoints.v1"
+          ],
+          "discovery": [
+            {
+              "url": "https://www.360mh.cc/index.php/category/order/hits/page/1"
+            },
+            {
+              "url": "https://www.umh5.com/index.php/category/order/hits/page/1"
+            },
+            {
+              "url": "https://www.umh5.com/index.php/category/order/hits/page/2"
+            }
+          ]
+        }
+      ],
+      "posterAliases": {
+        "https://oss.mkzcdn.com/comic/cover/20230106/63b79116552c5-750x999.jpg!cover-400": "https://static-tw.baozimh.com/cover/yuanzun-weitianchuanmei.jpg?w=285&h=375&q=100",
+        "https://oss.mkzcdn.com/comic/cover/20200717/5f111b00973b7-750x999.jpg!cover-400": "https://static-tw.baozimh.com/cover/nitianxieshen-erciyuandongman.jpg?w=285&h=375&q=100",
+        "https://oss.mkzcdn.com/comic/cover/20230106/63b79274aa80d-750x999.jpg!cover-400": "https://static-tw.baozimh.com/cover/jintiankaishidangshoufu-jimanwenhua.jpg?w=285&h=375&q=100",
+        "https://oss.mkzcdn.com/comic/cover/20190107/5c33451354510-750x999.jpg!cover-400": "https://static-tw.baozimh.com/cover/diwangpapafeiyaozuoyongtianxia-jinchengdongman.jpg?w=285&h=375&q=100",
+        "https://oss.mkzcdn.com/comic/cover/20190809/5d4d1dbc7be1a-750x999.jpg!cover-400": "https://static-tw.baozimh.com/cover/yinengkuangshi-jimanwenhua.jpg?w=285&h=375&q=100"
       }
     },
     {
@@ -1322,6 +1499,91 @@
           "p6-zhuxiaobang-sign.shimolife.com",
           "p9-zhuxiaobang-sign.shimolife.com",
           "www.dumanwu.org"
+        ]
+      },
+      "compatibilityProfiles": [
+        {
+          "minimumEngine": 4,
+          "requires": [
+            "endpoints.v1",
+            "discovery-fallback.v1"
+          ],
+          "discovery": [
+            {
+              "url": "https://www.dumanwu.com/rank/5"
+            },
+            {
+              "url": "https://www.dumanwu.com/rank/1"
+            },
+            {
+              "url": "https://www.dumanwu.com/rank/2"
+            }
+          ]
+        }
+      ],
+      "discoverySnapshot": {
+        "date": "2027-01-02",
+        "items": [
+          {
+            "title": "电锯人",
+            "url": "https://www.dumanwu.com/trvhGwl/",
+            "cover": "https://p6.ecombdimg.com/tos-cn-i-scl3phc04j/171924be55cf40f0b3135948e804d536~tplv-scl3phc04j-image.jpeg"
+          },
+          {
+            "title": "太监转世",
+            "url": "https://www.dumanwu.com/XXuQVDf/",
+            "cover": "https://p6.ecombdimg.com/tos-cn-i-scl3phc04j/78c707a0ef5d4a07b6f94d58a9012c7d~tplv-scl3phc04j-image.jpeg"
+          },
+          {
+            "title": "我的模拟长生路",
+            "url": "https://www.dumanwu.com/CCmOmOY/",
+            "cover": "https://p6.ecombdimg.com/tos-cn-i-scl3phc04j/9fb3806673e94e7091095d7155bff653~tplv-scl3phc04j-image.jpeg"
+          },
+          {
+            "title": "召唤恶魔，我既是深渊",
+            "url": "https://www.dumanwu.com/TTRcRNH/",
+            "cover": "https://p6.ecombdimg.com/tos-cn-i-scl3phc04j/e84e052adf7f4f3fb61853687d07be20~tplv-scl3phc04j-image.jpeg"
+          },
+          {
+            "title": "我独自升级",
+            "url": "https://www.dumanwu.com/XukQVQf/",
+            "cover": "https://p6.ecombdimg.com/tos-cn-i-scl3phc04j/6a772b8703c8436caa2986edd9ae6352~tplv-scl3phc04j-image.jpeg"
+          },
+          {
+            "title": "爱书的下克上 第三部",
+            "url": "https://www.dumanwu.com/DjvvbDq/",
+            "cover": "https://p6.ecombdimg.com/tos-cn-i-scl3phc04j/3aeeea99b0fe4c48860514a1141d376d~tplv-scl3phc04j-image.jpeg"
+          },
+          {
+            "title": "脑洞学生会",
+            "url": "https://www.dumanwu.com/vzsUzUF/",
+            "cover": "https://p6.ecombdimg.com/tos-cn-i-scl3phc04j/0028dd1940a24688b6b086e67b6fe2ec~tplv-scl3phc04j-image.jpeg"
+          },
+          {
+            "title": "我被困在同一天一千年",
+            "url": "https://www.dumanwu.com/trvTwKl/",
+            "cover": "https://p6.ecombdimg.com/tos-cn-i-scl3phc04j/7e45479769de4fb8870ed8ff8425872c~tplv-scl3phc04j-image.jpeg"
+          },
+          {
+            "title": "非人哉",
+            "url": "https://www.dumanwu.com/IVdXgdi/",
+            "cover": "https://p6.ecombdimg.com/tos-cn-i-scl3phc04j/021f76564e8e4797b2fa54d7849504d8~tplv-scl3phc04j-image.jpeg"
+          },
+          {
+            "title": "灵契",
+            "url": "https://www.dumanwu.com/TRzRzEH/",
+            "cover": "https://p6.ecombdimg.com/tos-cn-i-scl3phc04j/c99841447b7d49ba8ffe59bff8cff8ff~tplv-scl3phc04j-image.jpeg"
+          },
+          {
+            "title": "星剑大师",
+            "url": "https://www.dumanwu.com/trbsbsl/",
+            "cover": "https://p6.ecombdimg.com/tos-cn-i-scl3phc04j/b300b42bb5e94aa4ac785603a051cfa5~tplv-scl3phc04j-image.jpeg"
+          },
+          {
+            "title": "闭嘴恶龙我不想再跟你带孩子了",
+            "url": "https://www.dumanwu.com/CCmJaIY/",
+            "cover": "https://p6.ecombdimg.com/tos-cn-i-scl3phc04j/740b691c75284885866fe472cf813122~tplv-scl3phc04j-image.jpeg"
+          }
         ]
       }
     },
@@ -2335,6 +2597,88 @@
         "570": "良田：柚子異色精選集",
         "571": "空笑夢圖像小說：第一卷 黃金樓",
         "573": "被留在櫃子裡的人們：台灣男子簡阿淘外傳"
+      },
+      "compatibilityProfiles": [
+        {
+          "minimumEngine": 4,
+          "requires": [
+            "endpoints.v1",
+            "discovery-fallback.v1"
+          ],
+          "discovery": [
+            {
+              "url": "https://www.creative-comic.tw/api/v1/comic-catalog"
+            },
+            {
+              "url": "https://www.creative-comic.tw/api/v1/comic-catalog?page=2"
+            }
+          ]
+        }
+      ],
+      "discoverySnapshot": {
+        "date": "2027-01-02",
+        "items": [
+          {
+            "title": "今日守則無用",
+            "url": "https://www.creative-comic.tw/576",
+            "cover": "https://www.creative-comic.tw/media/book/5694b5ab-6253-4705-a5f3-50ac516da3ab.jpg"
+          },
+          {
+            "title": "朝暮交會之時",
+            "url": "https://www.creative-comic.tw/577",
+            "cover": "https://www.creative-comic.tw/media/book/4f6427cc-5f4b-42c6-af86-c1f697e85735.jpg"
+          },
+          {
+            "title": "決勝球！Money Pitch！",
+            "url": "https://www.creative-comic.tw/454",
+            "cover": "https://www.creative-comic.tw/media/book/6c5f7674-38d4-4028-b814-e47a3d12bf09.jpg"
+          },
+          {
+            "title": "罌粟花 Heroin-E",
+            "url": "https://www.creative-comic.tw/565",
+            "cover": "https://www.creative-comic.tw/media/book/5bc9e980-fec3-40b9-955d-d9890522e4f9.jpg"
+          },
+          {
+            "title": "來補來坦來輸出",
+            "url": "https://www.creative-comic.tw/531",
+            "cover": "https://www.creative-comic.tw/media/book/48accc06-4b6c-4b78-968b-6ef266680de3.jpg"
+          },
+          {
+            "title": "空笑夢圖像小說：第一卷 黃金樓",
+            "url": "https://www.creative-comic.tw/571",
+            "cover": "https://www.creative-comic.tw/media/book/7dbf7107-9fe5-462f-a9bc-419b1ece1f51.jpg"
+          },
+          {
+            "title": "醫院也瘋狂",
+            "url": "https://www.creative-comic.tw/566",
+            "cover": "https://www.creative-comic.tw/media/book/70d202c5-d02f-4eb2-8211-3669bf87a8bd.jpg"
+          },
+          {
+            "title": "我喜歡上弟弟的前女友",
+            "url": "https://www.creative-comic.tw/556",
+            "cover": "https://www.creative-comic.tw/media/book/47445da1-5ca1-449e-95f6-0f04d86d2a3e.png"
+          },
+          {
+            "title": "月娘咬耳",
+            "url": "https://www.creative-comic.tw/555",
+            "cover": "https://www.creative-comic.tw/media/book/bffd4952-49e2-48fc-bded-100ed23e1b60.jpg"
+          },
+          {
+            "title": "青春無忌MISS愛愛",
+            "url": "https://www.creative-comic.tw/540",
+            "cover": "https://www.creative-comic.tw/media/book/12c1578b-960e-4f3e-97c7-c9a0bb961387.jpg"
+          },
+          {
+            "title": "死神不活了",
+            "url": "https://www.creative-comic.tw/525",
+            "cover": "https://www.creative-comic.tw/media/book/54d3d074-f231-4faf-a942-bc8f20b9f642.jpg"
+          },
+          {
+            "title": "NG男女",
+            "url": "https://www.creative-comic.tw/512",
+            "cover": "https://www.creative-comic.tw/media/book/f75359af-4247-4993-87ac-c9e64ada0220.jpg"
+          }
+        ]
       }
     },
     {
@@ -2704,6 +3048,71 @@
           "mkimg.kakeno.xyz",
           "mkimg.greenkosovo.com"
         ]
+      },
+      "discoverySnapshot": {
+        "date": "2027-01-02",
+        "items": [
+          {
+            "title": "马学姐与姆学妹~",
+            "url": "https://yemancomic.com/book/73433/",
+            "cover": "https://pic.tomoya.xyz/picbed/CPMH/maxuejieyumuxuemei/1798714195.jpg.328x422.jpg"
+          },
+          {
+            "title": "女高中生城市漫游记事 随心所欲的悠哉散步~",
+            "url": "https://yemancomic.com/book/73432/",
+            "cover": "https://pic.tomoya.xyz/picbed/CPMH/ngzscsmyjssxsydyzsb/1798714382.jpg.328x422.jpg"
+          },
+          {
+            "title": "光之美少女雪空的朋友~",
+            "url": "https://yemancomic.com/book/73429/",
+            "cover": "https://pic.tomoya.xyz/picbed/CPMH/guangzhimeishaonvxuekongdepengyou/1798715164.jpg.328x422.jpg"
+          },
+          {
+            "title": "新少年泰坦v2~",
+            "url": "https://yemancomic.com/book/73428/",
+            "cover": "https://pic.tomoya.xyz/picbed/CPMH/xinshaoniantaitanv2/1798715366.jpg.328x422.jpg"
+          },
+          {
+            "title": "天才魔王的逆袭",
+            "url": "https://yemancomic.com/book/70422/",
+            "cover": "https://pic.tomoya.xyz/picbed/BL/manwa/cover/494641cover_1.jpg"
+          },
+          {
+            "title": "樱之刻 官方设定集~",
+            "url": "https://yemancomic.com/book/73419/",
+            "cover": "https://pic.tomoya.xyz/picbed/CPMH/yingzhikeguanfangshedingji/1798782571.jpg.328x422.jpg"
+          },
+          {
+            "title": "THE DISTANT DAWN 遥远的早晨~",
+            "url": "https://yemancomic.com/book/73418/",
+            "cover": "https://pic.tomoya.xyz/picbed/CPMH/thedistantdawnyaoyuandecaochen/1798782745.jpg.328x422.jpg"
+          },
+          {
+            "title": "魔法骑士~",
+            "url": "https://yemancomic.com/book/20899/",
+            "cover": "https://pic.tomoya.xyz/picbed/CPMH/mofaqishi/cover.jpg"
+          },
+          {
+            "title": "如果她的旗帜被折断了~",
+            "url": "https://yemancomic.com/book/13668/",
+            "cover": "https://pic.tomoya.xyz/picbed/CPMH/ruguotadeqizhibeizheduanle/cover.jpg"
+          },
+          {
+            "title": "火影忍者~",
+            "url": "https://yemancomic.com/book/8461/",
+            "cover": "https://pic.tomoya.xyz/picbed/CPMH/huoyingrenzhe/46ca9e1b-c94b-11e8-88b7-024352452ce0.jpg"
+          },
+          {
+            "title": "斗罗大陆",
+            "url": "https://yemancomic.com/book/1881/",
+            "cover": "https://pic.tomoya.xyz/picbed/ohmanhua/cover/co12425.png"
+          },
+          {
+            "title": "九柱神~",
+            "url": "https://yemancomic.com/book/37588/",
+            "cover": "https://pic.tomoya.xyz/picbed/CPMH/jiuzhushen/c3afab2b-5c26-11ec-afec-024352452ce0.jpg"
+          }
+        ]
       }
     },
     {
@@ -3013,6 +3422,71 @@
         ],
         "imageHosts": [
           "123.77comic.com"
+        ]
+      },
+      "discoverySnapshot": {
+        "date": "2027-01-02",
+        "items": [
+          {
+            "title": "魔咒",
+            "url": "https://m.waiwaimhx.com/book/15963/",
+            "cover": "https://123.77comic.com/storage/cover/ce28bfc74b40b7a444997141bcc3a8f.jpg"
+          },
+          {
+            "title": "我的救世主",
+            "url": "https://m.waiwaimhx.com/book/17832/",
+            "cover": "https://123.77comic.com/storage/cover/fc442b41cf16f6742a34dda4860ac3d.jpg"
+          },
+          {
+            "title": "恶人想要抢救一下",
+            "url": "https://m.waiwaimhx.com/book/19536/",
+            "cover": "https://123.77comic.com/storage/2024/5/cover/19529.jpg"
+          },
+          {
+            "title": "里面也请好好疼爱",
+            "url": "https://m.waiwaimhx.com/book/10805/",
+            "cover": "https://123.77comic.com/storage/banner/1e00a0ce49d22f0dcc4fba1e54d88129.jpg"
+          },
+          {
+            "title": "与男人结婚",
+            "url": "https://m.waiwaimhx.com/book/36/",
+            "cover": "https://123.77comic.com/storage/banner/bfe602d8f5946ac19d244b2399101b78.jpg"
+          },
+          {
+            "title": "无法呼吸的炽热甜蜜",
+            "url": "https://m.waiwaimhx.com/book/1596/",
+            "cover": "https://123.77comic.com/storage/banner/946ddb1df8f9a2e04fc90bb560b8a68b.jpg"
+          },
+          {
+            "title": "全知读者视角",
+            "url": "https://m.waiwaimhx.com/book/19022/",
+            "cover": "https://123.77comic.com/storage/2024/4/cover/19015.jpg"
+          },
+          {
+            "title": "超级公务员",
+            "url": "https://m.waiwaimhx.com/book/16725/",
+            "cover": "https://123.77comic.com/storage/cover/a2e1c4d9c49f7a720b590ee24c5aa88.jpg"
+          },
+          {
+            "title": "物种起源",
+            "url": "https://m.waiwaimhx.com/book/197/",
+            "cover": "https://123.77comic.com/storage/banner/7fd54ab9c02c06de59cb26f0d41b2fac.jpg"
+          },
+          {
+            "title": "懵懂时光",
+            "url": "https://m.waiwaimhx.com/book/17063/",
+            "cover": "https://123.77comic.com/storage/cover/d0e0dbd89cd9397ac98ebed19d6cb9.jpg"
+          },
+          {
+            "title": "魔王逆谋",
+            "url": "https://m.waiwaimhx.com/book/15632/",
+            "cover": "https://123.77comic.com/storage/banner/8285dbe478f58a68e60b0829eaac550e.jpg"
+          },
+          {
+            "title": "姐姐富家女",
+            "url": "https://m.waiwaimhx.com/book/16830/",
+            "cover": "https://123.77comic.com/storage/cover/dab51358f80d153f1fb4c5feb86f068.jpg"
+          }
         ]
       }
     },
@@ -3342,10 +3816,93 @@
       "sourcePolicy": {
         "baseURL": "https://www.hmwu.cc",
         "documentHosts": [
-          "www.hmwu.cc"
+          "www.hmwu.cc",
+          "hmwu.top"
         ],
         "imageHosts": [
           "img1.du8.in"
+        ]
+      },
+      "compatibilityProfiles": [
+        {
+          "minimumEngine": 4,
+          "requires": [
+            "endpoints.v1",
+            "discovery-fallback.v1"
+          ],
+          "discovery": [
+            {
+              "url": "https://www.hmwu.cc/new/"
+            },
+            {
+              "url": "https://hmwu.top/new/"
+            }
+          ]
+        }
+      ],
+      "discoverySnapshot": {
+        "date": "2027-01-02",
+        "items": [
+          {
+            "title": "だれでも抱けるキミが好き | 喜欢来者不拒的你",
+            "url": "https://www.hmwu.cc/comic130017/",
+            "cover": "https://img1.du8.in/mhmao/titlepic/albums422472.jpg"
+          },
+          {
+            "title": "不要恋爱要打砲",
+            "url": "https://www.hmwu.cc/comic77964/",
+            "cover": "https://img1.du8.in/titlepic/yyt5423.jpg"
+          },
+          {
+            "title": "衣冠禽兽",
+            "url": "https://www.hmwu.cc/comic111833/",
+            "cover": "https://img1.du8.in/titlepic/yyt8062.webp"
+          },
+          {
+            "title": "Beautiful Days",
+            "url": "https://www.hmwu.cc/comic47064/",
+            "cover": "https://img1.du8.in/titlepic/yyt4653.jpg"
+          },
+          {
+            "title": "[pepper0]family合集",
+            "url": "https://www.hmwu.cc/comic129826/",
+            "cover": "https://img1.du8.in/mhmao/titlepic/albums421864.png"
+          },
+          {
+            "title": "人妻猎人",
+            "url": "https://www.hmwu.cc/comic6364/",
+            "cover": "https://img1.du8.in/titlepic/yyt2948.jpg"
+          },
+          {
+            "title": "恋爱版本更新中",
+            "url": "https://www.hmwu.cc/comic101558/",
+            "cover": "https://img1.du8.in/titlepic/yyt7702.webp"
+          },
+          {
+            "title": "[リンゴヤ (あるぷ)] 真面目なキミにハマるカラダ丨一絲不苟的你與令人沉溺的身體",
+            "url": "https://www.hmwu.cc/comic130018/",
+            "cover": "https://img1.du8.in/mhmao/titlepic/albums422550.jpg"
+          },
+          {
+            "title": "[しのクマ商店街 (しのくまスケ太郎)] えるメロッ!",
+            "url": "https://www.hmwu.cc/comic130019/",
+            "cover": "https://img1.du8.in/mhmao/titlepic/albums422549.webp"
+          },
+          {
+            "title": "秘密教学",
+            "url": "https://www.hmwu.cc/comic6482/",
+            "cover": "https://img1.du8.in/titlepic/toptoon622.jpg"
+          },
+          {
+            "title": "秘密教學",
+            "url": "https://www.hmwu.cc/comic6363/",
+            "cover": "https://img1.du8.in/titlepic/12412.jpg"
+          },
+          {
+            "title": "[純正九蓮宝燈] 憧れの爆乳奥さんに生でびゅるびゅるする中出し不倫生活",
+            "url": "https://www.hmwu.cc/comic118531/",
+            "cover": "https://img1.du8.in/mhmao/titlepic/albums394072.jpg"
+          }
         ]
       }
     }
@@ -3385,7 +3942,12 @@
       "images": {}
     },
     "aurora.zh.manhua360": {
-      "documents": {},
+      "documents": {
+        "www.360mh.cc": [
+          "www.360mh.cc",
+          "360mh.cc"
+        ]
+      },
       "images": {}
     },
     "aurora.zh.zerobyw": {
@@ -3464,12 +4026,14 @@
     "aurora.zh.boylove.public": {
       "documents": {
         "fulovehouse.net": [
-          "boylove.cc"
+          "boylove.cc",
+          "boylove4.xyz"
         ]
       },
       "images": {
         "img.fulovehouse.net": [
           "img.boylove.cc",
+          "img.boylove4.xyz",
           "img.fulovehouse.net"
         ]
       }
