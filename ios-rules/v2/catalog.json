@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 32,
+  "revision": 33,
   "minimumEngineVersion": 3,
   "requiredCapabilities": [
     "catalog.inventory.v1",
@@ -1679,7 +1679,27 @@
           "blcnimghost2.cc",
           "img.fulovehouse.net"
         ]
-      }
+      },
+      "compatibilityProfiles": [
+        {
+          "minimumEngine": 4,
+          "requires": [
+            "calendar.v1",
+            "endpoints.v1"
+          ],
+          "discovery": [
+            {
+              "url": "https://fulovehouse.net/home/Api/getDailyUpdate.html?widx={{weekday:0}}&page={{offset:1}}&limit=10"
+            },
+            {
+              "url": "https://fulovehouse.net/home/Api/getDailyUpdate.html?widx={{weekday:1}}&page={{offset:1}}&limit=10"
+            },
+            {
+              "url": "https://fulovehouse.net/home/Api/getDailyUpdate.html?widx={{weekday:2}}&page={{offset:1}}&limit=10"
+            }
+          ]
+        }
+      ]
     },
     {
       "bookSourceKey": "aurora.ja.rawkuma",
@@ -3534,5 +3554,9 @@
       "documents": {},
       "images": {}
     }
-  }
+  },
+  "subscriptionMirrors": [
+    "https://cdn.jsdelivr.net/gh/charles0329979/AuroraReader-book-sources@main/ios-rules/v2/catalog.signed.json",
+    "https://fastly.jsdelivr.net/gh/charles0329979/AuroraReader-book-sources@main/ios-rules/v2/catalog.signed.json"
+  ]
 }
